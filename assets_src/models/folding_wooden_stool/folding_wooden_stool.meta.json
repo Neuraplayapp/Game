@@ -1,0 +1,19 @@
+{
+  "colliderType": "box",
+  "mass": 5.0,
+  "friction": 0.55,
+  "restitution": 0.05,
+  "destructible": true,
+  "snapGridMeters": 0.5,
+  "supportTag": "prop",
+  "breakStageAssetId": "",
+  "material": {
+    "porosity": 0.0,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  },
+  "fracturedAssetId": "fractured_folding_wooden_stool_shard_00",
+  "fracturedShardPrefix": "fractured_folding_wooden_stool_shard_",
+  "fracturedShardCount": 6,
+  "breakImpulseThreshold": 3.0
+}
