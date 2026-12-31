@@ -1,0 +1,19 @@
+{
+  "colliderType": "convex",
+  "mass": 500.0,
+  "friction": 0.85,
+  "restitution": 0.02,
+  "destructible": true,
+  "snapGridMeters": 1.0,
+  "supportTag": "structure",
+  "breakStageAssetId": "",
+  "slicedScanId": "eastnor_castle",
+  "slicedChunkIndex": 11,
+  "slicedTier": 1,
+  "grounded": false,
+  "material": {
+    "porosity": 0.0,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  }
+}

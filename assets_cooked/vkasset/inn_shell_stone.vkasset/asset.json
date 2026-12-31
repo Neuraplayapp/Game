@@ -1,0 +1,68 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "inn_shell_stone",
+  "source": "assets_src/buildings/inn_shell_stone/inn_shell_stone.glb",
+  "meta": "assets_src/buildings/inn_shell_stone/inn_shell_stone.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "ashlar_block",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -7.744880199432373,
+      0.20505282282829285,
+      -10.0
+    ],
+    "boundsMax": [
+      8.578495979309082,
+      6.8213629722595215,
+      9.403565406799316
+    ],
+    "sizeMeters": [
+      16.323376178741455,
+      6.616310149431229,
+      19.403565406799316
+    ]
+  },
+  "validation": {
+    "triangles": 918,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "inn_shell_stone[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "inn_shell_stone_mat",
+        "triangles": 918,
+        "hasUV": true,
+        "boundaryEdges": 674,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 1,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

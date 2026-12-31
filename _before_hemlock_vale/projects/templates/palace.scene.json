@@ -1,0 +1,11837 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [
+    6,
+    3,
+    6
+  ],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "flat",
+  "csgOps": [
+    {
+      "type": "paintLayer",
+      "center": [
+        -0.805782660359846,
+        0.0,
+        27.355184682768748
+      ],
+      "radius": 1.7533217224054856,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 3,
+      "strength": 2.2
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -1.2224102001019252,
+        0.0,
+        25.199867471542156
+      ],
+      "radius": 1.9256155420190184,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 3,
+      "strength": 2.2
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -0.5267878141629636,
+        0.0,
+        23.047134811845744
+      ],
+      "radius": 1.7030081736424998,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 3,
+      "strength": 2.2
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -1.4541740389410192,
+        0.0,
+        20.941098673034965
+      ],
+      "radius": 1.6771213542631835,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 3,
+      "strength": 2.2
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -0.9008173652266656,
+        0.0,
+        18.78577651379617
+      ],
+      "radius": 1.9741890183385409,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 3,
+      "strength": 2.2
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -0.7124124355547677,
+        0.0,
+        16.645066295102353
+      ],
+      "radius": 1.6438481849578963,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 3,
+      "strength": 2.2
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -0.8215100609574539,
+        0.0,
+        14.491181645060793
+      ],
+      "radius": 1.8259137562312429,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 3,
+      "strength": 2.2
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -1.2427164389020986,
+        0.0,
+        12.354926738512408
+      ],
+      "radius": 1.7227045471722138,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 3,
+      "strength": 2.2
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -2.037500928898794,
+        0.0,
+        27.016686822006804
+      ],
+      "radius": 1.0273463447135665,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 0,
+      "strength": 1.5
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -1.2530619269906742,
+        0.0,
+        24.170352490178548
+      ],
+      "radius": 1.124303341990514,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 0,
+      "strength": 1.5
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -1.385844239473323,
+        0.0,
+        21.310231711911452
+      ],
+      "radius": 0.9450323581208794,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 0,
+      "strength": 1.5
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -2.4528102525624838,
+        0.0,
+        18.348352710812527
+      ],
+      "radius": 0.9393074942168376,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 0,
+      "strength": 1.5
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -1.8301781287906502,
+        0.0,
+        15.536306156545173
+      ],
+      "radius": 1.055789437314455,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 0,
+      "strength": 1.5
+    },
+    {
+      "type": "paintLayer",
+      "center": [
+        -0.058869145115622135,
+        0.0,
+        12.627342893024379
+      ],
+      "radius": 0.8458129230522984,
+      "bmin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bmax": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "layer": 0,
+      "strength": 1.5
+    }
+  ],
+  "instances": [
+    {
+      "id": "1000",
+      "assetId": 3002,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        1.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1001",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        1.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1002",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        1.9,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1003",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        1.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1004",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        1.9,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1005",
+      "assetId": 3003,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        1.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1006",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        1.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1007",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        1.9,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1008",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        1.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1009",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        1.9,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1010",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        1.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1011",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        1.9,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1012",
+      "assetId": 3002,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        1.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1013",
+      "assetId": 3002,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        4.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1014",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        4.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1015",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        4.9,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1016",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        4.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1017",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        4.9,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1018",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        4.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1019",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        4.9,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1020",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        4.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1021",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        4.9,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1022",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        4.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1023",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        4.9,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1024",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        4.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1025",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        4.9,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1026",
+      "assetId": 3002,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        4.5,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1027",
+      "assetId": 3002,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        1.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1028",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        1.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1029",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        1.9,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1030",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        1.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1031",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        1.9,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1032",
+      "assetId": 3002,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        1.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1033",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        1.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1034",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        1.9,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1035",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        1.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1036",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        1.9,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1037",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        1.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1038",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        1.9,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1039",
+      "assetId": 3002,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        1.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1040",
+      "assetId": 3002,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        4.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1041",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        4.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1042",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        4.9,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1043",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        4.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1044",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        4.9,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1045",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        4.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1046",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        4.9,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1047",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        4.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1048",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        4.9,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1049",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        4.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1050",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        4.9,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1051",
+      "assetId": 3004,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        4.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1052",
+      "assetId": 3019,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        4.9,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1053",
+      "assetId": 3002,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        4.5,
+        -11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1054",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.5,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1055",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.5,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1056",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.9,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1057",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.5,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1058",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.5,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1059",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.9,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1060",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.5,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1061",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.5,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1062",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.9,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1063",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.5,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1064",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.5,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1065",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.9,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1066",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.5,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1067",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.5,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1068",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.9,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1069",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        1.5,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1070",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.5,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1071",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.5,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1072",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.9,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1073",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.5,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1074",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.5,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1075",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.9,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1076",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.5,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1077",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.5,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1078",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.9,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1079",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.5,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1080",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.5,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1081",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.9,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1082",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.5,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1083",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.5,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1084",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.9,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1085",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        1.5,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1086",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.5,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1087",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.9,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1088",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.5,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1089",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.5,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1090",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.9,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1091",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.5,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1092",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.5,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1093",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.9,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1094",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.5,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1095",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.5,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1096",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.9,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1097",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.5,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1098",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.5,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1099",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.9,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1100",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.5,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1101",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.5,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1102",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -8.0,
+        4.9,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1103",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.5,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1104",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.9,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1105",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.5,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1106",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.5,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1107",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.9,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1108",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.5,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1109",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.5,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1110",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.9,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1111",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.5,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1112",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.5,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1113",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.9,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1114",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.5,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1115",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.5,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1116",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.9,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1117",
+      "assetId": 3002,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.5,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1118",
+      "assetId": 3004,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.5,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1119",
+      "assetId": 3019,
+      "transform": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        4.9,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1120",
+      "assetId": 3013,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        1.1,
+        11.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1121",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        0.05,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1122",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        0.05,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1123",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        0.05,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1124",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        0.05,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1125",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        0.05,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1126",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        0.05,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1127",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        0.05,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1128",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        0.05,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1129",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        0.05,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1130",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        0.05,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1131",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -7,
+        0.05,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1132",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        0.05,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1133",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        0.05,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1134",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        0.05,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1135",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        0.05,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1136",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        0.05,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1137",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        0.05,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1138",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        0.05,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1139",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        0.05,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1140",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        0.05,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1141",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        0.05,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1142",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -5,
+        0.05,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1143",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        0.05,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1144",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        0.05,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1145",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        0.05,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1146",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        0.05,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1147",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        0.05,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1148",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        0.05,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1149",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        0.05,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1150",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        0.05,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1151",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        0.05,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1152",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        0.05,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1153",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3,
+        0.05,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1154",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        0.05,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1155",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        0.05,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1156",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        0.05,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1157",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        0.05,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1158",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        0.05,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1159",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        0.05,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1160",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        0.05,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1161",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        0.05,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1162",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        0.05,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1163",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        0.05,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1164",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -1,
+        0.05,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1165",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        0.05,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1166",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        0.05,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1167",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        0.05,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1168",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        0.05,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1169",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        0.05,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1170",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        0.05,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1171",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        0.05,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1172",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        0.05,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1173",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        0.05,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1174",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        0.05,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1175",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1,
+        0.05,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1176",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        0.05,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1177",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        0.05,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1178",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        0.05,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1179",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        0.05,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1180",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        0.05,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1181",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        0.05,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1182",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        0.05,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1183",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        0.05,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1184",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        0.05,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1185",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        0.05,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1186",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        3,
+        0.05,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1187",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        0.05,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1188",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        0.05,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1189",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        0.05,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1190",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        0.05,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1191",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        0.05,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1192",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        0.05,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1193",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        0.05,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1194",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        0.05,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1195",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        0.05,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1196",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        0.05,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1197",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        5,
+        0.05,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1198",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        0.05,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1199",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        0.05,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1200",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        0.05,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1201",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        0.05,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1202",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        0.05,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1203",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        0.05,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1204",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        0.05,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1205",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        0.05,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1206",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        0.05,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1207",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        0.05,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1208",
+      "assetId": 3011,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        7,
+        0.05,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1209",
+      "assetId": 8402,
+      "transform": [
+        -0.6196849506056838,
+        0.0,
+        -0.019762641342471205,
+        0.0,
+        0.0,
+        1.2,
+        0.0,
+        0.0,
+        0.019762641342471205,
+        0.0,
+        -0.6196849506056838,
+        0.0,
+        -0.9852809408149743,
+        -0.005,
+        27.000218205571716,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1210",
+      "assetId": 8402,
+      "transform": [
+        -0.6198153710735186,
+        0.0,
+        -0.01512963254664217,
+        0.0,
+        0.0,
+        1.2,
+        0.0,
+        0.0,
+        0.01512963254664217,
+        0.0,
+        -0.6198153710735186,
+        0.0,
+        -0.9411832084173337,
+        -0.005,
+        25.560055286132542,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1211",
+      "assetId": 8402,
+      "transform": [
+        -0.6199976215714498,
+        0.0,
+        0.0017173368176985893,
+        0.0,
+        0.0,
+        1.2,
+        0.0,
+        0.0,
+        -0.0017173368176985893,
+        0.0,
+        -0.6199976215714498,
+        0.0,
+        -0.9191152155464715,
+        -0.005,
+        24.119427296461375,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1212",
+      "assetId": 8402,
+      "transform": [
+        -0.6191827762626078,
+        0.0,
+        0.03182278397201317,
+        0.0,
+        0.0,
+        1.2,
+        0.0,
+        0.0,
+        -0.03182278397201317,
+        0.0,
+        -0.6191827762626078,
+        0.0,
+        -0.9599221200877263,
+        -0.005,
+        22.679378246654096,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1213",
+      "assetId": 8402,
+      "transform": [
+        -0.6193158459580962,
+        0.0,
+        0.029118429648722643,
+        0.0,
+        0.0,
+        1.2,
+        0.0,
+        0.0,
+        -0.029118429648722643,
+        0.0,
+        -0.6193158459580962,
+        0.0,
+        -1.0420827508544115,
+        -0.005,
+        21.240887445819414,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1214",
+      "assetId": 8402,
+      "transform": [
+        -0.6199848061386612,
+        0.0,
+        -0.004340524992060421,
+        0.0,
+        0.0,
+        1.2,
+        0.0,
+        0.0,
+        0.004340524992060421,
+        0.0,
+        -0.6199848061386612,
+        0.0,
+        -1.0786050014462516,
+        -0.005,
+        19.800743479304593,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1215",
+      "assetId": 8402,
+      "transform": [
+        -0.6192633853041597,
+        0.0,
+        -0.030213566847226203,
+        0.0,
+        0.0,
+        1.2,
+        0.0,
+        0.0,
+        0.030213566847226203,
+        0.0,
+        -0.6192633853041597,
+        0.0,
+        -1.0338488531331296,
+        -0.005,
+        18.36070965814131,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1216",
+      "assetId": 8402,
+      "transform": [
+        -0.6194603624325762,
+        0.0,
+        -0.025862315729674738,
+        0.0,
+        0.0,
+        1.2,
+        0.0,
+        0.0,
+        0.025862315729674738,
+        0.0,
+        -0.6194603624325762,
+        0.0,
+        -0.9654732798034922,
+        -0.005,
+        16.921497304905138,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1217",
+      "assetId": 8402,
+      "transform": [
+        -0.6199892121144722,
+        0.0,
+        0.0036574392238139432,
+        0.0,
+        0.0,
+        1.2,
+        0.0,
+        0.0,
+        -0.0036574392238139432,
+        0.0,
+        -0.6199892121144722,
+        0.0,
+        -0.9386125855111066,
+        -0.005,
+        15.481045764720378,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1218",
+      "assetId": 8402,
+      "transform": [
+        -0.6198540936217404,
+        0.0,
+        0.013450004474747144,
+        0.0,
+        0.0,
+        1.2,
+        0.0,
+        0.0,
+        -0.013450004474747144,
+        0.0,
+        -0.6198540936217404,
+        0.0,
+        -0.9572947927212566,
+        -0.005,
+        14.04034367864328,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1219",
+      "assetId": 8402,
+      "transform": [
+        -0.6198183472889851,
+        0.0,
+        0.015007210398705381,
+        0.0,
+        0.0,
+        1.2,
+        0.0,
+        0.0,
+        -0.015007210398705381,
+        0.0,
+        -0.6198183472889851,
+        0.0,
+        -0.9913447504568714,
+        -0.005,
+        12.599905592283982,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1220",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -4,
+        1.5,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1221",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -4,
+        4.5,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1222",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -4,
+        1.5,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1223",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -4,
+        4.5,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1224",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -4,
+        1.5,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1225",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -4,
+        4.5,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1226",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -4,
+        1.5,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1227",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -4,
+        4.5,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1228",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        4,
+        1.5,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1229",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        4,
+        4.5,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1230",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        4,
+        1.5,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1231",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        4,
+        4.5,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1232",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        4,
+        1.5,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1233",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        4,
+        4.5,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1234",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        4,
+        1.5,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1235",
+      "assetId": 3005,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        4,
+        4.5,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1236",
+      "assetId": 3007,
+      "transform": [
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        5.8,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1237",
+      "assetId": 3007,
+      "transform": [
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        5.8,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1238",
+      "assetId": 3007,
+      "transform": [
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        5.8,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1239",
+      "assetId": 3007,
+      "transform": [
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        5.8,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1240",
+      "assetId": 3007,
+      "transform": [
+        0.0,
+        0.0,
+        -2.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -4,
+        5.8,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1241",
+      "assetId": 3007,
+      "transform": [
+        0.0,
+        0.0,
+        -2.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -4,
+        5.8,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1242",
+      "assetId": 3007,
+      "transform": [
+        0.0,
+        0.0,
+        -2.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        -4,
+        5.8,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1243",
+      "assetId": 3007,
+      "transform": [
+        0.0,
+        0.0,
+        -2.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        4,
+        5.8,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1244",
+      "assetId": 3007,
+      "transform": [
+        0.0,
+        0.0,
+        -2.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        4,
+        5.8,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1245",
+      "assetId": 3007,
+      "transform": [
+        0.0,
+        0.0,
+        -2.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        4,
+        5.8,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1246",
+      "assetId": 3009,
+      "transform": [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        6.75,
+        -10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1247",
+      "assetId": 3009,
+      "transform": [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        6.75,
+        -8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1248",
+      "assetId": 3009,
+      "transform": [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        6.75,
+        -6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1249",
+      "assetId": 3009,
+      "transform": [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        6.75,
+        -4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1250",
+      "assetId": 3009,
+      "transform": [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        6.75,
+        -2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1251",
+      "assetId": 3009,
+      "transform": [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        6.75,
+        0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1252",
+      "assetId": 3009,
+      "transform": [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        6.75,
+        2,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1253",
+      "assetId": 3009,
+      "transform": [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        6.75,
+        4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1254",
+      "assetId": 3009,
+      "transform": [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        6.75,
+        6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1255",
+      "assetId": 3009,
+      "transform": [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        6.75,
+        8,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1256",
+      "assetId": 3009,
+      "transform": [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        6.75,
+        10,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1257",
+      "assetId": 3006,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -2,
+        0.175,
+        -9.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1258",
+      "assetId": 3006,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0,
+        0.175,
+        -9.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1259",
+      "assetId": 3006,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        2,
+        0.175,
+        -9.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1260",
+      "assetId": 8114,
+      "transform": [
+        0.9902680687415704,
+        0.0,
+        -0.13917310096006544,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.13917310096006544,
+        0.0,
+        0.9902680687415704,
+        0.0,
+        -2.6,
+        0.61,
+        -10.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1261",
+      "assetId": 8114,
+      "transform": [
+        0.9902680687415704,
+        0.0,
+        0.13917310096006544,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.13917310096006544,
+        0.0,
+        0.9902680687415704,
+        0.0,
+        2.6,
+        0.61,
+        -10.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1262",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.9,
+        0.0,
+        0.0,
+        0.35,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        -2.7,
+        0.95375,
+        -4.5,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1263",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.08,
+        0.0,
+        0.0,
+        3.2,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.0,
+        0.0,
+        -2.7,
+        0.51,
+        -3.7439999999999998,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1264",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.08,
+        0.0,
+        0.0,
+        3.2,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.0,
+        0.0,
+        -2.7,
+        0.51,
+        -5.256,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1265",
+      "assetId": 8101,
+      "transform": [
+        -0.9,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9,
+        0.0,
+        -2.7,
+        1.4175,
+        -4.4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1266",
+      "assetId": 8102,
+      "transform": [
+        0.0,
+        0.0,
+        -0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        -2.5500000000000003,
+        1.1375,
+        -3.95,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1267",
+      "assetId": 8102,
+      "transform": [
+        0.0,
+        0.0,
+        -0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        -2.9000000000000004,
+        1.1375,
+        -5.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1268",
+      "assetId": 8113,
+      "transform": [
+        0.9659258262890683,
+        0.0,
+        -0.25881904510252074,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.25881904510252074,
+        0.0,
+        0.9659258262890683,
+        0.0,
+        -3.6500000000000004,
+        0.33,
+        -4.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1269",
+      "assetId": 8113,
+      "transform": [
+        0.9396926207859084,
+        0.0,
+        0.3420201433256687,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.3420201433256687,
+        0.0,
+        0.9396926207859084,
+        0.0,
+        -1.7500000000000002,
+        0.33,
+        -4.35,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1270",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.9,
+        0.0,
+        0.0,
+        0.35,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        -2.7,
+        0.95375,
+        1.5,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1271",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.08,
+        0.0,
+        0.0,
+        3.2,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.0,
+        0.0,
+        -2.7,
+        0.51,
+        2.2560000000000002,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1272",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.08,
+        0.0,
+        0.0,
+        3.2,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.0,
+        0.0,
+        -2.7,
+        0.51,
+        0.744,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1273",
+      "assetId": 8101,
+      "transform": [
+        -0.9,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9,
+        0.0,
+        -2.7,
+        1.4175,
+        1.4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1274",
+      "assetId": 8102,
+      "transform": [
+        0.0,
+        0.0,
+        -0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        -2.85,
+        1.1375,
+        2.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1275",
+      "assetId": 8102,
+      "transform": [
+        0.0,
+        0.0,
+        -0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        -2.6,
+        1.1375,
+        0.95,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1276",
+      "assetId": 8113,
+      "transform": [
+        0.984807753012208,
+        0.0,
+        -0.17364817766693033,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.17364817766693033,
+        0.0,
+        0.984807753012208,
+        0.0,
+        -3.6500000000000004,
+        0.33,
+        1.7,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1277",
+      "assetId": 8113,
+      "transform": [
+        0.9063077870366499,
+        0.0,
+        -0.42261826174069944,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.42261826174069944,
+        0.0,
+        0.9063077870366499,
+        0.0,
+        -1.7500000000000002,
+        0.33,
+        1.4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1278",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.9,
+        0.0,
+        0.0,
+        0.35,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        2.7,
+        0.95375,
+        -4.5,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1279",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.08,
+        0.0,
+        0.0,
+        3.2,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.0,
+        0.0,
+        2.7,
+        0.51,
+        -3.7439999999999998,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1280",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.08,
+        0.0,
+        0.0,
+        3.2,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.0,
+        0.0,
+        2.7,
+        0.51,
+        -5.256,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1281",
+      "assetId": 8101,
+      "transform": [
+        -0.9,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9,
+        0.0,
+        2.7,
+        1.4175,
+        -4.5,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1282",
+      "assetId": 8102,
+      "transform": [
+        0.0,
+        0.0,
+        -0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        2.9000000000000004,
+        1.1375,
+        -4.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1283",
+      "assetId": 8102,
+      "transform": [
+        0.0,
+        0.0,
+        -0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        2.9000000000000004,
+        1.1375,
+        -5.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1284",
+      "assetId": 8113,
+      "transform": [
+        0.9781476007338057,
+        0.0,
+        0.20791169081775934,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.20791169081775934,
+        0.0,
+        0.9781476007338057,
+        0.0,
+        1.7500000000000002,
+        0.33,
+        -4.4,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1285",
+      "assetId": 8113,
+      "transform": [
+        0.9510565162951535,
+        0.0,
+        -0.3090169943749474,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.3090169943749474,
+        0.0,
+        0.9510565162951535,
+        0.0,
+        3.6500000000000004,
+        0.33,
+        -4.7,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1286",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.9,
+        0.0,
+        0.0,
+        0.35,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        2.7,
+        0.95375,
+        1.5,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1287",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.08,
+        0.0,
+        0.0,
+        3.2,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.0,
+        0.0,
+        2.7,
+        0.51,
+        2.2560000000000002,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1288",
+      "assetId": 3006,
+      "transform": [
+        0.0,
+        0.0,
+        -0.08,
+        0.0,
+        0.0,
+        3.2,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.0,
+        0.0,
+        2.7,
+        0.51,
+        0.744,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1289",
+      "assetId": 8101,
+      "transform": [
+        -0.9,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9,
+        0.0,
+        2.7,
+        1.4175,
+        1.55,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1290",
+      "assetId": 8102,
+      "transform": [
+        0.0,
+        0.0,
+        -0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        2.8000000000000003,
+        1.1375,
+        2.05,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1291",
+      "assetId": 8102,
+      "transform": [
+        0.0,
+        0.0,
+        -0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.8,
+        0.0,
+        0.0,
+        0.0,
+        2.6,
+        1.1375,
+        1.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1292",
+      "assetId": 8113,
+      "transform": [
+        0.9063077870366499,
+        0.0,
+        0.42261826174069944,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.42261826174069944,
+        0.0,
+        0.9063077870366499,
+        0.0,
+        1.7500000000000002,
+        0.33,
+        1.35,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1293",
+      "assetId": 8113,
+      "transform": [
+        0.9902680687415704,
+        0.0,
+        -0.13917310096006544,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.13917310096006544,
+        0.0,
+        0.9902680687415704,
+        0.0,
+        3.6500000000000004,
+        0.33,
+        1.7,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1294",
+      "assetId": 3021,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -6.4,
+        1.43,
+        -8.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1295",
+      "assetId": 3021,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -6.4,
+        1.43,
+        8.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1296",
+      "assetId": 3021,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        6.4,
+        1.43,
+        -8.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1297",
+      "assetId": 3021,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        6.4,
+        1.43,
+        8.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1298",
+      "assetId": 8115,
+      "transform": [
+        -0.29986658509974745,
+        0.0,
+        -0.9014322110622717,
+        0.0,
+        0.0,
+        0.95,
+        0.0,
+        0.0,
+        0.9014322110622717,
+        0.0,
+        -0.29986658509974745,
+        0.0,
+        -6.8,
+        0.55,
+        9.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1299",
+      "assetId": 8115,
+      "transform": [
+        -0.2998665850997471,
+        0.0,
+        0.9014322110622718,
+        0.0,
+        0.0,
+        0.95,
+        0.0,
+        0.0,
+        -0.9014322110622718,
+        0.0,
+        -0.2998665850997471,
+        0.0,
+        6.8,
+        0.55,
+        9.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1300",
+      "assetId": 8115,
+      "transform": [
+        -0.29986658509974745,
+        0.0,
+        -0.9014322110622717,
+        0.0,
+        0.0,
+        0.95,
+        0.0,
+        0.0,
+        0.9014322110622717,
+        0.0,
+        -0.29986658509974745,
+        0.0,
+        -6.8,
+        0.55,
+        -7.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "1301",
+      "assetId": 8115,
+      "transform": [
+        -0.2998665850997471,
+        0.0,
+        0.9014322110622718,
+        0.0,
+        0.0,
+        0.95,
+        0.0,
+        0.0,
+        -0.9014322110622718,
+        0.0,
+        -0.2998665850997471,
+        0.0,
+        6.8,
+        0.55,
+        -7.6,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    }
+  ],
+  "customAssets": [
+    {
+      "assetId": 8101,
+      "sourcePath": "assets_src/packs/zz_brass_candleholders/brass_candleholders_4k.gltf",
+      "metaPath": "assets_src/packs/zz_brass_candleholders/zz_brass_candleholders.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8102,
+      "sourcePath": "assets_src/packs/zz_brass_goblets/brass_goblets_4k.gltf",
+      "metaPath": "assets_src/packs/zz_brass_goblets/zz_brass_goblets.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8113,
+      "sourcePath": "assets_src/models/folding_wooden_stool/folding_wooden_stool_4k.gltf",
+      "metaPath": "assets_src/models/folding_wooden_stool/folding_wooden_stool.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8114,
+      "sourcePath": "assets_src/models/treasure_chest/treasure_chest_4k.gltf",
+      "metaPath": "assets_src/models/treasure_chest/treasure_chest.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8115,
+      "sourcePath": "assets_src/models/wine_barrel_01/wine_barrel_01_4k.gltf",
+      "metaPath": "assets_src/models/wine_barrel_01/wine_barrel_01.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8402,
+      "sourcePath": "assets_src/packs/zzzz_floor_cobble/floor_cobble.glb",
+      "metaPath": "assets_src/packs/zzzz_floor_cobble/zzzz_floor_cobble.meta.json",
+      "unitScale": 1.0
+    }
+  ],
+  "customTextures": [],
+  "materialOverrides": [],
+  "playerPose": {
+    "present": true,
+    "position": [
+      -1.0,
+      1.62,
+      28.0
+    ],
+    "yaw": 0.0,
+    "pitch": 0.0,
+    "mode": "walk"
+  }
+}

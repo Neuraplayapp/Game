@@ -1,0 +1,102 @@
+{
+  "name": "The Medieval Experience",
+  "version": 1,
+  "firstPersonHands": {
+    "progression": [
+      "bare_hands",
+      "knight_gloves_1"
+    ],
+    "armorSet": "knight_gloves_1",
+    "sets": {
+      "bare_hands": {
+        "label": "Bare hands",
+        "kind": "bare",
+        "rightMesh": "assets/hands/male_arm_r.obj",
+        "leftMesh": "assets/hands/male_arm_l.obj",
+        "textureSet": "assets/textures/hands_skin",
+        "roughness": 0.58,
+        "metallic": 0.0,
+        "scale": 1.0,
+        "twoHanded": true
+      },
+      "knight_gloves_1": {
+        "label": "Knight gloves 1",
+        "kind": "gloves",
+        "rightMesh": "assets/hands/knight_glove.obj",
+        "leftMesh": "assets/hands/knight_glove.obj",
+        "sleeveRightMesh": "assets/hands/knight_sleeve_r.obj",
+        "sleeveLeftMesh": "assets/hands/knight_sleeve_l.obj",
+        "textureSet": "assets/textures/hands_knight",
+        "sleeveTextureSet": "assets/textures/knight_sleeve",
+        "roughness": 1.0,
+        "metallic": 0.42,
+        "sleeveRoughness": 0.88,
+        "sleeveMetallic": 0.0,
+        "scale": 1.0,
+        "twoHanded": true,
+        "mirroredGlove": true
+      }
+    }
+  },
+  "demo": {
+    "title": "The Medieval Experience",
+    "startScene": "keep_courtyard",
+    "scenes": [
+      {
+        "id": "keep_courtyard",
+        "title": "Keep Courtyard",
+        "sceneFile": "projects/templates/keep_courtyard.scene.json"
+      },
+      {
+        "id": "great_hall",
+        "title": "Great Hall",
+        "sceneFile": "projects/templates/great_hall.scene.json"
+      },
+      {
+        "id": "gothic_library",
+        "title": "Gothic Library",
+        "sceneFile": "projects/templates/gothic_library.scene.json"
+      },
+      {
+        "id": "gothic_cathedral",
+        "title": "Gothic Cathedral",
+        "sceneFile": "projects/templates/gothic_cathedral.scene.json"
+      },
+      {
+        "id": "banquet_table",
+        "title": "Banquet Table",
+        "sceneFile": "projects/templates/banquet_table.scene.json"
+      },
+      {
+        "id": "village_ruins",
+        "title": "Village Ruins",
+        "sceneFile": "projects/templates/village_ruins.scene.json"
+      },
+      {
+        "id": "pier_shore",
+        "title": "Pier Shore",
+        "sceneFile": "projects/templates/pier_shore.scene.json"
+      },
+      {
+        "id": "palace",
+        "title": "Palace",
+        "sceneFile": "projects/templates/palace.scene.json"
+      },
+      {
+        "id": "dungeon",
+        "title": "Dungeon",
+        "sceneFile": "projects/templates/dungeon.scene.json"
+      },
+      {
+        "id": "castle_village",
+        "title": "Castle Village",
+        "sceneFile": "projects/templates/castle_village.scene.json"
+      },
+      {
+        "id": "hemlock_castle_town",
+        "title": "Hemlock Castle Town",
+        "sceneFile": "projects/templates/hemlock_castle_town.scene.json"
+      }
+    ]
+  }
+}

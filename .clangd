@@ -1,0 +1,64 @@
+# clangd configuration for the vk_triangle project.
+# The Visual Studio generator does not emit compile_commands.json, so the
+# include paths and defines below mirror the flags CMake uses for vk_triangle.
+CompileFlags:
+  Add:
+    - -std=c++20
+    - -fms-extensions
+    - -fms-compatibility
+    - -Wno-unknown-pragmas
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/imgui-src
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/imgui-src/backends
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/stb-src
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/fastgltf-src/include
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/glm-src
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/external/streamline/include
+    - -isystemC:/VulkanSDK/1.4.370.0/include
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/vk_bootstrap-src/src
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/vma-src/include
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/meshoptimizer-src/src
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/sdl3-build/include-revision
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/sdl3-src/include
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/jolt-src
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/nrd-src/Include
+    - -isystemC:/Users/sammy/Documents/Ny mapp (3)/build/windows-x64-release/_deps/sharc-src/include
+    - -IC:/Users/sammy/Documents/Ny mapp (3)/src
+    - -DWIN32
+    - -D_WINDOWS
+    - -DNOMINMAX
+    - -DWIN32_LEAN_AND_MEAN
+    - -DFASTGLTF_USE_64BIT_FLOAT=0
+    - -DNRD_STATIC_LIBRARY=1
+    - -DJPH_DEBUG
+    - -DJPH_FLOATING_POINT_EXCEPTIONS_ENABLED
+    - -DJPH_OBJECT_LAYER_BITS=16
+    - -DJPH_USE_CPU_COMPUTE
+    - -DJPH_DEBUG_RENDERER
+    - -DJPH_PROFILE_ENABLED
+    - -DJPH_OBJECT_STREAM
+    - -DJPH_USE_AVX2
+    - -DJPH_USE_AVX
+    - -DJPH_USE_SSE4_1
+    - -DJPH_USE_SSE4_2
+    - -DJPH_USE_LZCNT
+    - -DJPH_USE_TZCNT
+    - -DJPH_USE_F16C
+    - -DJPH_USE_FMADD
+---
+# Third-party code and generated build trees are not part of this project's
+# own diagnostics surface.
+If:
+  PathMatch: .*build/.*
+Diagnostics:
+  Suppress: "*"
+---
+If:
+  PathMatch: .*external/.*
+Diagnostics:
+  Suppress: "*"
+---
+# Third-party headers installed by CMake FetchContent under build/_deps.
+If:
+  PathMatch: .*_deps/.*
+Diagnostics:
+  Suppress: "*"

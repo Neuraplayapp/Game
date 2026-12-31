@@ -1,0 +1,25 @@
+{
+  "colliderType": "box",
+  "mass": 60.0,
+  "friction": 0.55,
+  "restitution": 0.05,
+  "destructible": true,
+  "snapGridMeters": 1.0,
+  "supportTag": "structure",
+  "breakStageAssetId": "",
+  "material": {
+    "porosity": 0.22,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  },
+  "assetId": 4235,
+  "phase": 4,
+  "importKind": "structure",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "source": "D:/ASSETS/Medieval_Inn.blend.zip:Inn01.blend",
+  "placeCenter": [
+    0.4169,
+    5.6157,
+    0.4946
+  ]
+}

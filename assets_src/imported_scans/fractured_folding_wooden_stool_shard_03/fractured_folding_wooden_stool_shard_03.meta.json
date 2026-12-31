@@ -1,0 +1,22 @@
+{
+  "colliderType": "convex",
+  "mass": 0.833,
+  "friction": 0.55,
+  "restitution": 0.08,
+  "destructible": false,
+  "snapGridMeters": 0.25,
+  "supportTag": "fractured",
+  "breakStageAssetId": "",
+  "fracturedParentId": "folding_wooden_stool",
+  "shardIndex": 3,
+  "shardOffsetInParent": [
+    0.13,
+    -0.182,
+    0.223
+  ],
+  "material": {
+    "porosity": 0.15,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  }
+}

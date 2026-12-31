@@ -1,0 +1,68 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "inn_shell_timber",
+  "source": "assets_src/buildings/inn_shell_timber/inn_shell_timber.glb",
+  "meta": "assets_src/buildings/inn_shell_timber/inn_shell_timber.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "generic",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -9.018528938293457,
+      0.0,
+      -9.882328033447266
+    ],
+    "boundsMax": [
+      8.6689453125,
+      10.108375549316406,
+      9.424683570861816
+    ],
+    "sizeMeters": [
+      17.687474250793457,
+      10.108375549316406,
+      19.307011604309082
+    ]
+  },
+  "validation": {
+    "triangles": 5854,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "inn_shell_timber[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "inn_shell_timber_mat",
+        "triangles": 5854,
+        "hasUV": true,
+        "boundaryEdges": 4662,
+        "nonManifoldEdges": 20,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 1,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

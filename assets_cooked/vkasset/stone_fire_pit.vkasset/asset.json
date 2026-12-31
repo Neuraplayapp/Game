@@ -1,0 +1,68 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "stone_fire_pit",
+  "source": "assets_src/buildings/stone_fire_pit/stone_fire_pit.glb",
+  "meta": "assets_src/buildings/stone_fire_pit/stone_fire_pit.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "ashlar_block",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -0.7242481112480164,
+      0.0,
+      -0.716617226600647
+    ],
+    "boundsMax": [
+      0.7242481112480164,
+      0.38832607865333557,
+      0.716617226600647
+    ],
+    "sizeMeters": [
+      1.4484962224960327,
+      0.38832607865333557,
+      1.433234453201294
+    ]
+  },
+  "validation": {
+    "triangles": 3887,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "texturedMesh.002[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "stone_fire_pit",
+        "triangles": 3887,
+        "hasUV": true,
+        "boundaryEdges": 137,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 1,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

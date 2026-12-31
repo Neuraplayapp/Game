@@ -1,0 +1,68 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "inn_shell_windows",
+  "source": "assets_src/buildings/inn_shell_windows/inn_shell_windows.glb",
+  "meta": "assets_src/buildings/inn_shell_windows/inn_shell_windows.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "glass",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -7.8352437019348145,
+      3.583808183670044,
+      -8.507823944091797
+    ],
+    "boundsMax": [
+      8.669025421142578,
+      7.647538185119629,
+      9.497077941894531
+    ],
+    "sizeMeters": [
+      16.504269123077393,
+      4.063730001449585,
+      18.004901885986328
+    ]
+  },
+  "validation": {
+    "triangles": 6656,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "inn_shell_windows[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "inn_shell_windows_mat",
+        "triangles": 6656,
+        "hasUV": true,
+        "boundaryEdges": 3584,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 1,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

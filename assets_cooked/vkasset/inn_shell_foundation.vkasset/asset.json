@@ -1,0 +1,68 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "inn_shell_foundation",
+  "source": "assets_src/buildings/inn_shell_foundation/inn_shell_foundation.glb",
+  "meta": "assets_src/buildings/inn_shell_foundation/inn_shell_foundation.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "generic",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -7.786559581756592,
+      1.128791332244873,
+      -8.438974380493164
+    ],
+    "boundsMax": [
+      8.637181282043457,
+      2.8386967182159424,
+      9.464543342590332
+    ],
+    "sizeMeters": [
+      16.42374086380005,
+      1.7099053859710693,
+      17.903517723083496
+    ]
+  },
+  "validation": {
+    "triangles": 48,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "inn_shell_foundation[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "inn_shell_foundation_mat",
+        "triangles": 48,
+        "hasUV": true,
+        "boundaryEdges": 28,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 1,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

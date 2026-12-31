@@ -1,0 +1,10 @@
+IESNA:LM-63-2002
+[TEST] vk_triangle authored synthetic photometry
+[MANUFAC] vk_triangle
+[LUMINAIRE] Downlight spot (narrow, ~30 deg beam)
+[LAMP] synthetic 1000 lm reference
+TILT=NONE
+1 1000 1.0 19 1 1 2 0.16 0.16 0.0 1.0 1.0 12.0
+0 5 10 15 20 25 30 35 40 45 50 55 60 65 70 75 80 85 90
+0
+1000 960 850 680 470 280 140 60 20 5 0 0 0 0 0 0 0 0 0

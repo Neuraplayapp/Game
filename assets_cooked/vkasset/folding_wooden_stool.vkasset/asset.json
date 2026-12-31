@@ -1,0 +1,204 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "folding_wooden_stool",
+  "source": "assets_src/models/folding_wooden_stool/folding_wooden_stool_4k.gltf",
+  "meta": "",
+  "licence": "unknown",
+  "materialClass": "plank_door",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -0.2630695104598999,
+      3.3736228942871094e-05,
+      -0.2718648910522461
+    ],
+    "boundsMax": [
+      0.26476430892944336,
+      0.44200223684310913,
+      0.2752189040184021
+    ],
+    "sizeMeters": [
+      0.5278338193893433,
+      0.44196850061416626,
+      0.5470837950706482
+    ]
+  },
+  "validation": {
+    "triangles": 6324,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 4096,
+    "elements": [
+      {
+        "element": "Plane[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "folding_wooden_stool",
+        "triangles": 6324,
+        "hasUV": true,
+        "boundaryEdges": 3096,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ]
+  },
+  "fracture": {
+    "shards": [
+      {
+        "file": "assets_src/imported_scans/fractured_folding_wooden_stool_shard_00/fractured_folding_wooden_stool_shard_00.glb",
+        "triangles": 2932,
+        "boundsMin": [
+          -0.2630695104598999,
+          -0.0006643957458436489,
+          0.0892104059457779
+        ],
+        "boundsMax": [
+          0.006125733256340027,
+          0.44596564769744873,
+          0.2752189040184021
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_folding_wooden_stool_shard_01/fractured_folding_wooden_stool_shard_01.glb",
+        "triangles": 3592,
+        "boundsMin": [
+          -0.26231950521469116,
+          0.11707031726837158,
+          -0.1082661971449852
+        ],
+        "boundsMax": [
+          0.006125733256340027,
+          0.44596540927886963,
+          0.09650485962629318
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_folding_wooden_stool_shard_02/fractured_folding_wooden_stool_shard_02.glb",
+        "triangles": 2976,
+        "boundsMin": [
+          -0.2625839114189148,
+          -0.0006642891094088554,
+          -0.2718648910522461
+        ],
+        "boundsMax": [
+          0.006125733256340027,
+          0.44596564769744873,
+          -0.08585639297962189
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_folding_wooden_stool_shard_03/fractured_folding_wooden_stool_shard_03.glb",
+        "triangles": 2932,
+        "boundsMin": [
+          -0.00443093478679657,
+          -0.0006644418463110924,
+          0.0892104059457779
+        ],
+        "boundsMax": [
+          0.26476430892944336,
+          0.4459656774997711,
+          0.2752189040184021
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_folding_wooden_stool_shard_04/fractured_folding_wooden_stool_shard_04.glb",
+        "triangles": 3572,
+        "boundsMin": [
+          -0.00443093478679657,
+          0.11707033216953278,
+          -0.10946052521467209
+        ],
+        "boundsMax": [
+          0.2641032934188843,
+          0.44596537947654724,
+          0.09650485962629318
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_folding_wooden_stool_shard_05/fractured_folding_wooden_stool_shard_05.glb",
+        "triangles": 2920,
+        "boundsMin": [
+          -0.00443093478679657,
+          -0.0006642946973443031,
+          -0.2718648910522461
+        ],
+        "boundsMax": [
+          0.26429352164268494,
+          0.4459656774997711,
+          -0.08585639297962189
+        ]
+      }
+    ],
+    "bonds": [
+      {
+        "a": 0,
+        "b": 1,
+        "contactM2": 0.002747
+      },
+      {
+        "a": 0,
+        "b": 3,
+        "contactM2": 0.002937
+      },
+      {
+        "a": 0,
+        "b": 4,
+        "contactM2": 0.000291
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "contactM2": 0.004268
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "contactM2": 0.000291
+      },
+      {
+        "a": 1,
+        "b": 4,
+        "contactM2": 0.002396
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "contactM2": 0.000452
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "contactM2": 0.000465
+      },
+      {
+        "a": 2,
+        "b": 5,
+        "contactM2": 0.002937
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "contactM2": 0.002748
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "contactM2": 0.00439
+      }
+    ],
+    "interiorMaterial": "aged_oak",
+    "note": "existing shard set registered"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

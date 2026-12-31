@@ -1,0 +1,68 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "large_iron_gate_bolt",
+  "source": "assets_src/buildings/large_iron_gate_bolt/large_iron_gate_bolt.glb",
+  "meta": "assets_src/buildings/large_iron_gate_bolt/large_iron_gate_bolt.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "iron",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -0.11991806328296661,
+      0.0,
+      -0.006350038573145866
+    ],
+    "boundsMax": [
+      0.11991806328296661,
+      0.11250239610671997,
+      0.006350040435791016
+    ],
+    "sizeMeters": [
+      0.23983612656593323,
+      0.11250239610671997,
+      0.012700079008936882
+    ]
+  },
+  "validation": {
+    "triangles": 408,
+    "solid": true,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "iron_gate_01_bolt[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "large_iron_gate",
+        "triangles": 408,
+        "hasUV": true,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "solid": true
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 1,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

@@ -1,0 +1,122 @@
+{
+    "version": 6,
+    "cmakeMinimumRequired": {
+        "major": 3,
+        "minor": 25,
+        "patch": 0
+    },
+    "configurePresets": [
+        {
+            "name": "windows-x64-debug",
+            "displayName": "Windows x64 Debug (Visual Studio 2022)",
+            "description": "Debug build of vk_triangle using the Visual Studio 17 2022 generator",
+            "generator": "Visual Studio 17 2022",
+            "architecture": {
+                "value": "x64",
+                "strategy": "set"
+            },
+            "binaryDir": "${sourceDir}/build/windows-x64-debug",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug"
+            }
+        },
+        {
+            "name": "windows-x64-release",
+            "displayName": "Windows x64 Release (Visual Studio 2022)",
+            "description": "Release build of vk_triangle using the Visual Studio 17 2022 generator",
+            "generator": "Visual Studio 17 2022",
+            "architecture": {
+                "value": "x64",
+                "strategy": "set"
+            },
+            "binaryDir": "${sourceDir}/build/windows-x64-release",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release"
+            }
+        },
+        {
+            "name": "windows-x64-release-work",
+            "displayName": "Windows x64 Release, agent work build (isolated binary dir)",
+            "description": "Release build in its own binary dir; reuses dependency sources from the shared build",
+            "generator": "Visual Studio 17 2022",
+            "architecture": {
+                "value": "x64",
+                "strategy": "set"
+            },
+            "binaryDir": "${sourceDir}/build/windows-x64-release-work",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "FETCHCONTENT_FULLY_DISCONNECTED": "ON",
+                "FETCHCONTENT_SOURCE_DIR_SDL3": "${sourceDir}/build/windows-x64-release/_deps/sdl3-src",
+                "FETCHCONTENT_SOURCE_DIR_VK_BOOTSTRAP": "${sourceDir}/build/windows-x64-release/_deps/vk_bootstrap-src",
+                "FETCHCONTENT_SOURCE_DIR_VMA": "${sourceDir}/build/windows-x64-release/_deps/vma-src",
+                "FETCHCONTENT_SOURCE_DIR_FASTGLTF": "${sourceDir}/build/windows-x64-release/_deps/fastgltf-src",
+                "FETCHCONTENT_SOURCE_DIR_GLM": "${sourceDir}/build/windows-x64-release/_deps/glm-src",
+                "FETCHCONTENT_SOURCE_DIR_MESHOPTIMIZER": "${sourceDir}/build/windows-x64-release/_deps/meshoptimizer-src",
+                "FETCHCONTENT_SOURCE_DIR_JOLT": "${sourceDir}/build/windows-x64-release/_deps/jolt-src",
+                "FETCHCONTENT_SOURCE_DIR_STB": "${sourceDir}/build/windows-x64-release/_deps/stb-src",
+                "FETCHCONTENT_SOURCE_DIR_IMGUI": "${sourceDir}/build/windows-x64-release/_deps/imgui-src",
+                "FETCHCONTENT_SOURCE_DIR_NRD": "${sourceDir}/build/windows-x64-release/_deps/nrd-src",
+                "FETCHCONTENT_SOURCE_DIR_SHARC": "${sourceDir}/build/windows-x64-release/_deps/sharc-src",
+                "FETCHCONTENT_SOURCE_DIR_SHADERMAKE": "${sourceDir}/build/windows-x64-release/_deps/shadermake-src",
+                "FETCHCONTENT_SOURCE_DIR_MATHLIB": "${sourceDir}/build/windows-x64-release/_deps/mathlib-src",
+                "FETCHCONTENT_SOURCE_DIR_DXC": "${sourceDir}/build/windows-x64-release/_deps/dxc-src"
+            }
+        },
+        {
+            "name": "windows-x64-release-e12",
+            "displayName": "Windows x64 Release, isolated work build (reuses dependency sources)",
+            "description": "Release build in its own binary dir to avoid clashing with concurrent agents",
+            "generator": "Visual Studio 17 2022",
+            "architecture": {
+                "value": "x64",
+                "strategy": "set"
+            },
+            "binaryDir": "${sourceDir}/build/windows-x64-release-e12",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "FETCHCONTENT_FULLY_DISCONNECTED": "ON",
+                "FETCHCONTENT_SOURCE_DIR_SDL3": "${sourceDir}/build/windows-x64-release/_deps/sdl3-src",
+                "FETCHCONTENT_SOURCE_DIR_VK_BOOTSTRAP": "${sourceDir}/build/windows-x64-release/_deps/vk_bootstrap-src",
+                "FETCHCONTENT_SOURCE_DIR_VMA": "${sourceDir}/build/windows-x64-release/_deps/vma-src",
+                "FETCHCONTENT_SOURCE_DIR_FASTGLTF": "${sourceDir}/build/windows-x64-release/_deps/fastgltf-src",
+                "FETCHCONTENT_SOURCE_DIR_GLM": "${sourceDir}/build/windows-x64-release/_deps/glm-src",
+                "FETCHCONTENT_SOURCE_DIR_MESHOPTIMIZER": "${sourceDir}/build/windows-x64-release/_deps/meshoptimizer-src",
+                "FETCHCONTENT_SOURCE_DIR_JOLT": "${sourceDir}/build/windows-x64-release/_deps/jolt-src",
+                "FETCHCONTENT_SOURCE_DIR_STB": "${sourceDir}/build/windows-x64-release/_deps/stb-src",
+                "FETCHCONTENT_SOURCE_DIR_IMGUI": "${sourceDir}/build/windows-x64-release/_deps/imgui-src",
+                "FETCHCONTENT_SOURCE_DIR_NRD": "${sourceDir}/build/windows-x64-release/_deps/nrd-src",
+                "FETCHCONTENT_SOURCE_DIR_SHARC": "${sourceDir}/build/windows-x64-release/_deps/sharc-src",
+                "FETCHCONTENT_SOURCE_DIR_SHADERMAKE": "${sourceDir}/build/windows-x64-release/_deps/shadermake-src",
+                "FETCHCONTENT_SOURCE_DIR_MATHLIB": "${sourceDir}/build/windows-x64-release/_deps/mathlib-src",
+                "FETCHCONTENT_SOURCE_DIR_DXC": "${sourceDir}/build/windows-x64-release/_deps/dxc-src"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "windows-x64-debug",
+            "displayName": "Build Windows x64 Debug",
+            "configurePreset": "windows-x64-debug",
+            "configuration": "Debug"
+        },
+        {
+            "name": "windows-x64-release",
+            "displayName": "Build Windows x64 Release",
+            "configurePreset": "windows-x64-release",
+            "configuration": "Release"
+        },
+        {
+            "name": "windows-x64-release-work",
+            "displayName": "Build isolated agent Release work build",
+            "configurePreset": "windows-x64-release-work",
+            "configuration": "Release"
+        },
+        {
+            "name": "windows-x64-release-e12",
+            "displayName": "Build isolated Release work build",
+            "configurePreset": "windows-x64-release-e12",
+            "configuration": "Release"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+  "colliderType": "box",
+  "mass": 2.5,
+  "friction": 0.5,
+  "restitution": 0.08,
+  "destructible": false,
+  "snapGridMeters": 0.5,
+  "supportTag": "prop",
+  "breakStageAssetId": "",
+  "material": {
+    "porosity": 0.0,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  }
+}

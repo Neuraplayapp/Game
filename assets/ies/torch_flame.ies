@@ -1,0 +1,10 @@
+IESNA:LM-63-2002
+[TEST] vk_triangle authored synthetic photometry
+[MANUFAC] vk_triangle
+[LUMINAIRE] Torch flame (broad 120 deg, no light above 120 deg)
+[LAMP] synthetic flame reference
+TILT=NONE
+1 250 1.0 13 1 1 2 0.08 0.08 0.0 1.0 1.0 6.0
+0 10 20 30 40 50 60 70 80 90 100 110 120
+0
+900 885 860 820 770 700 610 500 380 240 120 40 10

@@ -1,0 +1,162 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [
+    6,
+    3,
+    6
+  ],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "flat",
+  "csgOps": [],
+  "instances": [
+    {
+      "id": "8120",
+      "assetId": 8120,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        20.76,
+        0.0,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "8125",
+      "assetId": 8125,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -14.2894,
+        1.8149,
+        -16.5013,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "8126",
+      "assetId": 8126,
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -12.7102,
+        1.8149,
+        -16.5013,
+        1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    }
+  ],
+  "customAssets": [
+    {
+      "assetId": 8120,
+      "sourcePath": "assets_src/packs/zzzz_classic_great_hall/classic_great_hall.glb",
+      "metaPath": "assets_src/packs/zzzz_classic_great_hall/zzzz_classic_great_hall.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8125,
+      "sourcePath": "assets_src/packs/zzzz_great_hall_door_l/great_hall_door_l.glb",
+      "metaPath": "assets_src/packs/zzzz_great_hall_door_l/zzzz_great_hall_door_l.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8126,
+      "sourcePath": "assets_src/packs/zzzz_great_hall_door_r/great_hall_door_r.glb",
+      "metaPath": "assets_src/packs/zzzz_great_hall_door_r/zzzz_great_hall_door_r.meta.json",
+      "unitScale": 1.0
+    }
+  ],
+  "customTextures": [],
+  "materialOverrides": [],
+  "playerPose": {
+    "present": true,
+    "position": [
+      -12.0,
+      1.64,
+      8.0
+    ],
+    "yaw": 0.0,
+    "pitch": 0.0,
+    "mode": "walk"
+  }
+}

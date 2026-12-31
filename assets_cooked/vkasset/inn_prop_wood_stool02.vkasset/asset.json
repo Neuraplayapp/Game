@@ -1,0 +1,68 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "inn_prop_wood_stool02",
+  "source": "assets_src/buildings/inn_prop_wood_stool02/inn_prop_wood_stool02.glb",
+  "meta": "assets_src/buildings/inn_prop_wood_stool02/inn_prop_wood_stool02.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "plank_door",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -0.30104875564575195,
+      0.0,
+      -0.3009539544582367
+    ],
+    "boundsMax": [
+      0.30104875564575195,
+      1.1375595331192017,
+      0.3009539544582367
+    ],
+    "sizeMeters": [
+      0.6020975112915039,
+      1.1375595331192017,
+      0.6019079089164734
+    ]
+  },
+  "validation": {
+    "triangles": 102,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "Cube[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "inn_prop_wood_stool02_mat",
+        "triangles": 102,
+        "hasUV": true,
+        "boundaryEdges": 52,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 1,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "aged_oak",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

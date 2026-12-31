@@ -1,0 +1,10 @@
+IESNA:LM-63-2002
+[TEST] vk_triangle authored synthetic photometry
+[MANUFAC] vk_triangle
+[LUMINAIRE] Candle (isotropic, 12 lm total)
+[LAMP] 12 lm reference candle
+TILT=NONE
+1 12 1.0 19 1 1 2 0.04 0.04 0.0 1.0 1.0 3.0
+0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 170 180
+0
+0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955 0.955

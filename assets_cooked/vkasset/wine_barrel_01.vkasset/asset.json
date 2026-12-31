@@ -1,0 +1,350 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "wine_barrel_01",
+  "source": "assets_src/models/wine_barrel_01/wine_barrel_01_4k.gltf",
+  "meta": "",
+  "licence": "unknown",
+  "materialClass": "plank_door",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -0.37094923853874207,
+      0.0006841719150543213,
+      -0.37095293402671814
+    ],
+    "boundsMax": [
+      0.3709522783756256,
+      0.8719475269317627,
+      0.38508278131484985
+    ],
+    "sizeMeters": [
+      0.7419015169143677,
+      0.8712633550167084,
+      0.756035715341568
+    ]
+  },
+  "validation": {
+    "triangles": 10820,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 4096,
+    "elements": [
+      {
+        "element": "DiameterSmall.012[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "wine_barrel_01",
+        "triangles": 224,
+        "hasUV": true,
+        "boundaryEdges": 288,
+        "nonManifoldEdges": 0,
+        "solid": false
+      },
+      {
+        "element": "Cylinder.014[0]",
+        "meshIndex": 1,
+        "primitive": 0,
+        "material": "wine_barrel_01",
+        "triangles": 168,
+        "hasUV": true,
+        "boundaryEdges": 52,
+        "nonManifoldEdges": 0,
+        "solid": false
+      },
+      {
+        "element": "Plane.006[0]",
+        "meshIndex": 2,
+        "primitive": 0,
+        "material": "wine_barrel_01",
+        "triangles": 10204,
+        "hasUV": true,
+        "boundaryEdges": 7362,
+        "nonManifoldEdges": 0,
+        "solid": false
+      },
+      {
+        "element": "DiameterSmall.004[0]",
+        "meshIndex": 3,
+        "primitive": 0,
+        "material": "wine_barrel_01",
+        "triangles": 224,
+        "hasUV": true,
+        "boundaryEdges": 288,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ]
+  },
+  "fracture": {
+    "shards": [
+      {
+        "file": "assets_src/imported_scans/fractured_wine_barrel_01_shard_00/fractured_wine_barrel_01_shard_00.glb",
+        "triangles": 3868,
+        "boundsMin": [
+          -0.3774118721485138,
+          0.0006842315196990967,
+          -0.03555848076939583
+        ],
+        "boundsMax": [
+          0.28936323523521423,
+          0.8719474673271179,
+          0.3774133324623108
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_wine_barrel_01_shard_01/fractured_wine_barrel_01_shard_01.glb",
+        "triangles": 2572,
+        "boundsMin": [
+          -0.377412885427475,
+          0.42760324478149414,
+          -0.0011895943898707628
+        ],
+        "boundsMax": [
+          0.20652590692043304,
+          0.8719475269317627,
+          0.37741532921791077
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_wine_barrel_01_shard_02/fractured_wine_barrel_01_shard_02.glb",
+        "triangles": 3428,
+        "boundsMin": [
+          -0.3774169683456421,
+          0.000684201717376709,
+          -0.3774425685405731
+        ],
+        "boundsMax": [
+          0.28936323523521423,
+          0.8719474673271179,
+          0.10007519274950027
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_wine_barrel_01_shard_03/fractured_wine_barrel_01_shard_03.glb",
+        "triangles": 3744,
+        "boundsMin": [
+          -0.3783682584762573,
+          0.000684201717376709,
+          -0.37851327657699585
+        ],
+        "boundsMax": [
+          0.28936314582824707,
+          0.8806601762771606,
+          0.10007515549659729
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_wine_barrel_01_shard_04/fractured_wine_barrel_01_shard_04.glb",
+        "triangles": 5032,
+        "boundsMin": [
+          -0.0410851314663887,
+          -0.008028462529182434,
+          -0.04038926586508751
+        ],
+        "boundsMax": [
+          0.37837129831314087,
+          0.8719474077224731,
+          0.39264315366744995
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_wine_barrel_01_shard_05/fractured_wine_barrel_01_shard_05.glb",
+        "triangles": 3264,
+        "boundsMin": [
+          -0.20746926963329315,
+          0.42760324478149414,
+          -0.000495418906211853
+        ],
+        "boundsMax": [
+          0.37837129831314087,
+          0.8806601762771606,
+          0.39264315366744995
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_wine_barrel_01_shard_06/fractured_wine_barrel_01_shard_06.glb",
+        "triangles": 5772,
+        "boundsMin": [
+          -0.3457472026348114,
+          0.0006841719150543213,
+          -0.37742096185684204
+        ],
+        "boundsMax": [
+          0.37746769189834595,
+          0.44502848386764526,
+          0.3457450866699219
+        ]
+      },
+      {
+        "file": "assets_src/imported_scans/fractured_wine_barrel_01_shard_07/fractured_wine_barrel_01_shard_07.glb",
+        "triangles": 4636,
+        "boundsMin": [
+          -0.33076950907707214,
+          0.000684201717376709,
+          -0.3774210214614868
+        ],
+        "boundsMax": [
+          0.3774687647819519,
+          0.8719474673271179,
+          0.3307664394378662
+        ]
+      }
+    ],
+    "bonds": [
+      {
+        "a": 0,
+        "b": 1,
+        "contactM2": 0.111782
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "contactM2": 0.095263
+      },
+      {
+        "a": 0,
+        "b": 3,
+        "contactM2": 0.095263
+      },
+      {
+        "a": 0,
+        "b": 4,
+        "contactM2": 0.135235
+      },
+      {
+        "a": 0,
+        "b": 5,
+        "contactM2": 0.095493
+      },
+      {
+        "a": 0,
+        "b": 6,
+        "contactM2": 0.122075
+      },
+      {
+        "a": 0,
+        "b": 7,
+        "contactM2": 0.220409
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "contactM2": 0.034007
+      },
+      {
+        "a": 1,
+        "b": 3,
+        "contactM2": 0.034007
+      },
+      {
+        "a": 1,
+        "b": 4,
+        "contactM2": 0.049532
+      },
+      {
+        "a": 1,
+        "b": 5,
+        "contactM2": 0.080188
+      },
+      {
+        "a": 1,
+        "b": 6,
+        "contactM2": 0.007859
+      },
+      {
+        "a": 1,
+        "b": 7,
+        "contactM2": 0.091078
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "contactM2": 0.304532
+      },
+      {
+        "a": 2,
+        "b": 4,
+        "contactM2": 0.05012
+      },
+      {
+        "a": 2,
+        "b": 5,
+        "contactM2": 0.028936
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "contactM2": 0.151337
+      },
+      {
+        "a": 2,
+        "b": 7,
+        "contactM2": 0.283835
+      },
+      {
+        "a": 3,
+        "b": 4,
+        "contactM2": 0.05012
+      },
+      {
+        "a": 3,
+        "b": 5,
+        "contactM2": 0.029478
+      },
+      {
+        "a": 3,
+        "b": 6,
+        "contactM2": 0.151337
+      },
+      {
+        "a": 3,
+        "b": 7,
+        "contactM2": 0.283835
+      },
+      {
+        "a": 4,
+        "b": 5,
+        "contactM2": 0.084305
+      },
+      {
+        "a": 4,
+        "b": 6,
+        "contactM2": 0.082705
+      },
+      {
+        "a": 4,
+        "b": 7,
+        "contactM2": 0.15289
+      },
+      {
+        "a": 5,
+        "b": 6,
+        "contactM2": 0.008292
+      },
+      {
+        "a": 5,
+        "b": 7,
+        "contactM2": 0.098669
+      },
+      {
+        "a": 6,
+        "b": 7,
+        "contactM2": 0.246239
+      }
+    ],
+    "interiorMaterial": "aged_oak",
+    "note": "existing shard set registered"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

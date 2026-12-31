@@ -1,0 +1,20 @@
+{
+  "colliderType": "box",
+  "mass": 140.0,
+  "friction": 0.65,
+  "restitution": 0.04,
+  "destructible": true,
+  "snapGridMeters": 1.0,
+  "supportTag": "structure",
+  "breakStageAssetId": "",
+  "material": {
+    "porosity": 0.1,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  },
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+  "phase": 4,
+  "importKind": "structure",
+  "assetId": 4226
+}

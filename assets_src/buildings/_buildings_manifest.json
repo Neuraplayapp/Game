@@ -1,0 +1,815 @@
+{
+  "assets": [
+    {
+      "name": "cannon_01",
+      "folder": "assets_src/buildings/cannon_01",
+      "glb": "assets_src/buildings/cannon_01/cannon_01.glb",
+      "meta": "assets_src/buildings/cannon_01/cannon_01.meta.json",
+      "tris": 41444,
+      "sizeMeters": [
+        1.233,
+        0.767,
+        2.303
+      ],
+      "kind": "cannon",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/cannon_01_4k.blend.zip",
+      "sourceArchive": "D:/ASSETS/cannon_01_4k.blend.zip",
+      "texcap": 2048,
+      "assetId": 4230
+    },
+    {
+      "name": "inn_prop_wood_bench01",
+      "folder": "assets_src/buildings/inn_prop_wood_bench01",
+      "glb": "assets_src/buildings/inn_prop_wood_bench01/inn_prop_wood_bench01.glb",
+      "tris": 228,
+      "sizeMeters": [
+        0.605,
+        0.766,
+        2.64
+      ],
+      "kind": "prop",
+      "mass": 30.0,
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/Medieval_Inn.blend.zip:Bench01.blend",
+      "texcap": 1024,
+      "assetId": 4238,
+      "meta": "assets_src/buildings/inn_prop_wood_bench01/inn_prop_wood_bench01.meta.json"
+    },
+    {
+      "name": "inn_prop_wood_bench03",
+      "folder": "assets_src/buildings/inn_prop_wood_bench03",
+      "glb": "assets_src/buildings/inn_prop_wood_bench03/inn_prop_wood_bench03.glb",
+      "tris": 4606,
+      "sizeMeters": [
+        0.828,
+        1.369,
+        2.918
+      ],
+      "kind": "prop",
+      "mass": 35.0,
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/Medieval_Inn.blend.zip:Bench03.blend",
+      "texcap": 1024,
+      "assetId": 4239,
+      "meta": "assets_src/buildings/inn_prop_wood_bench03/inn_prop_wood_bench03.meta.json"
+    },
+    {
+      "name": "inn_prop_wood_shelf01",
+      "folder": "assets_src/buildings/inn_prop_wood_shelf01",
+      "glb": "assets_src/buildings/inn_prop_wood_shelf01/inn_prop_wood_shelf01.glb",
+      "tris": 654,
+      "sizeMeters": [
+        1.079,
+        3.067,
+        2.101
+      ],
+      "kind": "prop",
+      "mass": 25.0,
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/Medieval_Inn.blend.zip:Shelf01.blend",
+      "texcap": 1024,
+      "assetId": 4241,
+      "meta": "assets_src/buildings/inn_prop_wood_shelf01/inn_prop_wood_shelf01.meta.json"
+    },
+    {
+      "name": "inn_prop_wood_stool02",
+      "folder": "assets_src/buildings/inn_prop_wood_stool02",
+      "glb": "assets_src/buildings/inn_prop_wood_stool02/inn_prop_wood_stool02.glb",
+      "tris": 102,
+      "sizeMeters": [
+        0.602,
+        1.138,
+        0.602
+      ],
+      "kind": "prop",
+      "mass": 10.0,
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/Medieval_Inn.blend.zip:Stool02.blend",
+      "texcap": 1024,
+      "assetId": 4240,
+      "meta": "assets_src/buildings/inn_prop_wood_stool02/inn_prop_wood_stool02.meta.json"
+    },
+    {
+      "name": "inn_prop_wood_table01",
+      "folder": "assets_src/buildings/inn_prop_wood_table01",
+      "glb": "assets_src/buildings/inn_prop_wood_table01/inn_prop_wood_table01.glb",
+      "tris": 232,
+      "sizeMeters": [
+        3.479,
+        1.142,
+        1.428
+      ],
+      "kind": "prop",
+      "mass": 60.0,
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/Medieval_Inn.blend.zip:Table01.blend",
+      "texcap": 1024,
+      "assetId": 4236,
+      "meta": "assets_src/buildings/inn_prop_wood_table01/inn_prop_wood_table01.meta.json"
+    },
+    {
+      "name": "inn_prop_wood_tableset01",
+      "folder": "assets_src/buildings/inn_prop_wood_tableset01",
+      "glb": "assets_src/buildings/inn_prop_wood_tableset01/inn_prop_wood_tableset01.glb",
+      "tris": 2828,
+      "sizeMeters": [
+        3.331,
+        1.282,
+        3.865
+      ],
+      "kind": "prop",
+      "mass": 80.0,
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/Medieval_Inn.blend.zip:TableSet01.blend",
+      "texcap": 1024,
+      "assetId": 4237,
+      "meta": "assets_src/buildings/inn_prop_wood_tableset01/inn_prop_wood_tableset01.meta.json"
+    },
+    {
+      "name": "inn_shell_foundation",
+      "folder": "assets_src/buildings/inn_shell_foundation",
+      "glb": "assets_src/buildings/inn_shell_foundation/inn_shell_foundation.glb",
+      "tris": 48,
+      "sizeMeters": [
+        16.424,
+        3.999,
+        17.904
+      ],
+      "placeCenter": [
+        0.4253,
+        3.1283,
+        0.5128
+      ],
+      "texset": "cobblestone",
+      "group": "inn_shell_foundation",
+      "kind": "foundation",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/Medieval_Inn.blend.zip:Inn01.blend",
+      "texcap": 1024,
+      "supportTag": "foundation",
+      "mass": 120.0,
+      "friction": 0.7,
+      "restitution": 0.03,
+      "porosity": 0.15,
+      "assetId": 4231,
+      "meta": "assets_src/buildings/inn_shell_foundation/inn_shell_foundation.meta.json"
+    },
+    {
+      "name": "inn_shell_roof",
+      "folder": "assets_src/buildings/inn_shell_roof",
+      "glb": "assets_src/buildings/inn_shell_roof/inn_shell_roof.glb",
+      "tris": 2084,
+      "sizeMeters": [
+        17.319,
+        6.867,
+        18.626
+      ],
+      "placeCenter": [
+        0.3592,
+        7.041,
+        0.6872
+      ],
+      "texset": "slate_roof",
+      "group": "inn_shell_roof",
+      "kind": "roof",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/Medieval_Inn.blend.zip:Inn01.blend",
+      "texcap": 1024,
+      "supportTag": "roof",
+      "mass": 140.0,
+      "friction": 0.6,
+      "restitution": 0.05,
+      "porosity": 0.06,
+      "assetId": 4234,
+      "meta": "assets_src/buildings/inn_shell_roof/inn_shell_roof.meta.json"
+    },
+    {
+      "name": "inn_shell_stone",
+      "folder": "assets_src/buildings/inn_shell_stone",
+      "glb": "assets_src/buildings/inn_shell_stone/inn_shell_stone.glb",
+      "tris": 918,
+      "sizeMeters": [
+        16.323,
+        6.616,
+        19.404
+      ],
+      "placeCenter": [
+        0.4168,
+        3.5132,
+        -0.2982
+      ],
+      "texset": "ashlar_stone",
+      "group": "inn_shell_stone",
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/Medieval_Inn.blend.zip:Inn01.blend",
+      "texcap": 1024,
+      "supportTag": "structure",
+      "mass": 260.0,
+      "friction": 0.65,
+      "restitution": 0.04,
+      "porosity": 0.1,
+      "assetId": 4232,
+      "meta": "assets_src/buildings/inn_shell_stone/inn_shell_stone.meta.json"
+    },
+    {
+      "name": "inn_shell_timber",
+      "folder": "assets_src/buildings/inn_shell_timber",
+      "glb": "assets_src/buildings/inn_shell_timber/inn_shell_timber.glb",
+      "tris": 5854,
+      "sizeMeters": [
+        17.687,
+        10.108,
+        19.307
+      ],
+      "placeCenter": [
+        -0.1748,
+        5.0542,
+        -0.2288
+      ],
+      "texset": "aged_oak",
+      "group": "inn_shell_timber",
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/Medieval_Inn.blend.zip:Inn01.blend",
+      "texcap": 1024,
+      "supportTag": "structure",
+      "mass": 180.0,
+      "friction": 0.6,
+      "restitution": 0.05,
+      "porosity": 0.25,
+      "assetId": 4233,
+      "meta": "assets_src/buildings/inn_shell_timber/inn_shell_timber.meta.json"
+    },
+    {
+      "name": "inn_shell_windows",
+      "folder": "assets_src/buildings/inn_shell_windows",
+      "glb": "assets_src/buildings/inn_shell_windows/inn_shell_windows.glb",
+      "tris": 6656,
+      "sizeMeters": [
+        16.504,
+        4.064,
+        18.005
+      ],
+      "placeCenter": [
+        0.4169,
+        5.6157,
+        0.4946
+      ],
+      "texset": "aged_oak",
+      "group": "inn_shell_windows",
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/Medieval_Inn.blend.zip:Inn01.blend",
+      "texcap": 1024,
+      "supportTag": "structure",
+      "mass": 60.0,
+      "friction": 0.55,
+      "restitution": 0.05,
+      "porosity": 0.22,
+      "assetId": 4235,
+      "meta": "assets_src/buildings/inn_shell_windows/inn_shell_windows.meta.json"
+    },
+    {
+      "name": "large_castle_door_frame",
+      "folder": "assets_src/buildings/large_castle_door_frame",
+      "glb": "assets_src/buildings/large_castle_door_frame/large_castle_door_frame.glb",
+      "meta": "assets_src/buildings/large_castle_door_frame/large_castle_door_frame.meta.json",
+      "tris": 880,
+      "sizeMeters": [
+        2.012,
+        2.965,
+        0.129
+      ],
+      "kind": "door",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/large_castle_door_4k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/large_castle_door_4k.gltf.zip",
+      "texcap": 2048,
+      "assetId": 4200
+    },
+    {
+      "name": "large_castle_door_left",
+      "folder": "assets_src/buildings/large_castle_door_left",
+      "glb": "assets_src/buildings/large_castle_door_left/large_castle_door_left.glb",
+      "meta": "assets_src/buildings/large_castle_door_left/large_castle_door_left.meta.json",
+      "tris": 5439,
+      "sizeMeters": [
+        0.961,
+        2.794,
+        0.165
+      ],
+      "kind": "door",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/large_castle_door_4k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/large_castle_door_4k.gltf.zip",
+      "texcap": 2048,
+      "assetId": 4201
+    },
+    {
+      "name": "large_castle_door_right",
+      "folder": "assets_src/buildings/large_castle_door_right",
+      "glb": "assets_src/buildings/large_castle_door_right/large_castle_door_right.glb",
+      "meta": "assets_src/buildings/large_castle_door_right/large_castle_door_right.meta.json",
+      "tris": 6321,
+      "sizeMeters": [
+        0.97,
+        2.794,
+        0.266
+      ],
+      "kind": "door",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/large_castle_door_4k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/large_castle_door_4k.gltf.zip",
+      "texcap": 2048,
+      "assetId": 4202
+    },
+    {
+      "name": "large_iron_gate",
+      "folder": "assets_src/buildings/large_iron_gate",
+      "glb": "assets_src/buildings/large_iron_gate/large_iron_gate.glb",
+      "meta": "assets_src/buildings/large_iron_gate/large_iron_gate.meta.json",
+      "tris": 576,
+      "sizeMeters": [
+        2.95,
+        0.032,
+        0.072
+      ],
+      "kind": "iron",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/large_iron_gate_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/large_iron_gate_8k.gltf.zip",
+      "texcap": 2048,
+      "assetId": 4203
+    },
+    {
+      "name": "large_iron_gate_bolt",
+      "folder": "assets_src/buildings/large_iron_gate_bolt",
+      "glb": "assets_src/buildings/large_iron_gate_bolt/large_iron_gate_bolt.glb",
+      "meta": "assets_src/buildings/large_iron_gate_bolt/large_iron_gate_bolt.meta.json",
+      "tris": 408,
+      "sizeMeters": [
+        0.24,
+        0.113,
+        0.013
+      ],
+      "kind": "iron",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/large_iron_gate_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/large_iron_gate_8k.gltf.zip",
+      "texcap": 2048,
+      "assetId": 4204
+    },
+    {
+      "name": "large_iron_gate_left_door",
+      "folder": "assets_src/buildings/large_iron_gate_left_door",
+      "glb": "assets_src/buildings/large_iron_gate_left_door/large_iron_gate_left_door.glb",
+      "meta": "assets_src/buildings/large_iron_gate_left_door/large_iron_gate_left_door.meta.json",
+      "tris": 18164,
+      "sizeMeters": [
+        1.432,
+        2.929,
+        0.061
+      ],
+      "kind": "iron",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/large_iron_gate_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/large_iron_gate_8k.gltf.zip",
+      "texcap": 2048,
+      "assetId": 4205
+    },
+    {
+      "name": "large_iron_gate_right_door",
+      "folder": "assets_src/buildings/large_iron_gate_right_door",
+      "glb": "assets_src/buildings/large_iron_gate_right_door/large_iron_gate_right_door.glb",
+      "meta": "assets_src/buildings/large_iron_gate_right_door/large_iron_gate_right_door.meta.json",
+      "tris": 18992,
+      "sizeMeters": [
+        1.47,
+        2.929,
+        0.085
+      ],
+      "kind": "iron",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/large_iron_gate_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/large_iron_gate_8k.gltf.zip",
+      "texcap": 2048,
+      "assetId": 4206
+    },
+    {
+      "name": "modular_fort_01_tower_round",
+      "folder": "assets_src/buildings/modular_fort_01_tower_round",
+      "glb": "assets_src/buildings/modular_fort_01_tower_round/modular_fort_01_tower_round.glb",
+      "meta": "assets_src/buildings/modular_fort_01_tower_round/modular_fort_01_tower_round.meta.json",
+      "tris": 4772,
+      "sizeMeters": [
+        15.838,
+        13.498,
+        15.838
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4207
+    },
+    {
+      "name": "modular_fort_01_wall_stairs_straight_01",
+      "folder": "assets_src/buildings/modular_fort_01_wall_stairs_straight_01",
+      "glb": "assets_src/buildings/modular_fort_01_wall_stairs_straight_01/modular_fort_01_wall_stairs_straight_01.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_stairs_straight_01/modular_fort_01_wall_stairs_straight_01.meta.json",
+      "tris": 1196,
+      "sizeMeters": [
+        3.539,
+        7.533,
+        14.819
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4208
+    },
+    {
+      "name": "modular_fort_01_wall_thick_corner_01",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thick_corner_01",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thick_corner_01/modular_fort_01_wall_thick_corner_01.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thick_corner_01/modular_fort_01_wall_thick_corner_01.meta.json",
+      "tris": 816,
+      "sizeMeters": [
+        5.838,
+        8.526,
+        5.838
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4209
+    },
+    {
+      "name": "modular_fort_01_wall_thick_corner_02",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thick_corner_02",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thick_corner_02/modular_fort_01_wall_thick_corner_02.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thick_corner_02/modular_fort_01_wall_thick_corner_02.meta.json",
+      "tris": 836,
+      "sizeMeters": [
+        7.073,
+        8.526,
+        5.72
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4210
+    },
+    {
+      "name": "modular_fort_01_wall_thick_end_01",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thick_end_01",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thick_end_01/modular_fort_01_wall_thick_end_01.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thick_end_01/modular_fort_01_wall_thick_end_01.meta.json",
+      "tris": 442,
+      "sizeMeters": [
+        4.172,
+        7.794,
+        4.849
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4211
+    },
+    {
+      "name": "modular_fort_01_wall_thick_end_02",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thick_end_02",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thick_end_02/modular_fort_01_wall_thick_end_02.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thick_end_02/modular_fort_01_wall_thick_end_02.meta.json",
+      "tris": 642,
+      "sizeMeters": [
+        4.172,
+        8.526,
+        4.849
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4212
+    },
+    {
+      "name": "modular_fort_01_wall_thick_straight_01",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thick_straight_01",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thick_straight_01/modular_fort_01_wall_thick_straight_01.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thick_straight_01/modular_fort_01_wall_thick_straight_01.meta.json",
+      "tris": 2340,
+      "sizeMeters": [
+        4.172,
+        8.526,
+        14.563
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4213
+    },
+    {
+      "name": "modular_fort_01_wall_thick_straight_02",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thick_straight_02",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thick_straight_02/modular_fort_01_wall_thick_straight_02.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thick_straight_02/modular_fort_01_wall_thick_straight_02.meta.json",
+      "tris": 5996,
+      "sizeMeters": [
+        4.228,
+        8.521,
+        14.563
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4214
+    },
+    {
+      "name": "modular_fort_01_wall_thick_thin_transition_01",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thick_thin_transition_01",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thick_thin_transition_01/modular_fort_01_wall_thick_thin_transition_01.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thick_thin_transition_01/modular_fort_01_wall_thick_thin_transition_01.meta.json",
+      "tris": 434,
+      "sizeMeters": [
+        4.172,
+        8.567,
+        3.557
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4215
+    },
+    {
+      "name": "modular_fort_01_wall_thin_corner_01",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thin_corner_01",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thin_corner_01/modular_fort_01_wall_thin_corner_01.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thin_corner_01/modular_fort_01_wall_thin_corner_01.meta.json",
+      "tris": 654,
+      "sizeMeters": [
+        4.564,
+        8.605,
+        4.558
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4216
+    },
+    {
+      "name": "modular_fort_01_wall_thin_corner_02",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thin_corner_02",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thin_corner_02/modular_fort_01_wall_thin_corner_02.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thin_corner_02/modular_fort_01_wall_thin_corner_02.meta.json",
+      "tris": 708,
+      "sizeMeters": [
+        5.335,
+        8.606,
+        5.336
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4217
+    },
+    {
+      "name": "modular_fort_01_wall_thin_corner_03",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thin_corner_03",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thin_corner_03/modular_fort_01_wall_thin_corner_03.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thin_corner_03/modular_fort_01_wall_thin_corner_03.meta.json",
+      "tris": 494,
+      "sizeMeters": [
+        6.457,
+        8.606,
+        4.99
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4218
+    },
+    {
+      "name": "modular_fort_01_wall_thin_gate_01",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thin_gate_01",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thin_gate_01/modular_fort_01_wall_thin_gate_01.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thin_gate_01/modular_fort_01_wall_thin_gate_01.meta.json",
+      "tris": 1368,
+      "sizeMeters": [
+        2.672,
+        8.616,
+        7.41
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4219
+    },
+    {
+      "name": "modular_fort_01_wall_thin_straight_01",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thin_straight_01",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thin_straight_01/modular_fort_01_wall_thin_straight_01.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thin_straight_01/modular_fort_01_wall_thin_straight_01.meta.json",
+      "tris": 1076,
+      "sizeMeters": [
+        2.55,
+        8.606,
+        14.82
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4220
+    },
+    {
+      "name": "modular_fort_01_wall_thin_straight_02",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thin_straight_02",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thin_straight_02/modular_fort_01_wall_thin_straight_02.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thin_straight_02/modular_fort_01_wall_thin_straight_02.meta.json",
+      "tris": 2376,
+      "sizeMeters": [
+        2.55,
+        8.608,
+        14.819
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4221
+    },
+    {
+      "name": "modular_fort_01_wall_thin_straight_03",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thin_straight_03",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thin_straight_03/modular_fort_01_wall_thin_straight_03.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thin_straight_03/modular_fort_01_wall_thin_straight_03.meta.json",
+      "tris": 406,
+      "sizeMeters": [
+        2.55,
+        7.794,
+        7.41
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4222
+    },
+    {
+      "name": "modular_fort_01_wall_thin_straight_04",
+      "folder": "assets_src/buildings/modular_fort_01_wall_thin_straight_04",
+      "glb": "assets_src/buildings/modular_fort_01_wall_thin_straight_04/modular_fort_01_wall_thin_straight_04.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_thin_straight_04/modular_fort_01_wall_thin_straight_04.meta.json",
+      "tris": 622,
+      "sizeMeters": [
+        2.55,
+        8.606,
+        7.41
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4223
+    },
+    {
+      "name": "modular_fort_01_wall_walkway_corner_01",
+      "folder": "assets_src/buildings/modular_fort_01_wall_walkway_corner_01",
+      "glb": "assets_src/buildings/modular_fort_01_wall_walkway_corner_01/modular_fort_01_wall_walkway_corner_01.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_walkway_corner_01/modular_fort_01_wall_walkway_corner_01.meta.json",
+      "tris": 140,
+      "sizeMeters": [
+        7.683,
+        7.533,
+        7.677
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4224
+    },
+    {
+      "name": "modular_fort_01_wall_walkway_corner_02",
+      "folder": "assets_src/buildings/modular_fort_01_wall_walkway_corner_02",
+      "glb": "assets_src/buildings/modular_fort_01_wall_walkway_corner_02/modular_fort_01_wall_walkway_corner_02.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_walkway_corner_02/modular_fort_01_wall_walkway_corner_02.meta.json",
+      "tris": 94,
+      "sizeMeters": [
+        2.785,
+        7.085,
+        2.785
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4225
+    },
+    {
+      "name": "modular_fort_01_wall_walkway_end_01",
+      "folder": "assets_src/buildings/modular_fort_01_wall_walkway_end_01",
+      "glb": "assets_src/buildings/modular_fort_01_wall_walkway_end_01/modular_fort_01_wall_walkway_end_01.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_walkway_end_01/modular_fort_01_wall_walkway_end_01.meta.json",
+      "tris": 76,
+      "sizeMeters": [
+        3.12,
+        7.533,
+        4.849
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4226
+    },
+    {
+      "name": "modular_fort_01_wall_walkway_straight_01",
+      "folder": "assets_src/buildings/modular_fort_01_wall_walkway_straight_01",
+      "glb": "assets_src/buildings/modular_fort_01_wall_walkway_straight_01/modular_fort_01_wall_walkway_straight_01.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_walkway_straight_01/modular_fort_01_wall_walkway_straight_01.meta.json",
+      "tris": 2654,
+      "sizeMeters": [
+        3.366,
+        7.702,
+        14.563
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4227
+    },
+    {
+      "name": "modular_fort_01_wall_walkway_straight_02",
+      "folder": "assets_src/buildings/modular_fort_01_wall_walkway_straight_02",
+      "glb": "assets_src/buildings/modular_fort_01_wall_walkway_straight_02/modular_fort_01_wall_walkway_straight_02.glb",
+      "meta": "assets_src/buildings/modular_fort_01_wall_walkway_straight_02/modular_fort_01_wall_walkway_straight_02.meta.json",
+      "tris": 76,
+      "sizeMeters": [
+        3.12,
+        7.533,
+        14.563
+      ],
+      "kind": "structure",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/modular_fort_01_8k.gltf.zip",
+      "texcap": 1024,
+      "assetId": 4228
+    },
+    {
+      "name": "stone_fire_pit",
+      "folder": "assets_src/buildings/stone_fire_pit",
+      "glb": "assets_src/buildings/stone_fire_pit/stone_fire_pit.glb",
+      "meta": "assets_src/buildings/stone_fire_pit/stone_fire_pit.meta.json",
+      "tris": 3887,
+      "sizeMeters": [
+        1.448,
+        0.388,
+        1.433
+      ],
+      "kind": "prop",
+      "licence": "user-supplied (CGTrader; verify distribution rights)",
+      "source": "D:/ASSETS/stone_fire_pit_4k.gltf.zip",
+      "sourceArchive": "D:/ASSETS/stone_fire_pit_4k.gltf.zip",
+      "texcap": 2048,
+      "assetId": 4229
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "large_iron_gate_left_door",
+  "source": "assets_src/buildings/large_iron_gate_left_door/large_iron_gate_left_door.glb",
+  "meta": "assets_src/buildings/large_iron_gate_left_door/large_iron_gate_left_door.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "iron",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -0.7160718441009521,
+      0.0,
+      -0.030436288565397263
+    ],
+    "boundsMax": [
+      0.7160719037055969,
+      2.9286537170410156,
+      0.030436288565397263
+    ],
+    "sizeMeters": [
+      1.432143747806549,
+      2.9286537170410156,
+      0.060872577130794525
+    ]
+  },
+  "validation": {
+    "triangles": 18164,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "iron_gate_01_left_door[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "large_iron_gate",
+        "triangles": 18164,
+        "hasUV": true,
+        "boundaryEdges": 530,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 1,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

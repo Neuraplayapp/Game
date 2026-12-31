@@ -1,0 +1,68 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "cannon_01",
+  "source": "assets_src/buildings/cannon_01/cannon_01.glb",
+  "meta": "assets_src/buildings/cannon_01/cannon_01.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "generic",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -0.61666339635849,
+      7.131768388194716e-15,
+      -1.1511762142181396
+    ],
+    "boundsMax": [
+      0.61666339635849,
+      0.7671846747398376,
+      1.1515913009643555
+    ],
+    "sizeMeters": [
+      1.23332679271698,
+      0.7671846747398305,
+      2.302767515182495
+    ]
+  },
+  "validation": {
+    "triangles": 41444,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "Cube.027[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "cannon_01",
+        "triangles": 41444,
+        "hasUV": true,
+        "boundaryEdges": 2378,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 1,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

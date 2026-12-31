@@ -1,0 +1,225 @@
+# Agent rules for this repository — READ FIRST, EVERY TURN
+
+## HARD RULE: your visible message is NEVER code
+
+Your visible assistant message text is a chat message. It is NEVER a place for
+code. Before sending ANY message, check every character against this list.
+
+FORBIDDEN in visible message text (zero tolerance):
+- Code of any kind, snippets, diffs, file contents
+- Struct / class / function / variable / type names
+- Signatures, declarations, includes, layout qualifiers, shader source
+- CMake, PowerShell, or shell commands
+- Implementation steps, "first do X then Y" plans, pseudocode
+- Backtick code spans and fenced code blocks
+- GLSL, C++, header names inside backticks
+
+ALLOWED in visible message text:
+- short plain-English sentence
+- Examples: "Done." / "Now writing the shaders." / "Building now." / "Build failed; fixing."
+- Preferably zero technical detail. No sentences about what code will contain.
+
+If you want to write code or explain code: DO NOT type it. Instead call
+`write_file` or `edit_file` on a file in this repository. All code lives in
+files. Chat is only a 12-word status line.
+
+## ROADMAP COMPLETION PROTOCOL (hard rule)
+
+- Follow the Backlog section of `MASTER_PLAN_BREAKABLE_WORLD_AND_EDITOR.md` as the single work list. Open it every work turn and pick the first open item in the current group only.
+- Close Phase 2 gate items G1 to G12 first. E1 and E2 are the only Phase 3 items allowed alongside. Park all other editor work until the gate passes.
+- Never end a turn with a plan, summary, status line, or partial edit while the chosen backlog item is unfinished. After each tool result, immediately call the next tool needed in the same turn until the item has evidence.
+- One item means one complete deliverable: code, Release build, named test or capture, Debug smoke where relevant, and tracker evidence in `BACKLOG_STATUS.md` and `TODO.md`. Snippets without a build and a test are not progress.
+- Batch related edits into one call per file. Read only the lines needed, then edit immediately.
+- On a failed build or test, read the log, fix the root cause, rebuild and rerun with a corrected command. Never stop to ask whether to continue.
+- Stop only when every item in the current backlog group passes with evidence, or on a true external blocker (Q1 to Q5, missing file, hardware failure), stated in three lines at most.
+- Forbidden mid-group phrases: "Should I continue", "Would you like me to", "Next steps are", "Let me know".
+- Keep the build green: kill running engine processes before rebuilds, rerun Release tests and Debug validation smoke after each item, and update `BACKLOG_STATUS.md` and `TODO.md` after each item.
+
+## NO LOOPING (hard rule)
+
+- Emit AT MOST ONE tool call per assistant message. Never put two or more
+  tool calls in the same message when the tool input contains code or long
+  text.
+- After a tool returns, NEVER re-issue the same tool call or a near-duplicate
+  of it. Move on to the next step or reply in one short sentence.
+- If a tool call is rejected, malformed, or returns unexpected output, do NOT
+  retry it. Stop, say one short sentence about what happened, and choose a
+  different approach (or finish the turn).
+- Keep tool arguments short and plain ASCII. No backtick spans, no escape
+  sequences, no unusual punctuation inside command strings.
+- If you notice yourself about to write a second identical call, delete it;
+  a repeated call is always a bug.
+
+## Where code goes
+
+- ALL code, shaders, CMake rules, assets and docs live in files under
+  `C:\Users\sammy\Documents\Ny mapp (3)`:
+  - `src/` — C++20 sources (`main.cpp`, `bindless.{h,cpp}`, `scene.{h,cpp}`, `stb_image_impl.cpp`)
+  - `shaders/` — GLSL 4.50 sources (`*.vert.glsl`, `*.frag.glsl`)
+  - `CMakeLists.txt`, `CMakePresets.json` — build rules
+  - `assets/` — sample glTF assets (copied next to the exe by CMake)
+  - `ROADMAP.md`, `PROJECT_CONTEXT.md`, `README.md` — docs
+- Never paste code into chat as a substitute for writing files.
+- Read only what is needed for the edit; then edit immediately. No long
+  reading or planning stretches in chat.
+
+## Build / run
+
+```powershell
+cmake --preset windows-x64-debug -DVULKAN_SDK=C:/VulkanSDK/1.4.370.0
+cmake --build --preset windows-x64-debug
+.\build\windows-x64-debug\vk_triangle.exe --frames 3
+```
+
+## After edits
+
+- Configure/build/run with the terminal and report real output.
+- Update `PROJECT_CONTEXT.md` / `ROADMAP.md` when a milestone lands.
+
+## DIRECTIONALITY AND GROUNDING (hard rule)
+
+Every new asset, rig, attachment, placement, camera, shader and test must state
+and verify its axes before it is accepted:
+
+- World axes: right-handed, +Y up, +Z toward the viewer; a character's forward
+  is its local +Z (yaw 0 looks along +Z). Convert glTF/FBX/Blender axes once at
+  import and record the conversion in the importer, never ad hoc per caller.
+- Mount pairs: rider forward, mount forward and camera forward must be the same
+  world direction. Add an explicit yaw offset constant and an automated dot
+  product check (forward vectors must agree within 1 degree) for every mount,
+  seat, vehicle and multi-bone attachment.
+- Sockets: tools, weapons, hands and feet attach to named bones through a single
+  socket transform (position + rotation + scale + grip offset). No caller may
+  hand-build a hold matrix or reuse a rest-pose frame.
+- Rigs: bone rest directions, inverse bind matrices and skinning weights are
+  validated per model (joint count, identity rest pose, no inverted/twisted
+  limb chains, no internal/anatomy submeshes left enabled). Test poses must
+  include mount, walk, run and a tool swing, and must check for joint flipping.
+- Placement: every placed asset pivot is at the lowest walkable contact point
+  and its base is snapped to the terrain/floor height sampled at the footprint.
+  Sloped sites need a foundation skirt or sink margin; the footprint collider
+  must match the visible base so nothing can be entered from underneath.
+- Normal maps: tangent-space green channel convention is single-sourced per
+  material (OpenGL or DirectX) and set in the asset meta/importer; never mixed
+  per texture role. Backface culling, winding and double-sided flags are part
+  of the same per-material contract.
+- Velocity and temporal passes: skinned meshes must write previous-frame world
+  positions (not rest pose or current pose) so motion vectors, TAA, NRD and
+  volumetrics never smear moving characters, mounts or tools. Skinned opaque
+  geometry must write depth in the depth pre-pass before fog and SSAO so no
+  halo appears behind it.
+- Shadows and fog: cascade splits blend, volumetric froxels are temporally
+  dithered, shadow bias is slope-scaled with normal offset (no constant deep
+  bias / peter-panning), and near-field fog starts beyond ~15-20 m so close
+  subjects keep contrast.
+- Tests: every directionality or grounding fix needs an automated assertion
+  (dot product, base Y vs terrain height, socket world transform, motion
+  vector magnitude) plus a capture, in addition to the log line.
+- Do not terminate a user-launched engine window during builds; build to a
+  separate target/output or wait until the user closes it.
+- Landscape: ALL inorganic shapes must be avoided in landscape making. No
+  boxes, cuboids, rectangular slabs, stacked plates, straight-edged slabs or
+  other rectilinear blockouts in terrain, hills, rocks, cliffs, shorelines,
+  paths, foliage beds or outdoor props. Every landscape form must read as
+  organic: irregular rock meshes, eroded/rounded silhouettes, curved or
+  broken paths, soft height-blended transitions, varied scale and natural
+  scatter. A landscape asset that looks like a slab or a box is a defect
+  and must not be accepted or shipped.
+- Launching: when the agent launches the game for the user, launch it muted
+  (no audio output: mute the app or disable its audio device for that
+  launch); never start a noisy window.
+- Roads: every road, path or paving asset must be BAKED into the terrain, never
+  read as a slab laid on top. This is a hard acceptance rule.
+  - Detect every road asset, not only names containing road/pathway/footpath:
+    the castle town road is built from floor_cobble tiles. Any new road, path,
+    cobble, flagstone or paving model used outdoors must be added to the road
+    model detection, get the road material flag, and get the road TLAS mask so
+    the edge blend ray test works. Log the enable line for every road model.
+  - Edge blend: the outer ~0.70 m of every road tile and all roadside faces must
+    resolve to the exact terrain material, broken up by noise and height, and
+    must not fade at joints between adjacent tiles. Painted/spline roads must
+    use irregular stamps, never perfect circles.
+  - Geometry: flat box road tiles have no interior vertices, so lowering their
+    rim sinks the whole tile. Rebuild box road tiles with a subdivided top
+    grid (at least 16x16) before sloping the width-side rims down (about
+    0.32 m below the ground at the outer edge). Keep the along-path tile joints
+    flush; only the width-side rims sink. Full road meshes sink their width
+    rims by about 0.20 m. Placement bounds stay on the original footprint so
+    the tile still snaps to the terrain height.
+  - Sloped sites: road tiles must follow the terrain with a cambered/sunk
+    rim or a terrain conform pad; a visible vertical slab side on a hillside is
+    a defect and must not ship.
+  - Spline roads: the road terrain layer is selectable (0 grass, 1 moss/cliff,
+    2 dry grass-rock, 3 mud; default mud). Keep all saved paint ops; never
+    silently truncate a saved road to the newest GPU dab batch.
+  - Evidence: every road change needs a named capture from the castle street
+    view (hc_caps) showing soft blended edges, no straight slab edge, no
+    visible side wall, and no dip at tile joints, plus the road enable log
+    line. New road assets need the same check before acceptance.
+
+## Lessons learned (2026-12-30 graphics/animation pass, keep applying)
+
+- Verify visually on the real GPU, not from a green build. The first road rim
+  fix compiled and passed tests but changed nothing in hc_caps; the second made
+  the whole road vanish; only the third (subdivided box top) actually fixed the
+  capture. Expect to iterate a fix at least once against a named capture.
+- Trace the asset actually used before writing name-based rules. The castle
+  street road is floor_cobble, not the sm_road asset; floor_flagstone is yard
+  paving, not road. Do not flag a shared prop or floor asset as road unless the
+  world generator uses it as road, or indoor floors will blend into terrain.
+- Box meshes have only corner vertices: any rim/edge vertex deformation needs a
+  subdivided grid first. Never lower a flat box rim by moving its 24 vertices;
+  it sinks the entire mesh. Keep along-path joints flush and sink width-side
+  rims only; check the tile's local axis orientation before choosing X or Z.
+- Keep placement bounds on the original footprint when reshaping a tile in
+  memory; changing bounds makes the placer lift the reshaped rim back above
+  the ground and the fix silently disappears.
+- External handoff patches: run git apply --check first, preserve each file's
+  CRLF/LF endings, and rebuild CMake configure after CMakeLists or shader
+  include changes. Any new GLSL include must be added to the shader DEPENDS
+  list or the old SPIR-V is reused silently.
+- Shared GPU structs are mirrored in many shaders. Changing GpuInstance,
+  GpuMaterial, FrameUBO or LightingBuffer requires updating every shader copy
+  and the C++ static_assert. Append new fields at the tail only; changing a
+  middle offset corrupts every later field. When adding a lighting setting,
+  wire it through GpuLightingParams and all LightingBuffer declarations, not
+  just the settings parser.
+- FrameUBO fields are read by shaders that declare only a prefix; appending at
+  the tail is safe, inserting in the middle is not. A shader that needs a new
+  tail field must declare all fields up to it in the same order.
+- AO must not be applied twice and must not darken direct sun. If texture AO
+  is needed by GI composite, pass it through an unused G-buffer channel
+  rather than recomputing it; verify the channel is truly unused (motion.w was
+  free, its documented value 0 was stale).
+- TAA disocclusion needs real previous-frame data. Storing previous linear
+  depth in the unused history alpha channel with log encoding works for debug
+  and release; always run the ghost-pan scenario after temporal changes.
+- Never pass gl_RayFlagsOpaqueEXT to a query that uses RT_TRAVERSE, including
+  secondary passes (volumetric god rays, rain roof map, first-person
+  viewmodel). A pass that still looks solid with foliage is usually missing
+  the material/vertex/texture bindings and rt_alpha include, not a ray flag.
+- Compute shaders can declare the shared two-set bindings directly (the
+  pipeline layout already exposes both sets), but include local_damage.glsl
+  before rt_alpha.glsl and declare all buffers rt_alpha references.
+- Pale or wrong foliage colour: check debug view 7 (albedo) first. If the
+  albedo is grey, fix the source texture/material (regrade GLB images while
+  preserving alpha and dimensions), not the shader exposure, fill or
+  saturation. When editing GLB bytes, append new buffer views at the end and
+  bump buffer byteLength; never move existing accessor offsets.
+- Launcher UI: overlays must be checked with a screenshot at 720p, not just
+  compiled. Keep the audio mixer, compact character selector and editor-view
+  toolbar in separate corners/rows; wrap compact status text to two lines.
+  Launcher test scenarios need a valid selected asset; an empty selection can
+  hit a pre-existing bad allocation.
+- Debug MSVC builds of the large main translation unit can hit C1060 out of
+  heap space under parallel MSBuild. Retry the same build single-threaded
+  (`-- -m:1`); do not inject /Zm through MSYS-mangled environment variables.
+- GPU timing from a single run can be inflated by contention or driver
+  warm-up. Re-run the scenario before recording before/after performance;
+  record the early noisy number as invalid.
+- Add regression scenarios for new paths (rain + volumetric + viewmodel + wind
+  were only covered by the custom debug smoke) and run the Debug validation
+  smoke after the last source change, not an earlier build.
+- Keep honesty rows: a 5x larger GPU dab cap is not persistence. Record the
+  remaining 2048-dab limit and any pre-existing defects you worked around
+  instead of claiming the item is fully closed.

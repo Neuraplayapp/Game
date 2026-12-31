@@ -1,0 +1,622 @@
+{
+  "name": "The Medieval Experience",
+  "version": 1,
+  "armorItems": [
+    "iron_helm",
+    "iron_pauldrons",
+    "steel_cuirass",
+    "leather_jerkin",
+    "knight_gloves_1",
+    "iron_greaves",
+    "leather_boots",
+    "iron_boots"
+  ],
+  "firstPersonHands": {
+    "source": "set",
+    "progression": [
+      "bare_hands",
+      "knight_gloves_1"
+    ],
+    "armorSet": "knight_gloves_1",
+    "sets": {
+      "bare_hands": {
+        "label": "Bare hands",
+        "kind": "bare",
+        "rightMesh": "assets/hands/male_arm_r.obj",
+        "leftMesh": "assets/hands/male_arm_l.obj",
+        "textureSet": "assets/textures/hands_skin",
+        "roughness": 0.58,
+        "metallic": 0.0,
+        "scale": 1.0,
+        "twoHanded": true
+      },
+      "knight_gloves_1": {
+        "label": "Knight gloves 1",
+        "kind": "gloves",
+        "rightMesh": "assets/hands/knight_glove.obj",
+        "leftMesh": "assets/hands/knight_glove.obj",
+        "sleeveRightMesh": "assets/hands/knight_sleeve_r.obj",
+        "sleeveLeftMesh": "assets/hands/knight_sleeve_l.obj",
+        "textureSet": "assets/textures/hands_knight",
+        "sleeveTextureSet": "assets/textures/knight_sleeve",
+        "roughness": 1.0,
+        "metallic": 0.42,
+        "sleeveRoughness": 0.88,
+        "sleeveMetallic": 0.0,
+        "scale": 1.0,
+        "twoHanded": true,
+        "mirroredGlove": true
+      }
+    }
+  },
+  "demo": {
+    "title": "The Medieval Experience",
+    "startScene": "keep_courtyard",
+    "scenes": [
+      {
+        "id": "hemlock_forest",
+        "title": "Hemlock Forest",
+        "sceneFile": "projects/templates/hemlock_forest.scene.json"
+      },
+      {
+        "id": "hemlock_forest_builtin",
+        "title": "Hemlock Forest (built-in models)",
+        "sceneFile": "projects/templates/hemlock_forest_builtin.scene.json"
+      },
+      {
+        "id": "keep_courtyard",
+        "title": "Keep Courtyard",
+        "sceneFile": "projects/templates/keep_courtyard.scene.json"
+      },
+      {
+        "id": "great_hall",
+        "title": "Great Hall",
+        "sceneFile": "projects/templates/great_hall.scene.json"
+      },
+      {
+        "id": "gothic_library",
+        "title": "Gothic Library",
+        "sceneFile": "projects/templates/gothic_library.scene.json"
+      },
+      {
+        "id": "gothic_cathedral",
+        "title": "Gothic Cathedral",
+        "sceneFile": "projects/templates/gothic_cathedral.scene.json"
+      },
+      {
+        "id": "banquet_table",
+        "title": "Banquet Table",
+        "sceneFile": "projects/templates/banquet_table.scene.json"
+      },
+      {
+        "id": "village_ruins",
+        "title": "Village Ruins",
+        "sceneFile": "projects/templates/village_ruins.scene.json"
+      },
+      {
+        "id": "pier_shore",
+        "title": "Pier Shore",
+        "sceneFile": "projects/templates/pier_shore.scene.json"
+      },
+      {
+        "id": "palace",
+        "title": "Palace",
+        "sceneFile": "projects/templates/palace.scene.json"
+      },
+      {
+        "id": "dungeon",
+        "title": "Dungeon",
+        "sceneFile": "projects/templates/dungeon.scene.json"
+      },
+      {
+        "id": "castle_village",
+        "title": "Castle Village",
+        "sceneFile": "projects/templates/castle_village.scene.json"
+      },
+      {
+        "id": "hemlock_castle_town",
+        "title": "Hemlock Castle Town",
+        "sceneFile": "projects/templates/hemlock_castle_town.scene.json"
+      }
+    ]
+  },
+  "survival": {
+    "start": {
+      "pickaxe": 1,
+      "axe": 1,
+      "spade": 1,
+      "hoe": 1,
+      "longsword": 1,
+      "round_shield": 1,
+      "bucket": 1,
+      "wheat_seed": 6
+    },
+    "crops": [
+      {
+        "id": "wheat",
+        "model": "zzzz_ue_sm_talldrygrass",
+        "seed": "wheat_seed",
+        "yields": "wheat",
+        "amount": 3,
+        "seedsBack": 2,
+        "height": 0.95,
+        "seconds": 600
+      },
+      {
+        "id": "herbs",
+        "model": "zzzz_ue_sm_nettle_lush",
+        "seed": "herb_seed",
+        "yields": "herbs",
+        "amount": 2,
+        "seedsBack": 2,
+        "height": 0.6,
+        "seconds": 360
+      }
+    ],
+    "items": [
+      {
+        "id": "pickaxe",
+        "label": "Pickaxe",
+        "use": "tool:pickaxe"
+      },
+      {
+        "id": "axe",
+        "label": "Axe",
+        "use": "tool:axe"
+      },
+      {
+        "id": "spade",
+        "label": "Spade",
+        "use": "tool:spade"
+      },
+      {
+        "id": "hoe",
+        "label": "Hoe",
+        "use": "tool:hoe"
+      },
+      {
+        "id": "war_hammer",
+        "label": "War hammer",
+        "use": "tool:sledgehammer"
+      },
+      {
+        "id": "wood_stick",
+        "label": "Stick",
+        "use": "tool:stick"
+      },
+      {
+        "id": "longsword",
+        "label": "Longsword",
+        "use": "weapon"
+      },
+      {
+        "id": "round_shield",
+        "label": "Round shield",
+        "use": "shield"
+      },
+      {
+        "id": "bucket",
+        "label": "Bucket",
+        "use": "bucket"
+      },
+      {
+        "id": "wheat_seed",
+        "label": "Wheat seed",
+        "use": "seed",
+        "crop": "wheat"
+      },
+      {
+        "id": "herb_seed",
+        "label": "Herb seed",
+        "use": "seed",
+        "crop": "herbs"
+      },
+      {
+        "id": "stone_rubble",
+        "label": "Stone"
+      },
+      {
+        "id": "brick_rubble",
+        "label": "Brick"
+      },
+      {
+        "id": "cobblestone",
+        "label": "Cobblestone"
+      },
+      {
+        "id": "wood_scrap",
+        "label": "Wood"
+      },
+      {
+        "id": "plaster_rubble",
+        "label": "Plaster"
+      },
+      {
+        "id": "straw_bundle",
+        "label": "Straw"
+      },
+      {
+        "id": "slate_shard",
+        "label": "Slate"
+      },
+      {
+        "id": "glass_shard",
+        "label": "Glass"
+      },
+      {
+        "id": "rubble",
+        "label": "Rubble"
+      },
+      {
+        "id": "iron_scrap",
+        "label": "Iron"
+      },
+      {
+        "id": "plant_fibre",
+        "label": "Plant fibre"
+      },
+      {
+        "id": "earth",
+        "label": "Earth"
+      },
+      {
+        "id": "wheat",
+        "label": "Wheat"
+      },
+      {
+        "id": "herbs",
+        "label": "Herbs"
+      },
+      {
+        "id": "straw_bed",
+        "label": "Straw bed",
+        "use": "place",
+        "model": "straw_bed"
+      },
+      {
+        "id": "camp_fire",
+        "label": "Fire pit",
+        "use": "place",
+        "model": "zzzz_fort_fire_pit"
+      },
+      {
+        "id": "table",
+        "label": "Table",
+        "use": "place",
+        "model": "zzzz_mh_table_01"
+      },
+      {
+        "id": "bench",
+        "label": "Bench",
+        "use": "place",
+        "model": "zzzz_mh_bench_01"
+      },
+      {
+        "id": "stool",
+        "label": "Stool",
+        "use": "place",
+        "model": "inn_prop_wood_stool02"
+      },
+      {
+        "id": "shelf",
+        "label": "Shelf",
+        "use": "place",
+        "model": "inn_prop_wood_shelf01"
+      },
+      {
+        "id": "storage_chest",
+        "label": "Chest",
+        "use": "place",
+        "model": "trellis_storage_chest",
+        "height": 0.7
+      },
+      {
+        "id": "crate",
+        "label": "Crate",
+        "use": "place",
+        "model": "zzzz_mh_crate_01"
+      },
+      {
+        "id": "barrel",
+        "label": "Barrel",
+        "use": "place",
+        "model": "zzzz_mh_barrel_01"
+      },
+      {
+        "id": "fence",
+        "label": "Fence",
+        "use": "place",
+        "model": "zzzz_mh_fence_a"
+      },
+      {
+        "id": "fence_gate",
+        "label": "Fence gate",
+        "use": "place",
+        "model": "zzzz_mh_fence_entrance"
+      },
+      {
+        "id": "stone_wall",
+        "label": "Stone wall",
+        "use": "place",
+        "model": "zzzz_mh_stonefence_01"
+      },
+      {
+        "id": "door",
+        "label": "Door",
+        "use": "place",
+        "model": "zzzz_mh_door_l"
+      },
+      {
+        "id": "lamp_post",
+        "label": "Lamp post",
+        "use": "place",
+        "model": "zzzz_mh_lamppost_01"
+      },
+      {
+        "id": "signpost",
+        "label": "Signpost",
+        "use": "place",
+        "model": "zzzz_mh_signpost_02"
+      },
+      {
+        "id": "well",
+        "label": "Well",
+        "use": "place",
+        "model": "zzzz_mh_well_01"
+      },
+      {
+        "id": "cart",
+        "label": "Cart",
+        "use": "place",
+        "model": "zzzz_mh_cart_01"
+      },
+      {
+        "id": "shelter",
+        "label": "Shelter",
+        "use": "place",
+        "model": "zzzz_mh_shelter_01"
+      },
+      {
+        "id": "house",
+        "label": "House",
+        "use": "place",
+        "model": "zzzz_mh_house_01"
+      },
+      {
+        "id": "pier",
+        "label": "Pier",
+        "use": "place",
+        "model": "zzzz_modular_wooden_pier"
+      },
+      {
+        "id": "stone_stairs",
+        "label": "Stone stairs",
+        "use": "place",
+        "model": "zzzzzz_stairs_stone"
+      }
+    ],
+    "recipes": [
+      {
+        "makes": "wood_stick",
+        "needs": {
+          "wood_scrap": 1
+        },
+        "count": 2
+      },
+      {
+        "makes": "pickaxe",
+        "needs": {
+          "stone_rubble": 3,
+          "wood_stick": 2
+        }
+      },
+      {
+        "makes": "axe",
+        "needs": {
+          "stone_rubble": 2,
+          "wood_stick": 1
+        }
+      },
+      {
+        "makes": "spade",
+        "needs": {
+          "stone_rubble": 1,
+          "wood_stick": 2
+        }
+      },
+      {
+        "makes": "hoe",
+        "needs": {
+          "stone_rubble": 1,
+          "wood_stick": 2
+        }
+      },
+      {
+        "makes": "war_hammer",
+        "needs": {
+          "stone_rubble": 6,
+          "wood_stick": 1
+        }
+      },
+      {
+        "makes": "bucket",
+        "needs": {
+          "wood_scrap": 4
+        }
+      },
+      {
+        "makes": "straw_bundle",
+        "needs": {
+          "plant_fibre": 3
+        }
+      },
+      {
+        "makes": "iron_scrap",
+        "needs": {
+          "stone_rubble": 8,
+          "wood_scrap": 2
+        },
+        "station": "fire_pit"
+      },
+      {
+        "makes": "longsword",
+        "needs": {
+          "iron_scrap": 4,
+          "wood_stick": 1
+        },
+        "station": "fire_pit"
+      },
+      {
+        "makes": "round_shield",
+        "needs": {
+          "wood_scrap": 6,
+          "iron_scrap": 1
+        }
+      },
+      {
+        "makes": "straw_bed",
+        "needs": {
+          "wood_scrap": 6,
+          "straw_bundle": 3
+        }
+      },
+      {
+        "makes": "camp_fire",
+        "needs": {
+          "stone_rubble": 6,
+          "wood_scrap": 3
+        }
+      },
+      {
+        "makes": "table",
+        "needs": {
+          "wood_scrap": 6
+        }
+      },
+      {
+        "makes": "bench",
+        "needs": {
+          "wood_scrap": 4
+        }
+      },
+      {
+        "makes": "stool",
+        "needs": {
+          "wood_scrap": 2
+        }
+      },
+      {
+        "makes": "shelf",
+        "needs": {
+          "wood_scrap": 5
+        }
+      },
+      {
+        "makes": "storage_chest",
+        "needs": {
+          "wood_scrap": 6,
+          "iron_scrap": 1
+        }
+      },
+      {
+        "makes": "crate",
+        "needs": {
+          "wood_scrap": 4
+        }
+      },
+      {
+        "makes": "barrel",
+        "needs": {
+          "wood_scrap": 5,
+          "iron_scrap": 1
+        }
+      },
+      {
+        "makes": "fence",
+        "needs": {
+          "wood_scrap": 3
+        }
+      },
+      {
+        "makes": "fence_gate",
+        "needs": {
+          "wood_scrap": 4
+        }
+      },
+      {
+        "makes": "stone_wall",
+        "needs": {
+          "stone_rubble": 6
+        }
+      },
+      {
+        "makes": "door",
+        "needs": {
+          "wood_scrap": 6,
+          "iron_scrap": 1
+        }
+      },
+      {
+        "makes": "lamp_post",
+        "needs": {
+          "wood_scrap": 2,
+          "iron_scrap": 2
+        }
+      },
+      {
+        "makes": "signpost",
+        "needs": {
+          "wood_scrap": 3
+        }
+      },
+      {
+        "makes": "well",
+        "needs": {
+          "stone_rubble": 14,
+          "wood_scrap": 6
+        }
+      },
+      {
+        "makes": "cart",
+        "needs": {
+          "wood_scrap": 14,
+          "iron_scrap": 2
+        }
+      },
+      {
+        "makes": "shelter",
+        "needs": {
+          "wood_scrap": 20,
+          "straw_bundle": 8
+        }
+      },
+      {
+        "makes": "house",
+        "needs": {
+          "wood_scrap": 40,
+          "stone_rubble": 30,
+          "straw_bundle": 16,
+          "iron_scrap": 4
+        }
+      },
+      {
+        "makes": "pier",
+        "needs": {
+          "wood_scrap": 16
+        }
+      },
+      {
+        "makes": "stone_stairs",
+        "needs": {
+          "stone_rubble": 12
+        }
+      },
+      {
+        "makes": "herb_seed",
+        "needs": {
+          "plant_fibre": 2
+        }
+      }
+    ]
+  }
+}

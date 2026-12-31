@@ -1,0 +1,79 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "modular_fort_01_wall_thin_straight_02",
+  "source": "assets_src/buildings/modular_fort_01_wall_thin_straight_02/modular_fort_01_wall_thin_straight_02.glb",
+  "meta": "assets_src/buildings/modular_fort_01_wall_thin_straight_02/modular_fort_01_wall_thin_straight_02.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "ashlar_block",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -1.2751703262329102,
+      0.0,
+      -7.409701347351074
+    ],
+    "boundsMax": [
+      1.2751712799072266,
+      8.608427047729492,
+      7.409701347351074
+    ],
+    "sizeMeters": [
+      2.5503416061401367,
+      8.608427047729492,
+      14.819402694702148
+    ]
+  },
+  "validation": {
+    "triangles": 2376,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "Plane.015[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "modular_fort_01_wall_1",
+        "triangles": 704,
+        "hasUV": true,
+        "boundaryEdges": 132,
+        "nonManifoldEdges": 0,
+        "solid": false
+      },
+      {
+        "element": "Plane.015[1]",
+        "meshIndex": 0,
+        "primitive": 1,
+        "material": "modular_fort_01_trim_1",
+        "triangles": 1672,
+        "hasUV": true,
+        "boundaryEdges": 128,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 2,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

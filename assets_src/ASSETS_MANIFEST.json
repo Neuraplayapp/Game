@@ -1,0 +1,2561 @@
+{
+  "version": 1,
+  "licenseDefault": "CC0-1.0",
+  "sources": {
+    "polyhaven": {
+      "site": "https://polyhaven.com",
+      "api": "https://api.polyhaven.com",
+      "license": "CC0-1.0 (https://polyhaven.com/license)"
+    },
+    "sketchfab_fab": {
+      "note": "User-supplied archives extracted into gitignored assets_src/imported_scans/; raw geometry/textures are never committed."
+    },
+    "trellis": {
+      "note": "Assets generated locally with Microsoft TRELLIS.2 (external/TRELLIS2); see docs/TRELLIS.md."
+    }
+  },
+  "textureSets": [
+    {
+      "folder": "assets_src/textures/aged_oak",
+      "assetId": "old_wood_floor",
+      "name": "Old Wood Floor",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/old_wood_floor",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "diskResolution": 4096,
+      "files": {
+        "albedo": {
+          "file": "albedo.jpg",
+          "colorSpace": "srgb",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/old_wood_floor/old_wood_floor_diff_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 12841895,
+          "bytes": 12841895,
+          "sha256": "059b04f3ba671d3b7ca45d6782b6590b3eef09342298d5f0d194bfdf74f02da8",
+          "downloadedNow": true
+        },
+        "normal": {
+          "file": "normal.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "OpenGL +Y",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/old_wood_floor/old_wood_floor_nor_gl_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 10653640,
+          "bytes": 10653640,
+          "sha256": "cb0cb73e57cf1d2641c524c70270b614eb8f547daa066a48d173ed8da017b534",
+          "downloadedNow": true
+        },
+        "roughness": {
+          "file": "roughness.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/old_wood_floor/old_wood_floor_rough_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 10216954,
+          "bytes": 10216954,
+          "sha256": "32a25d341aad45acf69dc350e9a1988f3bc13d4343b4af51f7562542ef7dfa42",
+          "downloadedNow": true
+        },
+        "ao": {
+          "file": "ao.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/old_wood_floor/old_wood_floor_ao_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 7496725,
+          "bytes": 7496725,
+          "sha256": "1173dbc600f2025147845f84f600910960e443860559648c2115bebc0d14b3eb",
+          "downloadedNow": true
+        },
+        "height": {
+          "file": "height.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/old_wood_floor/old_wood_floor_disp_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 2760942,
+          "bytes": 2760942,
+          "sha256": "53a236fcafe9d0e2b2a3c7495f2db11d7f5b88b4524e418a0ac7df5329ebfc05",
+          "downloadedNow": true
+        }
+      }
+    },
+    {
+      "folder": "assets_src/textures/ashlar_stone",
+      "assetId": "castle_wall_slates",
+      "name": "Castle Wall Slates",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/castle_wall_slates",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "diskResolution": 4096,
+      "files": {
+        "albedo": {
+          "file": "albedo.jpg",
+          "colorSpace": "srgb",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/castle_wall_slates/castle_wall_slates_diff_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 8666961,
+          "bytes": 8666961,
+          "sha256": "8bf89f73cbc496c16abc331865393824bc82110764ed4f29cbbd82668e4004ec",
+          "downloadedNow": true
+        },
+        "normal": {
+          "file": "normal.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "OpenGL +Y",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/castle_wall_slates/castle_wall_slates_nor_gl_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 15800227,
+          "bytes": 15800227,
+          "sha256": "75e8e524a70afe06264f40a7bf5ddc492d0847287073eb377e2e969fa37478f7",
+          "downloadedNow": true
+        },
+        "roughness": {
+          "file": "roughness.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/castle_wall_slates/castle_wall_slates_rough_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 7384170,
+          "bytes": 7384170,
+          "sha256": "22aad3331a57cc7d069de5c3af8b6128390fdf140754123309c7fddfa2ce0423",
+          "downloadedNow": true
+        },
+        "ao": {
+          "file": "ao.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/castle_wall_slates/castle_wall_slates_ao_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 6974989,
+          "bytes": 6974989,
+          "sha256": "828630b9f4cfe7b27a9d92bbb214d02998d38c4070ce48d7b675a9ef08596a76",
+          "downloadedNow": true
+        },
+        "height": {
+          "file": "height.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/castle_wall_slates/castle_wall_slates_disp_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 1571791,
+          "bytes": 1571791,
+          "sha256": "52c02435dfa9eb8e01071d0d30d74d65d1a5012f63aa569a4e858e77688ab4c4",
+          "downloadedNow": true
+        }
+      }
+    },
+    {
+      "folder": "assets_src/textures/cobblestone",
+      "assetId": "cobblestone_floor_08",
+      "name": "Cobblestone Floor 08",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/cobblestone_floor_08",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "diskResolution": 4096,
+      "files": {
+        "albedo": {
+          "file": "albedo.jpg",
+          "colorSpace": "srgb",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/cobblestone_floor_08/cobblestone_floor_08_diff_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 7857231,
+          "bytes": 7857231,
+          "sha256": "52f4ea8972e3737c18796a35800e09c0f7586a15bfafec06a1aab1802bb3cdf9",
+          "downloadedNow": true
+        },
+        "normal": {
+          "file": "normal.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "OpenGL +Y",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/cobblestone_floor_08/cobblestone_floor_08_nor_gl_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 14731782,
+          "bytes": 14731782,
+          "sha256": "f3ff2bbf2549de302a64f423d62aea7024553e0f3508aecbeef5015c0d8bb8db",
+          "downloadedNow": true
+        },
+        "roughness": {
+          "file": "roughness.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/cobblestone_floor_08/cobblestone_floor_08_rough_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 6066604,
+          "bytes": 6066604,
+          "sha256": "554b1c4b033892c9d6e41d4f6718eaaaab2de24fb6303d8840ed163d28135206",
+          "downloadedNow": true
+        },
+        "ao": {
+          "file": "ao.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/cobblestone_floor_08/cobblestone_floor_08_ao_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 4405890,
+          "bytes": 4405890,
+          "sha256": "f3e71bd41ab4739d7daaabc9c1292db01f8b0b3c9e2d09e5212c16f516f5f401",
+          "downloadedNow": true
+        },
+        "height": {
+          "file": "height.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/cobblestone_floor_08/cobblestone_floor_08_disp_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 1544916,
+          "bytes": 1544916,
+          "sha256": "cb43d2905fce22170b99d822cc4db2966eb8a25debaa740f6ca5d557a636c555",
+          "downloadedNow": true
+        }
+      }
+    },
+    {
+      "folder": "assets_src/textures/mossy_cliff",
+      "assetId": "mossy_rock",
+      "name": "Mossy Rock",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/mossy_rock",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "diskResolution": 4096,
+      "files": {
+        "albedo": {
+          "file": "albedo.jpg",
+          "colorSpace": "srgb",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/mossy_rock/mossy_rock_diff_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 16932614,
+          "bytes": 16932614,
+          "sha256": "8539134365192ee4ed0dc9973b8316fa5e78e53be643d3fda8d89e068213085b",
+          "downloadedNow": true
+        },
+        "normal": {
+          "file": "normal.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "OpenGL +Y",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/mossy_rock/mossy_rock_nor_gl_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 16639355,
+          "bytes": 16639355,
+          "sha256": "544063eaadaf5ff5f0d723b3f23753cdd1c6a7276752e81e8b90087e10fdb7a1",
+          "downloadedNow": true
+        },
+        "roughness": {
+          "file": "roughness.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/mossy_rock/mossy_rock_rough_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 12089132,
+          "bytes": 12089132,
+          "sha256": "d51ecd7773bbaf5cf9fad3594748ddd169d55f4ba6c75eec29494ae47f13a59d",
+          "downloadedNow": true
+        },
+        "ao": {
+          "file": "ao.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/mossy_rock/mossy_rock_ao_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 10006644,
+          "bytes": 10006644,
+          "sha256": "09dba6f4e2130896d61eb48632a15b26db4edf6cef3e8b27c80c19adc690fc87",
+          "downloadedNow": true
+        },
+        "height": {
+          "file": "height.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/mossy_rock/mossy_rock_disp_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 1897650,
+          "bytes": 1897650,
+          "sha256": "5793b70e65a84f1b776fb55476c4b148173639b964a3c92fb7a62bd6da52344c",
+          "downloadedNow": true
+        }
+      }
+    },
+    {
+      "folder": "assets_src/textures/slate_roof",
+      "assetId": "roof_slates_02",
+      "name": "Roof Slates 02",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/roof_slates_02",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "diskResolution": 4096,
+      "files": {
+        "albedo": {
+          "file": "albedo.jpg",
+          "colorSpace": "srgb",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/roof_slates_02/roof_slates_02_diff_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 6013502,
+          "bytes": 6013502,
+          "sha256": "34fb590275ce0e6f66cf4472577d222265957a7d56c315254df11da339555edc",
+          "downloadedNow": true
+        },
+        "normal": {
+          "file": "normal.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "OpenGL +Y",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/roof_slates_02/roof_slates_02_nor_gl_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 10639396,
+          "bytes": 10639396,
+          "sha256": "a4cb7eea3c91200e4080c3682903b590133327d79b66681bb61131f3ee3c4ecd",
+          "downloadedNow": true
+        },
+        "roughness": {
+          "file": "roughness.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/roof_slates_02/roof_slates_02_rough_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 3659881,
+          "bytes": 3659881,
+          "sha256": "2b823c78fbb2c40fa7bb2e38eb36d32581ff14a8810c5f4849f41e115c25d543",
+          "downloadedNow": true
+        },
+        "ao": {
+          "file": "ao.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/roof_slates_02/roof_slates_02_ao_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 7786446,
+          "bytes": 7786446,
+          "sha256": "fbbfb609ec93d50828f7fb5484e4a096522acb21d628d44595abb8491d5f4ddb",
+          "downloadedNow": true
+        },
+        "height": {
+          "file": "height.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/roof_slates_02/roof_slates_02_disp_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 1459525,
+          "bytes": 1459525,
+          "sha256": "0b40e5e7f7e7962e55c4860b1121ae051751a72cc7e42d2b00eaaccf5c87d5b7",
+          "downloadedNow": true
+        }
+      }
+    },
+    {
+      "folder": "assets_src/textures/terrain_ground",
+      "assetId": "brown_mud_leaves_01",
+      "name": "Brown Mud Leaves 01",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/brown_mud_leaves_01",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "diskResolution": 4096,
+      "files": {
+        "albedo": {
+          "file": "albedo.jpg",
+          "colorSpace": "srgb",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brown_mud_leaves_01/brown_mud_leaves_01_diff_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 15548852,
+          "bytes": 15548852,
+          "sha256": "bfca3a9db391ac14750705d6903daaf09e221baa2e60e97836efb8a4d3e230a4",
+          "downloadedNow": true
+        },
+        "normal": {
+          "file": "normal.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "OpenGL +Y",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brown_mud_leaves_01/brown_mud_leaves_01_nor_gl_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 19842690,
+          "bytes": 19842690,
+          "sha256": "6404b1cc9d118a7127391a2a52274816b976a18a34bb709dc8e722fe17ccdcfd",
+          "downloadedNow": true
+        },
+        "roughness": {
+          "file": "roughness.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brown_mud_leaves_01/brown_mud_leaves_01_rough_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 8153591,
+          "bytes": 8153591,
+          "sha256": "19aa8f52643566d2f5ab7ed028a7e731da372ad3241c3590de8e2221c9db8401",
+          "downloadedNow": true
+        },
+        "ao": {
+          "file": "ao.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brown_mud_leaves_01/brown_mud_leaves_01_ao_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 12621120,
+          "bytes": 12621120,
+          "sha256": "6a4c83adff9ce66b4dd0f095ba3371e31cf161955513de5527af40a16f34bd13",
+          "downloadedNow": true
+        },
+        "height": {
+          "file": "height.jpg",
+          "colorSpace": "linear",
+          "normalConvention": "",
+          "status": "ok",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/brown_mud_leaves_01/brown_mud_leaves_01_disp_4k.jpg",
+          "format": "jpg",
+          "expectedBytes": 5168875,
+          "bytes": 5168875,
+          "sha256": "6d7f6ecf341ffc76a2732eb010915e1235a32f8f5bca0c66150c470d8bcd11ff",
+          "downloadedNow": true
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "assetId": "Lantern_01",
+      "name": "Lantern 01",
+      "role": "iron / hurricane lantern (flanking stone_wall_door + keep interior)",
+      "folder": "assets_src/models/Lantern_01",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/Lantern_01",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "files": [
+        {
+          "path": "assets_src/models/Lantern_01/Lantern_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Lantern_01/Lantern_01_4k.gltf",
+          "bytes": 4866,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/Lantern_01/Lantern_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Lantern_01/Lantern_01.bin",
+          "bytes": 864852,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/Lantern_01/textures/Lantern_01_brass_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/Lantern_01/Lantern_01_brass_arm_4k.jpg",
+          "bytes": 3527913,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/Lantern_01/textures/Lantern_01_brass_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/Lantern_01/Lantern_01_brass_diff_4k.jpg",
+          "bytes": 2110267,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/Lantern_01/textures/Lantern_01_brass_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/Lantern_01/Lantern_01_brass_nor_gl_4k.jpg",
+          "bytes": 3293998,
+          "downloadedNow": true
+        }
+      ],
+      "gltfResolution": "4k",
+      "status": "ok",
+      "gltfFile": "assets_src/models/Lantern_01/Lantern_01_4k.gltf",
+      "triangles": 33902,
+      "localBoundsSizeMeters": [
+        0.122,
+        0.294,
+        0.097
+      ],
+      "localBoundsMin": [
+        -0.061,
+        0,
+        -0.049
+      ],
+      "localBoundsMax": [
+        0.061,
+        0.294,
+        0.049
+      ],
+      "textureFiles": [
+        "Lantern_01_brass_arm_4k.jpg",
+        "Lantern_01_brass_diff_4k.jpg",
+        "Lantern_01_brass_nor_gl_4k.jpg"
+      ],
+      "textureResolution": 4096,
+      "hasAlphaTexture": false,
+      "metaFile": "assets_src/models/Lantern_01/Lantern_01.meta.json"
+    },
+    {
+      "assetId": "boulder_01",
+      "name": "Boulder 01",
+      "role": "rock / boulder (framing ridge cave mouth, static)",
+      "folder": "assets_src/models/boulder_01",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/boulder_01",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "files": [
+        {
+          "path": "assets_src/models/boulder_01/boulder_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/boulder_01/boulder_01_4k.gltf",
+          "bytes": 2773,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/boulder_01/boulder_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/boulder_01/boulder_01.bin",
+          "bytes": 2938808,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/boulder_01/textures/boulder_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/boulder_01/boulder_01_arm_4k.jpg",
+          "bytes": 7802675,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/boulder_01/textures/boulder_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/boulder_01/boulder_01_diff_4k.jpg",
+          "bytes": 13282817,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/boulder_01/textures/boulder_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/boulder_01/boulder_01_nor_gl_4k.jpg",
+          "bytes": 19220463,
+          "downloadedNow": true
+        }
+      ],
+      "gltfResolution": "4k",
+      "status": "ok",
+      "gltfFile": "assets_src/models/boulder_01/boulder_01_4k.gltf",
+      "triangles": 66122,
+      "localBoundsSizeMeters": [
+        1.272,
+        1.004,
+        1.83
+      ],
+      "localBoundsMin": [
+        -0.748,
+        -0.074,
+        -0.948
+      ],
+      "localBoundsMax": [
+        0.524,
+        0.93,
+        0.882
+      ],
+      "textureFiles": [
+        "boulder_01_arm_4k.jpg",
+        "boulder_01_diff_4k.jpg",
+        "boulder_01_nor_gl_4k.jpg"
+      ],
+      "textureResolution": 4096,
+      "hasAlphaTexture": false,
+      "metaFile": "assets_src/models/boulder_01/boulder_01.meta.json"
+    },
+    {
+      "assetId": "fern_02",
+      "name": "Fern 02",
+      "role": "fern / foliage cutout (stone edges + cave mouth, alpha cutout)",
+      "folder": "assets_src/models/fern_02",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/fern_02",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "files": [
+        {
+          "path": "assets_src/models/fern_02/fern_02_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/fern_02/fern_02_4k.gltf",
+          "bytes": 6899,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/fern_02/fern_02.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fern_02/fern_02.bin",
+          "bytes": 176176,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/fern_02/textures/fern_02_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_arm_4k.jpg",
+          "bytes": 2569142,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/fern_02/textures/fern_02_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_diff_4k.jpg",
+          "bytes": 3025392,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/fern_02/textures/fern_02_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/fern_02/fern_02_nor_gl_4k.jpg",
+          "bytes": 5058951,
+          "downloadedNow": true
+        }
+      ],
+      "gltfResolution": "4k",
+      "status": "ok",
+      "gltfFile": "assets_src/models/fern_02/fern_02_4k.gltf",
+      "triangles": 6232,
+      "localBoundsSizeMeters": [
+        0.99,
+        0.428,
+        0.894
+      ],
+      "localBoundsMin": [
+        -0.528,
+        -0.031,
+        -0.422
+      ],
+      "localBoundsMax": [
+        0.462,
+        0.397,
+        0.472
+      ],
+      "textureFiles": [
+        "fern_02_arm_4k.jpg",
+        "fern_02_diff_4k.jpg",
+        "fern_02_nor_gl_4k.jpg"
+      ],
+      "textureResolution": 4096,
+      "hasAlphaTexture": false,
+      "metaFile": "assets_src/models/fern_02/fern_02.meta.json"
+    },
+    {
+      "assetId": "folding_wooden_stool",
+      "name": "Folding Wooden Stool",
+      "role": "medieval wooden stool (keep interior / doorway, dynamic)",
+      "folder": "assets_src/models/folding_wooden_stool",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/folding_wooden_stool",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "files": [
+        {
+          "path": "assets_src/models/folding_wooden_stool/folding_wooden_stool_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/folding_wooden_stool/folding_wooden_stool_4k.gltf",
+          "bytes": 2842,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/folding_wooden_stool/folding_wooden_stool.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/folding_wooden_stool/folding_wooden_stool.bin",
+          "bytes": 193016,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/folding_wooden_stool/textures/folding_wooden_stool_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/folding_wooden_stool/folding_wooden_stool_arm_4k.jpg",
+          "bytes": 9119674,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/folding_wooden_stool/textures/folding_wooden_stool_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/folding_wooden_stool/folding_wooden_stool_diff_4k.jpg",
+          "bytes": 9016999,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/folding_wooden_stool/textures/folding_wooden_stool_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/folding_wooden_stool/folding_wooden_stool_nor_gl_4k.jpg",
+          "bytes": 12999607,
+          "downloadedNow": true
+        }
+      ],
+      "gltfResolution": "4k",
+      "status": "ok",
+      "gltfFile": "assets_src/models/folding_wooden_stool/folding_wooden_stool_4k.gltf",
+      "triangles": 6324,
+      "localBoundsSizeMeters": [
+        0.528,
+        0.442,
+        0.547
+      ],
+      "localBoundsMin": [
+        -0.263,
+        0.0,
+        -0.272
+      ],
+      "localBoundsMax": [
+        0.265,
+        0.442,
+        0.275
+      ],
+      "textureFiles": [
+        "folding_wooden_stool_arm_4k.jpg",
+        "folding_wooden_stool_diff_4k.jpg",
+        "folding_wooden_stool_nor_gl_4k.jpg"
+      ],
+      "textureResolution": 4096,
+      "hasAlphaTexture": false,
+      "metaFile": "assets_src/models/folding_wooden_stool/folding_wooden_stool.meta.json"
+    },
+    {
+      "assetId": "treasure_chest",
+      "name": "Treasure Chest",
+      "role": "wooden chest / supply crate (courtyard supply cluster, dynamic)",
+      "folder": "assets_src/models/treasure_chest",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/treasure_chest",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "files": [
+        {
+          "path": "assets_src/models/treasure_chest/treasure_chest_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/treasure_chest/treasure_chest_4k.gltf",
+          "bytes": 8584,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/treasure_chest/textures/treasure_chest_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/treasure_chest/treasure_chest_arm_4k.jpg",
+          "bytes": 12079218,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/treasure_chest/textures/treasure_chest_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/treasure_chest/treasure_chest_diff_4k.jpg",
+          "bytes": 11027800,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/treasure_chest/textures/treasure_chest_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/treasure_chest/treasure_chest_nor_gl_4k.jpg",
+          "bytes": 16385180,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/treasure_chest/treasure_chest.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/treasure_chest/treasure_chest.bin",
+          "bytes": 2811372,
+          "downloadedNow": true
+        }
+      ],
+      "gltfResolution": "4k",
+      "status": "ok",
+      "gltfFile": "assets_src/models/treasure_chest/treasure_chest_4k.gltf",
+      "triangles": 103330,
+      "localBoundsSizeMeters": [
+        0.959,
+        0.578,
+        0.779
+      ],
+      "localBoundsMin": [
+        -0.48,
+        -0.17,
+        -0.26
+      ],
+      "localBoundsMax": [
+        0.48,
+        0.408,
+        0.519
+      ],
+      "textureFiles": [
+        "treasure_chest_arm_4k.jpg",
+        "treasure_chest_diff_4k.jpg",
+        "treasure_chest_nor_gl_4k.jpg"
+      ],
+      "textureResolution": 4096,
+      "hasAlphaTexture": false,
+      "metaFile": "assets_src/models/treasure_chest/treasure_chest.meta.json"
+    },
+    {
+      "assetId": "wine_barrel_01",
+      "name": "Wine Barrel 01",
+      "role": "wooden barrel / wine cask (courtyard + keep interior, dynamic)",
+      "folder": "assets_src/models/wine_barrel_01",
+      "source": "4K CC0 (Poly Haven)",
+      "sourcePage": "https://polyhaven.com/a/wine_barrel_01",
+      "license": "CC0-1.0",
+      "normalConvention": "OpenGL +Y (nor_gl)",
+      "files": [
+        {
+          "path": "assets_src/models/wine_barrel_01/wine_barrel_01_4k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wine_barrel_01/wine_barrel_01_4k.gltf",
+          "bytes": 6673,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/wine_barrel_01/textures/wine_barrel_01_arm_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wine_barrel_01/wine_barrel_01_arm_4k.jpg",
+          "bytes": 2152333,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/wine_barrel_01/textures/wine_barrel_01_diff_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wine_barrel_01/wine_barrel_01_diff_4k.jpg",
+          "bytes": 2958633,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/wine_barrel_01/textures/wine_barrel_01_nor_gl_4k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/4k/wine_barrel_01/wine_barrel_01_nor_gl_4k.jpg",
+          "bytes": 1890853,
+          "downloadedNow": true
+        },
+        {
+          "path": "assets_src/models/wine_barrel_01/wine_barrel_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wine_barrel_01/wine_barrel_01.bin",
+          "bytes": 385912,
+          "downloadedNow": true
+        }
+      ],
+      "gltfResolution": "4k",
+      "status": "ok",
+      "gltfFile": "assets_src/models/wine_barrel_01/wine_barrel_01_4k.gltf",
+      "triangles": 10820,
+      "localBoundsSizeMeters": [
+        0.742,
+        0.871,
+        0.756
+      ],
+      "localBoundsMin": [
+        -0.371,
+        0.001,
+        -0.371
+      ],
+      "localBoundsMax": [
+        0.371,
+        0.872,
+        0.385
+      ],
+      "textureFiles": [
+        "wine_barrel_01_arm_4k.jpg",
+        "wine_barrel_01_diff_4k.jpg",
+        "wine_barrel_01_nor_gl_4k.jpg"
+      ],
+      "textureResolution": 4096,
+      "hasAlphaTexture": false,
+      "metaFile": "assets_src/models/wine_barrel_01/wine_barrel_01.meta.json"
+    },
+    {
+      "assetId": "zz_bananas",
+      "name": "zz_bananas",
+      "sourceAssetId": "bananas",
+      "folder": "assets_src/packs/zz_bananas",
+      "gltfFile": "assets_src/packs/zz_bananas/bananas_4k.gltf",
+      "metaFile": "assets_src/packs/zz_bananas/zz_bananas.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/bananas",
+      "sourceArchive": "bananas_4k.gltf.zip",
+      "assetClass": "Food & Tableware",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_brass_candleholders",
+      "name": "zz_brass_candleholders",
+      "sourceAssetId": "brass_candleholders",
+      "folder": "assets_src/packs/zz_brass_candleholders",
+      "gltfFile": "assets_src/packs/zz_brass_candleholders/brass_candleholders_4k.gltf",
+      "metaFile": "assets_src/packs/zz_brass_candleholders/zz_brass_candleholders.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/brass_candleholders",
+      "sourceArchive": "brass_candleholders_4k.gltf.zip",
+      "assetClass": "Food & Tableware",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_brass_goblets",
+      "name": "zz_brass_goblets",
+      "sourceAssetId": "brass_goblets",
+      "folder": "assets_src/packs/zz_brass_goblets",
+      "gltfFile": "assets_src/packs/zz_brass_goblets/brass_goblets_4k.gltf",
+      "metaFile": "assets_src/packs/zz_brass_goblets/zz_brass_goblets.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/brass_goblets",
+      "sourceArchive": "brass_goblets_4k.gltf.zip",
+      "assetClass": "Food & Tableware",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_ornate_war_hammer",
+      "name": "zz_ornate_war_hammer",
+      "sourceAssetId": "ornate_war_hammer",
+      "folder": "assets_src/packs/zz_ornate_war_hammer",
+      "gltfFile": "assets_src/packs/zz_ornate_war_hammer/ornate_war_hammer_8k.gltf",
+      "metaFile": "assets_src/packs/zz_ornate_war_hammer/zz_ornate_war_hammer.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/ornate_war_hammer",
+      "sourceArchive": "ornate_war_hammer_8k.gltf.zip",
+      "assetClass": "Tools & Weapons",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [
+        {
+          "file": "ornate_war_hammer_arm_8k.jpg",
+          "resize": "8192x8192->4096x4096"
+        },
+        {
+          "file": "ornate_war_hammer_diff_8k.jpg",
+          "resize": "8192x8192->4096x4096"
+        },
+        {
+          "file": "ornate_war_hammer_nor_gl_8k.jpg",
+          "resize": "8192x8192->4096x4096"
+        }
+      ],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_picke_dirty_01",
+      "name": "zz_picke_dirty_01",
+      "sourceAssetId": "picke_dirty_01",
+      "folder": "assets_src/packs/zz_picke_dirty_01",
+      "gltfFile": "assets_src/packs/zz_picke_dirty_01/picke_dirty_01_8k.gltf",
+      "metaFile": "assets_src/packs/zz_picke_dirty_01/zz_picke_dirty_01.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/picke_dirty_01",
+      "sourceArchive": "picke_dirty_01_8k.gltf.zip",
+      "assetClass": "Tools & Weapons",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [
+        {
+          "file": "picke_dirty_01_arm_8k.jpg",
+          "resize": "8192x8192->4096x4096"
+        },
+        {
+          "file": "picke_dirty_01_diff_8k.jpg",
+          "resize": "8192x8192->4096x4096"
+        },
+        {
+          "file": "picke_dirty_01_nor_gl_8k.jpg",
+          "resize": "8192x8192->4096x4096"
+        }
+      ],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_wooden_bowl_01",
+      "name": "zz_wooden_bowl_01",
+      "sourceAssetId": "wooden_bowl_01",
+      "folder": "assets_src/packs/zz_wooden_bowl_01",
+      "gltfFile": "assets_src/packs/zz_wooden_bowl_01/wooden_bowl_01_4k.gltf",
+      "metaFile": "assets_src/packs/zz_wooden_bowl_01/zz_wooden_bowl_01.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_bowl_01",
+      "sourceArchive": "wooden_bowl_01_4k.gltf.zip",
+      "assetClass": "Food & Tableware",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zzz_banquet_ukqocheaw",
+      "name": "zzz_banquet_ukqocheaw",
+      "sourceAssetId": "banquet_ukqocheaw",
+      "folder": "assets_src/packs/zzz_banquet_ukqocheaw",
+      "gltfFile": "assets_src/packs/zzz_banquet_ukqocheaw/banquet_ukqocheaw.glb",
+      "metaFile": "assets_src/packs/zzz_banquet_ukqocheaw/zzz_banquet_ukqocheaw.meta.json",
+      "license": "user-supplied (medieval_banquet_high.zip, verify before redistribution; raw files gitignored)",
+      "source": "4K converted from medieval_banquet_high.zip via tools/fbx_to_glb.py + Blender 5.3",
+      "url": "local archive medieval_banquet_high.zip",
+      "assetClass": "Interior & Furniture",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "lazy": false
+    },
+    {
+      "assetId": "zzz_banquet_wd5ffbnaa",
+      "name": "zzz_banquet_wd5ffbnaa",
+      "sourceAssetId": "banquet_wd5ffbnaa",
+      "folder": "assets_src/packs/zzz_banquet_wd5ffbnaa",
+      "gltfFile": "assets_src/packs/zzz_banquet_wd5ffbnaa/banquet_wd5ffbnaa.glb",
+      "metaFile": "assets_src/packs/zzz_banquet_wd5ffbnaa/zzz_banquet_wd5ffbnaa.meta.json",
+      "license": "user-supplied (medieval_banquet_high.zip, verify before redistribution; raw files gitignored)",
+      "source": "4K converted from medieval_banquet_high.zip via tools/fbx_to_glb.py + Blender 5.3",
+      "url": "local archive medieval_banquet_high.zip",
+      "assetClass": "Food & Tableware",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "lazy": false
+    },
+    {
+      "assetId": "zzz_banquet_wjojcfp",
+      "name": "zzz_banquet_wjojcfp",
+      "sourceAssetId": "banquet_wjojcfp",
+      "folder": "assets_src/packs/zzz_banquet_wjojcfp",
+      "gltfFile": "assets_src/packs/zzz_banquet_wjojcfp/banquet_wjojcfp.glb",
+      "metaFile": "assets_src/packs/zzz_banquet_wjojcfp/zzz_banquet_wjojcfp.meta.json",
+      "license": "user-supplied (medieval_banquet_high.zip, verify before redistribution; raw files gitignored)",
+      "source": "4K converted from medieval_banquet_high.zip via tools/fbx_to_glb.py + Blender 5.3",
+      "url": "local archive medieval_banquet_high.zip",
+      "assetClass": "Food & Tableware",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "lazy": false
+    },
+    {
+      "assetId": "zz_celandine_01",
+      "name": "zz_celandine_01",
+      "sourceAssetId": "celandine_01",
+      "folder": "assets_src/packs/zz_celandine_01",
+      "gltfFile": "assets_src/packs/zz_celandine_01/zz_celandine_01.glb",
+      "metaFile": "assets_src/packs/zz_celandine_01/zz_celandine_01.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/celandine_01",
+      "assetClass": "flora",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_dandelion_01",
+      "name": "zz_dandelion_01",
+      "sourceAssetId": "dandelion_01",
+      "folder": "assets_src/packs/zz_dandelion_01",
+      "gltfFile": "assets_src/packs/zz_dandelion_01/zz_dandelion_01.glb",
+      "metaFile": "assets_src/packs/zz_dandelion_01/zz_dandelion_01.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/dandelion_01",
+      "assetClass": "flora",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_namaqualand_boulder_02",
+      "name": "zz_namaqualand_boulder_02",
+      "sourceAssetId": "namaqualand_boulder_02",
+      "folder": "assets_src/packs/zz_namaqualand_boulder_02",
+      "gltfFile": "assets_src/packs/zz_namaqualand_boulder_02/zz_namaqualand_boulder_02.glb",
+      "metaFile": "assets_src/packs/zz_namaqualand_boulder_02/zz_namaqualand_boulder_02.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/namaqualand_boulder_02",
+      "assetClass": "rock",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_rock_moss_set_01",
+      "name": "zz_rock_moss_set_01",
+      "sourceAssetId": "rock_moss_set_01",
+      "folder": "assets_src/packs/zz_rock_moss_set_01",
+      "gltfFile": "assets_src/packs/zz_rock_moss_set_01/zz_rock_moss_set_01.glb",
+      "metaFile": "assets_src/packs/zz_rock_moss_set_01/zz_rock_moss_set_01.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/rock_moss_set_01",
+      "assetClass": "rock",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_rock_moss_set_02",
+      "name": "zz_rock_moss_set_02",
+      "sourceAssetId": "rock_moss_set_02",
+      "folder": "assets_src/packs/zz_rock_moss_set_02",
+      "gltfFile": "assets_src/packs/zz_rock_moss_set_02/zz_rock_moss_set_02.glb",
+      "metaFile": "assets_src/packs/zz_rock_moss_set_02/zz_rock_moss_set_02.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/rock_moss_set_02",
+      "assetClass": "rock",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_dry_branches_medium_01",
+      "name": "zz_dry_branches_medium_01",
+      "sourceAssetId": "dry_branches_medium_01",
+      "folder": "assets_src/packs/zz_dry_branches_medium_01",
+      "gltfFile": "assets_src/packs/zz_dry_branches_medium_01/zz_dry_branches_medium_01.glb",
+      "metaFile": "assets_src/packs/zz_dry_branches_medium_01/zz_dry_branches_medium_01.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/dry_branches_medium_01",
+      "assetClass": "flora",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_fir_tree_01",
+      "name": "zz_fir_tree_01",
+      "sourceAssetId": "fir_tree_01",
+      "folder": "assets_src/packs/zz_fir_tree_01",
+      "gltfFile": "assets_src/packs/zz_fir_tree_01/zz_fir_tree_01.glb",
+      "metaFile": "assets_src/packs/zz_fir_tree_01/zz_fir_tree_01.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/fir_tree_01",
+      "assetClass": "flora",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_tree_small_02",
+      "name": "zz_tree_small_02",
+      "sourceAssetId": "tree_small_02",
+      "folder": "assets_src/packs/zz_tree_small_02",
+      "gltfFile": "assets_src/packs/zz_tree_small_02/zz_tree_small_02.glb",
+      "metaFile": "assets_src/packs/zz_tree_small_02/zz_tree_small_02.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/tree_small_02",
+      "assetClass": "flora",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_island_tree_02",
+      "name": "zz_island_tree_02",
+      "sourceAssetId": "island_tree_02",
+      "folder": "assets_src/packs/zz_island_tree_02",
+      "gltfFile": "assets_src/packs/zz_island_tree_02/zz_island_tree_02.glb",
+      "metaFile": "assets_src/packs/zz_island_tree_02/zz_island_tree_02.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/island_tree_02",
+      "assetClass": "flora",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_jacaranda_tree",
+      "name": "zz_jacaranda_tree",
+      "sourceAssetId": "jacaranda_tree",
+      "folder": "assets_src/packs/zz_jacaranda_tree",
+      "gltfFile": "assets_src/packs/zz_jacaranda_tree/zz_jacaranda_tree.glb",
+      "metaFile": "assets_src/packs/zz_jacaranda_tree/zz_jacaranda_tree.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/jacaranda_tree",
+      "assetClass": "flora",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_bark_debris_01",
+      "name": "zz_bark_debris_01",
+      "sourceAssetId": "bark_debris_01",
+      "folder": "assets_src/packs/zz_bark_debris_01",
+      "gltfFile": "assets_src/packs/zz_bark_debris_01/bark_debris_01_4k.gltf",
+      "metaFile": "assets_src/packs/zz_bark_debris_01/zz_bark_debris_01.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/bark_debris_01",
+      "sourceArchive": "bark_debris_01_4k.gltf.zip",
+      "assetClass": "Forest & Flora",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_coast_rocks_03",
+      "name": "zz_coast_rocks_03",
+      "sourceAssetId": "coast_rocks_03",
+      "folder": "assets_src/packs/zz_coast_rocks_03",
+      "gltfFile": "assets_src/packs/zz_coast_rocks_03/coast_rocks_03_4k.gltf",
+      "metaFile": "assets_src/packs/zz_coast_rocks_03/zz_coast_rocks_03.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/coast_rocks_03",
+      "sourceArchive": "coast_rocks_03_4k.gltf.zip",
+      "assetClass": "Coastal & Cliffs",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_coast_rocks_05",
+      "name": "zz_coast_rocks_05",
+      "sourceAssetId": "coast_rocks_05",
+      "folder": "assets_src/packs/zz_coast_rocks_05",
+      "gltfFile": "assets_src/packs/zz_coast_rocks_05/coast_rocks_05_4k.gltf",
+      "metaFile": "assets_src/packs/zz_coast_rocks_05/zz_coast_rocks_05.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/coast_rocks_05",
+      "sourceArchive": "coast_rocks_05_4k.gltf.zip",
+      "assetClass": "Coastal & Cliffs",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_namaqualand_cliff_01",
+      "name": "zz_namaqualand_cliff_01",
+      "sourceAssetId": "namaqualand_cliff_01",
+      "folder": "assets_src/packs/zz_namaqualand_cliff_01",
+      "gltfFile": "assets_src/packs/zz_namaqualand_cliff_01/namaqualand_cliff_01_4k.gltf",
+      "metaFile": "assets_src/packs/zz_namaqualand_cliff_01/zz_namaqualand_cliff_01.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/namaqualand_cliff_01",
+      "sourceArchive": "namaqualand_cliff_01_4k.gltf.zip",
+      "assetClass": "Coastal & Cliffs",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_namaqualand_cliff_02",
+      "name": "zz_namaqualand_cliff_02",
+      "sourceAssetId": "namaqualand_cliff_02",
+      "folder": "assets_src/packs/zz_namaqualand_cliff_02",
+      "gltfFile": "assets_src/packs/zz_namaqualand_cliff_02/namaqualand_cliff_02_4k.gltf",
+      "metaFile": "assets_src/packs/zz_namaqualand_cliff_02/zz_namaqualand_cliff_02.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/namaqualand_cliff_02",
+      "sourceArchive": "namaqualand_cliff_02_4k.gltf.zip",
+      "assetClass": "Coastal & Cliffs",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_root_cluster_01",
+      "name": "zz_root_cluster_01",
+      "sourceAssetId": "root_cluster_01",
+      "folder": "assets_src/packs/zz_root_cluster_01",
+      "gltfFile": "assets_src/packs/zz_root_cluster_01/root_cluster_01_4k.gltf",
+      "metaFile": "assets_src/packs/zz_root_cluster_01/zz_root_cluster_01.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/root_cluster_01",
+      "sourceArchive": "root_cluster_01_4k.gltf.zip",
+      "assetClass": "Props & Fauna",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_sand_rocks_small_01",
+      "name": "zz_sand_rocks_small_01",
+      "sourceAssetId": "sand_rocks_small_01",
+      "folder": "assets_src/packs/zz_sand_rocks_small_01",
+      "gltfFile": "assets_src/packs/zz_sand_rocks_small_01/sand_rocks_small_01_4k.gltf",
+      "metaFile": "assets_src/packs/zz_sand_rocks_small_01/zz_sand_rocks_small_01.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/sand_rocks_small_01",
+      "sourceArchive": "sand_rocks_small_01_4k.gltf.zip",
+      "assetClass": "Ground & Sand",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_single_root",
+      "name": "zz_single_root",
+      "sourceAssetId": "single_root",
+      "folder": "assets_src/packs/zz_single_root",
+      "gltfFile": "assets_src/packs/zz_single_root/single_root_4k.gltf",
+      "metaFile": "assets_src/packs/zz_single_root/zz_single_root.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/single_root",
+      "sourceArchive": "single_root_4k.gltf.zip",
+      "assetClass": "Props & Fauna",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_tree_stump_02",
+      "name": "zz_tree_stump_02",
+      "sourceAssetId": "tree_stump_02",
+      "folder": "assets_src/packs/zz_tree_stump_02",
+      "gltfFile": "assets_src/packs/zz_tree_stump_02/tree_stump_02_4k.gltf",
+      "metaFile": "assets_src/packs/zz_tree_stump_02/zz_tree_stump_02.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/tree_stump_02",
+      "sourceArchive": "tree_stump_02_4k.gltf.zip",
+      "assetClass": "Forest & Flora",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 4096,
+      "onDiskResized": [],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_street_rat",
+      "name": "zz_street_rat",
+      "sourceAssetId": "street_rat",
+      "folder": "assets_src/packs/zz_street_rat",
+      "gltfFile": "assets_src/packs/zz_street_rat/zz_street_rat.glb",
+      "metaFile": "assets_src/packs/zz_street_rat/zz_street_rat.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/street_rat",
+      "assetClass": "fauna",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_grass_bermuda_01",
+      "name": "zz_grass_bermuda_01",
+      "sourceAssetId": "grass_bermuda_01",
+      "folder": "assets_src/packs/zz_grass_bermuda_01",
+      "gltfFile": "assets_src/packs/zz_grass_bermuda_01/zz_grass_bermuda_01.glb",
+      "metaFile": "assets_src/packs/zz_grass_bermuda_01/zz_grass_bermuda_01.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/grass_bermuda_01",
+      "assetClass": "flora",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_grass_medium_01",
+      "name": "zz_grass_medium_01",
+      "sourceAssetId": "grass_medium_01",
+      "folder": "assets_src/packs/zz_grass_medium_01",
+      "gltfFile": "assets_src/packs/zz_grass_medium_01/zz_grass_medium_01.glb",
+      "metaFile": "assets_src/packs/zz_grass_medium_01/zz_grass_medium_01.meta.json",
+      "license": "CC0",
+      "source": "Poly Haven blend -> GLB (flora import)",
+      "url": "https://polyhaven.com/a/grass_medium_01",
+      "assetClass": "flora",
+      "normalConvention": "opengl_+y",
+      "lazy": true
+    },
+    {
+      "assetId": "zz_rusted_spade_01",
+      "name": "zz_rusted_spade_01",
+      "sourceAssetId": "rusted_spade_01",
+      "folder": "assets_src/packs/zz_rusted_spade_01",
+      "gltfFile": "assets_src/packs/zz_rusted_spade_01/rusted_spade_01_4k.gltf",
+      "metaFile": "assets_src/packs/zz_rusted_spade_01/zz_rusted_spade_01.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/rusted_spade_01",
+      "sourceArchive": "rusted_spade_01_4k.gltf.zip",
+      "assetClass": "Tools & Weapons",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 2048,
+      "onDiskResized": [
+        {
+          "file": "rusted_spade_01_arm_4k.jpg",
+          "resize": "4096x4096->2048x2048"
+        },
+        {
+          "file": "rusted_spade_01_diff_4k.jpg",
+          "resize": "4096x4096->2048x2048"
+        },
+        {
+          "file": "rusted_spade_01_nor_gl_4k.jpg",
+          "resize": "4096x4096->2048x2048"
+        }
+      ],
+      "lazy": false
+    },
+    {
+      "assetId": "zz_wooden_axe_03",
+      "name": "zz_wooden_axe_03",
+      "sourceAssetId": "wooden_axe_03",
+      "folder": "assets_src/packs/zz_wooden_axe_03",
+      "gltfFile": "assets_src/packs/zz_wooden_axe_03/wooden_axe_03_4k.gltf",
+      "metaFile": "assets_src/packs/zz_wooden_axe_03/zz_wooden_axe_03.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_axe_03",
+      "sourceArchive": "wooden_axe_03_4k.gltf.zip",
+      "assetClass": "Tools & Weapons",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 2048,
+      "onDiskResized": [
+        {
+          "file": "wooden_axe_03_arm_4k.jpg",
+          "resize": "4096x4096->2048x2048"
+        },
+        {
+          "file": "wooden_axe_03_diff_4k.jpg",
+          "resize": "4096x4096->2048x2048"
+        },
+        {
+          "file": "wooden_axe_03_nor_gl_4k.jpg",
+          "resize": "4096x4096->2048x2048"
+        }
+      ],
+      "lazy": false
+    },
+    {
+      "assetId": "zzzz_modular_wooden_pier",
+      "name": "zzzz_modular_wooden_pier",
+      "sourceAssetId": "modular_wooden_pier",
+      "folder": "assets_src/packs/zzzz_modular_wooden_pier",
+      "gltfFile": "assets_src/packs/zzzz_modular_wooden_pier/modular_wooden_pier_8k.gltf",
+      "metaFile": "assets_src/packs/zzzz_modular_wooden_pier/zzzz_modular_wooden_pier.meta.json",
+      "license": "CC0",
+      "source": "4K CC0 Poly Haven",
+      "url": "https://polyhaven.com/a/modular_wooden_pier",
+      "sourceArchive": "modular_wooden_pier_8k.gltf.zip",
+      "assetClass": "Fort & Architecture",
+      "normalConvention": "opengl_+y",
+      "onDiskTextureSize": 1024,
+      "onDiskResized": [
+        {
+          "file": "modular_wooden_pier_planks_arm_8k.jpg",
+          "resize": "8192x8192->1024x1024"
+        },
+        {
+          "file": "modular_wooden_pier_planks_diff_8k.jpg",
+          "resize": "8192x8192->1024x1024"
+        },
+        {
+          "file": "modular_wooden_pier_planks_nor_gl_8k.jpg",
+          "resize": "8192x8192->1024x1024"
+        },
+        {
+          "file": "modular_wooden_pier_poles_arm_8k.jpg",
+          "resize": "8192x8192->1024x1024"
+        },
+        {
+          "file": "modular_wooden_pier_poles_diff_8k.jpg",
+          "resize": "8192x8192->1024x1024"
+        },
+        {
+          "file": "modular_wooden_pier_poles_nor_gl_8k.jpg",
+          "resize": "8192x8192->1024x1024"
+        }
+      ],
+      "lazy": false
+    }
+  ],
+  "importedScans": [
+    {
+      "assetId": "banquet_ukqocheaw",
+      "name": "banquet_ukqocheaw",
+      "runtimeName": "scan_banquet_ukqocheaw",
+      "folder": "assets_src/imported_scans/banquet_ukqocheaw",
+      "sourceArchive": "medieval_banquet_high.zip (FBX converted with tools/fbx_to_glb.py + Blender 5.3)",
+      "license": "user-supplied (verify before redistribution; folder is gitignored)",
+      "format": "glTF 2.0 (Sketchfab/FAB auto-conversion of FBX/OBJ scan)",
+      "gltfFile": "assets_src/imported_scans/banquet_ukqocheaw/banquet_ukqocheaw.glb",
+      "metaFile": "assets_src/imported_scans/banquet_ukqocheaw/banquet_ukqocheaw.meta.json",
+      "triangles": 7036,
+      "primitives": 1,
+      "materials": 1,
+      "textures": 3,
+      "maxTextureDimension": 0,
+      "normalConvention": "no normal map (baseColor only, KHR_materials_unlit)",
+      "hasOrm": false,
+      "textureFiles": [
+        {
+          "file": "",
+          "bytes": 0,
+          "dims": null
+        },
+        {
+          "file": "",
+          "bytes": 0,
+          "dims": null
+        },
+        {
+          "file": "",
+          "bytes": 0,
+          "dims": null
+        }
+      ],
+      "notes": "Raw files gitignored; runtime uploads capped by maxTextureUploadSize, triangles by maxImportedTriangles (meshopt_simplify)."
+    },
+    {
+      "assetId": "banquet_wd5ffbnaa",
+      "name": "banquet_wd5ffbnaa",
+      "runtimeName": "scan_banquet_wd5ffbnaa",
+      "folder": "assets_src/imported_scans/banquet_wd5ffbnaa",
+      "sourceArchive": "medieval_banquet_high.zip (FBX converted with tools/fbx_to_glb.py + Blender 5.3)",
+      "license": "user-supplied (verify before redistribution; folder is gitignored)",
+      "format": "glTF 2.0 (Sketchfab/FAB auto-conversion of FBX/OBJ scan)",
+      "gltfFile": "assets_src/imported_scans/banquet_wd5ffbnaa/banquet_wd5ffbnaa.glb",
+      "metaFile": "assets_src/imported_scans/banquet_wd5ffbnaa/banquet_wd5ffbnaa.meta.json",
+      "triangles": 5006,
+      "primitives": 1,
+      "materials": 1,
+      "textures": 3,
+      "maxTextureDimension": 0,
+      "normalConvention": "no normal map (baseColor only, KHR_materials_unlit)",
+      "hasOrm": false,
+      "textureFiles": [
+        {
+          "file": "",
+          "bytes": 0,
+          "dims": null
+        },
+        {
+          "file": "",
+          "bytes": 0,
+          "dims": null
+        },
+        {
+          "file": "",
+          "bytes": 0,
+          "dims": null
+        }
+      ],
+      "notes": "Raw files gitignored; runtime uploads capped by maxTextureUploadSize, triangles by maxImportedTriangles (meshopt_simplify)."
+    },
+    {
+      "assetId": "banquet_wjojcfp",
+      "name": "banquet_wjojcfp",
+      "runtimeName": "scan_banquet_wjojcfp",
+      "folder": "assets_src/imported_scans/banquet_wjojcfp",
+      "sourceArchive": "medieval_banquet_high.zip (FBX converted with tools/fbx_to_glb.py + Blender 5.3)",
+      "license": "user-supplied (verify before redistribution; folder is gitignored)",
+      "format": "glTF 2.0 (Sketchfab/FAB auto-conversion of FBX/OBJ scan)",
+      "gltfFile": "assets_src/imported_scans/banquet_wjojcfp/banquet_wjojcfp.glb",
+      "metaFile": "assets_src/imported_scans/banquet_wjojcfp/banquet_wjojcfp.meta.json",
+      "triangles": 5050,
+      "primitives": 1,
+      "materials": 1,
+      "textures": 3,
+      "maxTextureDimension": 0,
+      "normalConvention": "no normal map (baseColor only, KHR_materials_unlit)",
+      "hasOrm": false,
+      "textureFiles": [
+        {
+          "file": "",
+          "bytes": 0,
+          "dims": null
+        },
+        {
+          "file": "",
+          "bytes": 0,
+          "dims": null
+        },
+        {
+          "file": "",
+          "bytes": 0,
+          "dims": null
+        }
+      ],
+      "notes": "Raw files gitignored; runtime uploads capped by maxTextureUploadSize, triangles by maxImportedTriangles (meshopt_simplify)."
+    },
+    {
+      "assetId": "eastnor_castle",
+      "name": "eastnor_castle",
+      "runtimeName": "scan_eastnor_castle",
+      "folder": "assets_src/imported_scans/eastnor_castle",
+      "sourceArchive": "eastnor_castle_gltf.zip",
+      "license": "user-supplied (verify before redistribution; folder is gitignored)",
+      "format": "glTF 2.0 (Sketchfab/FAB auto-conversion of FBX/OBJ scan)",
+      "gltfFile": "assets_src/imported_scans/eastnor_castle/scene.gltf",
+      "metaFile": "assets_src/imported_scans/eastnor_castle/eastnor_castle.meta.json",
+      "triangles": 437066,
+      "primitives": 6,
+      "materials": 2,
+      "textures": 2,
+      "maxTextureDimension": 8192,
+      "normalConvention": "no normal map (baseColor only, KHR_materials_unlit)",
+      "hasOrm": false,
+      "textureFiles": [
+        {
+          "file": "textures/Material_u2_v1_baseColor.jpeg",
+          "bytes": 32825058,
+          "dims": [
+            8192,
+            8192
+          ]
+        },
+        {
+          "file": "textures/Material_u1_v1_baseColor.jpeg",
+          "bytes": 31497054,
+          "dims": [
+            8192,
+            8192
+          ]
+        }
+      ],
+      "notes": "Raw files gitignored; runtime uploads capped by maxTextureUploadSize, triangles by maxImportedTriangles (meshopt_simplify)."
+    },
+    {
+      "assetId": "half_timbered_pack_1",
+      "name": "half_timbered_pack_1",
+      "runtimeName": "scan_half_timbered_pack_1",
+      "folder": "assets_src/imported_scans/half_timbered_pack_1",
+      "sourceArchive": "half_timbered_pack_1_gltf.zip",
+      "license": "user-supplied (verify before redistribution; folder is gitignored)",
+      "format": "glTF 2.0 (Sketchfab/FAB auto-conversion of FBX/OBJ scan)",
+      "gltfFile": "assets_src/imported_scans/half_timbered_pack_1/scene.gltf",
+      "metaFile": "assets_src/imported_scans/half_timbered_pack_1/half_timbered_pack_1.meta.json",
+      "triangles": 1813892,
+      "primitives": 18,
+      "materials": 1,
+      "textures": 3,
+      "maxTextureDimension": 2048,
+      "normalConvention": "OpenGL/DirectX unknown (author Normal.png; verify)",
+      "hasOrm": true,
+      "textureFiles": [
+        {
+          "file": "textures/t_halftimbered_chunk_A_V1_BaseColor.jpeg",
+          "bytes": 2351868,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "textures/t_halftimbered_chunk_A_V1_ORM.jpeg",
+          "bytes": 1125863,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "textures/t_halftimbered_chunk_A_V1_Normal.png",
+          "bytes": 4552770,
+          "dims": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "notes": "Raw files gitignored; runtime uploads capped by maxTextureUploadSize, triangles by maxImportedTriangles (meshopt_simplify)."
+    },
+    {
+      "assetId": "mar_saba_monastery",
+      "name": "mar_saba_monastery",
+      "runtimeName": "scan_mar_saba_monastery",
+      "folder": "assets_src/imported_scans/mar_saba_monastery",
+      "sourceArchive": "mar_saba_monastery_gltf.zip",
+      "license": "user-supplied (verify before redistribution; folder is gitignored)",
+      "format": "glTF 2.0 (Sketchfab/FAB auto-conversion of FBX/OBJ scan)",
+      "gltfFile": "assets_src/imported_scans/mar_saba_monastery/scene.gltf",
+      "metaFile": "assets_src/imported_scans/mar_saba_monastery/mar_saba_monastery.meta.json",
+      "triangles": 854898,
+      "primitives": 12,
+      "materials": 2,
+      "textures": 2,
+      "maxTextureDimension": 8192,
+      "normalConvention": "no normal map (baseColor only, KHR_materials_unlit)",
+      "hasOrm": false,
+      "textureFiles": [
+        {
+          "file": "textures/Material_u1_v1_baseColor.jpeg",
+          "bytes": 25301631,
+          "dims": [
+            8192,
+            8192
+          ]
+        },
+        {
+          "file": "textures/Material_u2_v1_baseColor.jpeg",
+          "bytes": 5430745,
+          "dims": [
+            8192,
+            8192
+          ]
+        }
+      ],
+      "notes": "Raw files gitignored; runtime uploads capped by maxTextureUploadSize, triangles by maxImportedTriangles (meshopt_simplify)."
+    },
+    {
+      "assetId": "st_giles_cripplegate",
+      "name": "st_giles_cripplegate",
+      "runtimeName": "scan_st_giles_cripplegate",
+      "folder": "assets_src/imported_scans/st_giles_cripplegate",
+      "sourceArchive": "st_giles_cripplegate_gltf.zip",
+      "license": "user-supplied (verify before redistribution; folder is gitignored)",
+      "format": "glTF 2.0 (Sketchfab/FAB auto-conversion of FBX/OBJ scan)",
+      "gltfFile": "assets_src/imported_scans/st_giles_cripplegate/scene.gltf",
+      "metaFile": "assets_src/imported_scans/st_giles_cripplegate/st_giles_cripplegate.meta.json",
+      "triangles": 2822713,
+      "primitives": 43,
+      "materials": 11,
+      "textures": 11,
+      "maxTextureDimension": 8192,
+      "normalConvention": "no normal map (baseColor only, KHR_materials_unlit)",
+      "hasOrm": false,
+      "textureFiles": [
+        {
+          "file": "textures/StGilesCripplegate11StGilesCripplegate11_baseColor.jpeg",
+          "bytes": 19410828,
+          "dims": [
+            8192,
+            8192
+          ]
+        },
+        {
+          "file": "textures/StGilesCripplegateBoiler02StGilesCripplegateBoiler02_Material_u1_v1_baseColor.jpeg",
+          "bytes": 2969362,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "textures/StGilesCripplegateClockChamber02StGilesCripplegateClockChamber02_Material_u1_v1_baseColor.jpeg",
+          "bytes": 7759208,
+          "dims": [
+            4096,
+            4096
+          ]
+        },
+        {
+          "file": "textures/StGilesCripplegateExterior04StGilesCripplegateExterior04_baseColor.jpeg",
+          "bytes": 7011849,
+          "dims": [
+            4096,
+            4096
+          ]
+        },
+        {
+          "file": "textures/StGilesCripplegateOffice02StGilesCripplegateOffice02_baseColor.jpeg",
+          "bytes": 1829822,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "textures/StGilesCripplegateOfficeCorridor02StGilesCripplegateOfficeCorridor02_baseColor.jpeg",
+          "bytes": 1134964,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "textures/StGilesCripplegateRingingChamber01StGilesCripplegateRingingChamber01_Material_u1_v1_baseColor.jpeg",
+          "bytes": 2063067,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "textures/StGilesCripplegateRoofChamber01StGilesCripplegateRoofChamber01_Material_u1_v1_baseColor.jpeg",
+          "bytes": 2212706,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "textures/StGilesCripplegateTowerStairs01StGilesCripplegateTowerStairs01_baseColor.jpeg",
+          "bytes": 5952854,
+          "dims": [
+            4096,
+            4096
+          ]
+        },
+        {
+          "file": "textures/StGilesCripplegateTowerTop06StGilesCripplegateTowerTop06_baseColor.jpeg",
+          "bytes": 2126677,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "textures/StGilesCripplegateTurret2_01StGilesCripplegateTurret2_01_baseColor.jpeg",
+          "bytes": 2245898,
+          "dims": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "notes": "Raw files gitignored; runtime uploads capped by maxTextureUploadSize, triangles by maxImportedTriangles (meshopt_simplify)."
+    }
+  ],
+  "importedScansSkipped": [
+    {
+      "archive": "medieval_banquet_high.zip",
+      "status": "skipped (inspection only)",
+      "reason": "Archive contains no glTF/GLB: 147 FBX meshes + 695 JPG textures (679 at 4K, 8 at 3K, 8 at 2K), 1035.2 MB uncompressed, 77 hash-named folders, no LODs. The runtime glTF loader cannot parse FBX; converting 147 FBX via Blender is out of scope for this pass.",
+      "uncompressedRgba8VramIfAllDecoded": "~42.4 GiB (679 x 4096^2 x 4 B) without mips, ~56 GiB with mips -> far above GPU budget even if converted.",
+      "triCount": "not parsed (FBX); needs Blender conversion or an FBX importer."
+    }
+  ],
+  "banquetConversion": {
+    "tool": "tools/fbx_to_glb.py (Blender 5.3 headless FBX import -> Principled BSDF rebuild -> GLB export, 4K textures kept)",
+    "converted": [
+      "banquet_ukqocheaw",
+      "banquet_wd5ffbnaa",
+      "banquet_wjojcfp"
+    ],
+    "sourceArchive": "medieval_banquet_high.zip (147 FBX / 70 folders; LOD0..LOD3 variants per folder; 695 JPG maps)",
+    "note": "Only a curated subset is converted on demand via the Zip/FBX browser; the full archive would need ~56 GiB decoded RGBA8 VRAM."
+  },
+  "scanSlicing": {
+    "tool": "tools/fracture_scan.py (Blender 5.3 headless, centroid-grid slicing + solidify/cap + 1024px embedded textures)",
+    "scans": {
+      "eastnor_castle": {
+        "targetSizeMeters": 40.0,
+        "grid": [
+          3,
+          2,
+          2
+        ],
+        "chunkCount": 12,
+        "totalChunkTris": 271688,
+        "chunks": [
+          {
+            "asset": "sliced_eastnor_castle_c00",
+            "tris": 23656,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_eastnor_castle_c01",
+            "tris": 22376,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_eastnor_castle_c02",
+            "tris": 22942,
+            "tier": 1,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_eastnor_castle_c03",
+            "tris": 21867,
+            "tier": 1,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_eastnor_castle_c04",
+            "tris": 23844,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_eastnor_castle_c05",
+            "tris": 20337,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_eastnor_castle_c06",
+            "tris": 21790,
+            "tier": 1,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_eastnor_castle_c07",
+            "tris": 20395,
+            "tier": 1,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_eastnor_castle_c08",
+            "tris": 24456,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_eastnor_castle_c09",
+            "tris": 23679,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_eastnor_castle_c10",
+            "tris": 23307,
+            "tier": 1,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_eastnor_castle_c11",
+            "tris": 23039,
+            "tier": 1,
+            "grounded": true
+          }
+        ]
+      },
+      "mar_saba_monastery": {
+        "targetSizeMeters": 42.0,
+        "grid": [
+          3,
+          2,
+          2
+        ],
+        "chunkCount": 11,
+        "totalChunkTris": 218668,
+        "chunks": [
+          {
+            "asset": "sliced_mar_saba_monastery_c00",
+            "tris": 20465,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_mar_saba_monastery_c01",
+            "tris": 19855,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_mar_saba_monastery_c02",
+            "tris": 20227,
+            "tier": 1,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_mar_saba_monastery_c03",
+            "tris": 20746,
+            "tier": 1,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_mar_saba_monastery_c04",
+            "tris": 19503,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_mar_saba_monastery_c05",
+            "tris": 20308,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_mar_saba_monastery_c06",
+            "tris": 17846,
+            "tier": 1,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_mar_saba_monastery_c07",
+            "tris": 20203,
+            "tier": 1,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_mar_saba_monastery_c08",
+            "tris": 19973,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_mar_saba_monastery_c09",
+            "tris": 20364,
+            "tier": 0,
+            "grounded": true
+          },
+          {
+            "asset": "sliced_mar_saba_monastery_c10",
+            "tris": 19178,
+            "tier": 1,
+            "grounded": true
+          }
+        ]
+      }
+    }
+  },
+  "fracturedProps": {
+    "tool": "tools/fracture_prop.py (Blender 5.3 headless cell-intersect fracture + solidify/cap + convex shard meta)",
+    "props": {
+      "wine_barrel_01": {
+        "shardCount": 8,
+        "grid": [
+          2,
+          2,
+          2
+        ],
+        "totalShardTris": 25432,
+        "shards": [
+          {
+            "asset": "fractured_wine_barrel_01_shard_00",
+            "tris": 3274,
+            "size": [
+              0.667,
+              0.413,
+              0.871
+            ]
+          },
+          {
+            "asset": "fractured_wine_barrel_01_shard_01",
+            "tris": 2226,
+            "size": [
+              0.584,
+              0.379,
+              0.444
+            ]
+          },
+          {
+            "asset": "fractured_wine_barrel_01_shard_02",
+            "tris": 2876,
+            "size": [
+              0.667,
+              0.478,
+              0.871
+            ]
+          },
+          {
+            "asset": "fractured_wine_barrel_01_shard_03",
+            "tris": 2496,
+            "size": [
+              0.668,
+              0.479,
+              0.88
+            ]
+          },
+          {
+            "asset": "fractured_wine_barrel_01_shard_04",
+            "tris": 3346,
+            "size": [
+              0.419,
+              0.433,
+              0.88
+            ]
+          },
+          {
+            "asset": "fractured_wine_barrel_01_shard_05",
+            "tris": 2102,
+            "size": [
+              0.586,
+              0.393,
+              0.453
+            ]
+          },
+          {
+            "asset": "fractured_wine_barrel_01_shard_06",
+            "tris": 5096,
+            "size": [
+              0.723,
+              0.723,
+              0.444
+            ]
+          },
+          {
+            "asset": "fractured_wine_barrel_01_shard_07",
+            "tris": 4016,
+            "size": [
+              0.708,
+              0.708,
+              0.871
+            ]
+          }
+        ]
+      },
+      "folding_wooden_stool": {
+        "shardCount": 6,
+        "grid": [
+          2,
+          3,
+          1
+        ],
+        "totalShardTris": 14782,
+        "shards": [
+          {
+            "asset": "fractured_folding_wooden_stool_shard_00",
+            "tris": 2346,
+            "size": [
+              0.269,
+              0.186,
+              0.447
+            ]
+          },
+          {
+            "asset": "fractured_folding_wooden_stool_shard_01",
+            "tris": 2638,
+            "size": [
+              0.268,
+              0.205,
+              0.329
+            ]
+          },
+          {
+            "asset": "fractured_folding_wooden_stool_shard_02",
+            "tris": 2440,
+            "size": [
+              0.269,
+              0.186,
+              0.447
+            ]
+          },
+          {
+            "asset": "fractured_folding_wooden_stool_shard_03",
+            "tris": 2346,
+            "size": [
+              0.269,
+              0.186,
+              0.447
+            ]
+          },
+          {
+            "asset": "fractured_folding_wooden_stool_shard_04",
+            "tris": 2628,
+            "size": [
+              0.269,
+              0.206,
+              0.329
+            ]
+          },
+          {
+            "asset": "fractured_folding_wooden_stool_shard_05",
+            "tris": 2384,
+            "size": [
+              0.269,
+              0.186,
+              0.447
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "skies": [
+    {
+      "name": "blue_grotto_4k",
+      "file": "assets_src/skies/blue_grotto_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "cannon_4k",
+      "file": "assets_src/skies/cannon_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "cave_wall_4k",
+      "file": "assets_src/skies/cave_wall_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "epping_forest_02_4k",
+      "file": "assets_src/skies/epping_forest_02_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "herkulessaulen_4k",
+      "file": "assets_src/skies/herkulessaulen_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "hochsal_forest_4k",
+      "file": "assets_src/skies/hochsal_forest_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "klippad_dawn_1_4k",
+      "file": "assets_src/skies/klippad_dawn_1_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "lakeside_sunrise_4k",
+      "file": "assets_src/skies/lakeside_sunrise_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "lauter_waterfall_4k",
+      "file": "assets_src/skies/lauter_waterfall_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "ludwikowice_farmland_4k",
+      "file": "assets_src/skies/ludwikowice_farmland_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "meadow_2_4k",
+      "file": "assets_src/skies/meadow_2_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "mossy_forest_4k",
+      "file": "assets_src/skies/mossy_forest_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "secluded_beach_4k",
+      "file": "assets_src/skies/secluded_beach_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "xanderklinge_4k",
+      "file": "assets_src/skies/xanderklinge_4k.hdr",
+      "source": "EXR sky converted via Blender 5.3 OpenEXR -> Radiance HDR (inference via tools/exr_to_hdr_batch.py)",
+      "license": "CC0 (user-supplied Poly Haven HDRI; verify source)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048",
+      "engineReady": true
+    },
+    {
+      "name": "belfast_sunset_puresky_4k",
+      "file": "assets_src/skies/belfast_sunset_puresky_4k.hdr",
+      "source": "user-supplied Poly Haven-style EXR converted via Blender OpenEXR -> Radiance HDR",
+      "license": "CC0 (verify source archive)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048"
+    },
+    {
+      "name": "citrus_orchard_puresky_4k",
+      "file": "assets_src/skies/citrus_orchard_puresky_4k.hdr",
+      "source": "user-supplied Poly Haven-style EXR converted via Blender OpenEXR -> Radiance HDR",
+      "license": "CC0 (verify source archive)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048"
+    },
+    {
+      "name": "citrus_orchard_road_puresky_4k",
+      "file": "assets_src/skies/citrus_orchard_road_puresky_4k.hdr",
+      "source": "user-supplied Poly Haven-style EXR converted via Blender OpenEXR -> Radiance HDR",
+      "license": "CC0 (verify source archive)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048"
+    },
+    {
+      "name": "drackenstein_quarry_puresky_4k",
+      "file": "assets_src/skies/drackenstein_quarry_puresky_4k.hdr",
+      "source": "user-supplied Poly Haven-style EXR converted via Blender OpenEXR -> Radiance HDR",
+      "license": "CC0 (verify source archive)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048"
+    },
+    {
+      "name": "kloofendal_48d_partly_cloudy_puresky_4k",
+      "file": "assets_src/skies/kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+      "source": "user-supplied Poly Haven-style EXR converted via Blender OpenEXR -> Radiance HDR",
+      "license": "CC0 (verify source archive)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048"
+    },
+    {
+      "name": "kloppenheim_06_puresky_4k",
+      "file": "assets_src/skies/kloppenheim_06_puresky_4k.hdr",
+      "source": "user-supplied Poly Haven-style EXR converted via Blender OpenEXR -> Radiance HDR",
+      "license": "CC0 (verify source archive)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048"
+    },
+    {
+      "name": "mud_road_puresky_4k",
+      "file": "assets_src/skies/mud_road_puresky_4k.hdr",
+      "source": "user-supplied Poly Haven-style EXR converted via Blender OpenEXR -> Radiance HDR",
+      "license": "CC0 (verify source archive)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048"
+    },
+    {
+      "name": "overcast_soil_puresky_4k",
+      "file": "assets_src/skies/overcast_soil_puresky_4k.hdr",
+      "source": "user-supplied Poly Haven-style EXR converted via Blender OpenEXR -> Radiance HDR",
+      "license": "CC0 (verify source archive)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048"
+    },
+    {
+      "name": "qwantani_dusk_2_puresky_4k",
+      "file": "assets_src/skies/qwantani_dusk_2_puresky_4k.hdr",
+      "source": "user-supplied Poly Haven-style EXR converted via Blender OpenEXR -> Radiance HDR",
+      "license": "CC0 (verify source archive)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048"
+    },
+    {
+      "name": "rocky_ridge_puresky_4k",
+      "file": "assets_src/skies/rocky_ridge_puresky_4k.hdr",
+      "source": "user-supplied Poly Haven-style EXR converted via Blender OpenEXR -> Radiance HDR",
+      "license": "CC0 (verify source archive)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048"
+    },
+    {
+      "name": "rustig_koppie_puresky_4k",
+      "file": "assets_src/skies/rustig_koppie_puresky_4k.hdr",
+      "source": "user-supplied Poly Haven-style EXR converted via Blender OpenEXR -> Radiance HDR",
+      "license": "CC0 (verify source archive)",
+      "assetClass": "Skies (.exr/.hdr)",
+      "onDiskResolution": "4096x2048"
+    }
+  ],
+  "generated": [
+    {
+      "assetId": "trellis_storage_chest",
+      "name": "trellis_storage_chest",
+      "role": "medieval banded storage chest",
+      "folder": "assets_src/models/trellis_storage_chest",
+      "source": "Microsoft TRELLIS.2 (microsoft/TRELLIS.2-4B)",
+      "license": "MIT",
+      "inputImage": "C:\\Users\\sammy\\Documents\\Ny mapp (3)\\external\\TRELLIS\\assets\\example_image\\typical_misc_storage_chest.png",
+      "seed": 1,
+      "pipelineType": "1536_cascade",
+      "triangleCount": 968018,
+      "textureSize": 4096,
+      "heightMeters": 0.85,
+      "normalConvention": "n/a (base colour + metallic/roughness maps)",
+      "files": [
+        {
+          "path": "assets_src/models/trellis_storage_chest/trellis_storage_chest.glb",
+          "bytes": 77910904
+        }
+      ]
+    },
+    {
+      "assetId": "armor_bright_steel_helm",
+      "name": "armor_bright_steel_helm",
+      "role": "Bright Steel great helm, polished silver steel with raised gold heraldic ornaments and gold filigree, ornate 15th-century",
+      "folder": "assets_src/models/armor_bright_steel_helm",
+      "source": "Microsoft TRELLIS.2 (microsoft/TRELLIS.2-4B)",
+      "license": "MIT",
+      "inputImage": "C:\\Users\\sammy\\Documents\\Ny mapp (3)\\build\\trellis_refs_test\\refs\\armor_bright_steel_helm.png",
+      "seed": 1,
+      "pipelineType": "1024_cascade",
+      "triangleCount": 999534,
+      "textureSize": 4096,
+      "heightMeters": 0.36,
+      "normalConvention": "n/a (base colour + metallic/roughness maps)",
+      "files": [
+        {
+          "path": "assets_src/models/armor_bright_steel_helm/armor_bright_steel_helm.glb",
+          "bytes": 86137744
+        }
+      ]
+    },
+    {
+      "assetId": "armor_bright_steel_helm_bascinet",
+      "name": "armor_bright_steel_helm_bascinet",
+      "role": "Bright Steel bascinet helmet, polished silver steel with gold ornaments, ornate 15th-century",
+      "folder": "assets_src/models/armor_bright_steel_helm_bascinet",
+      "source": "Microsoft TRELLIS.2 (microsoft/TRELLIS.2-4B)",
+      "license": "MIT",
+      "inputImage": "C:\\Users\\sammy\\Documents\\Ny mapp (3)\\build\\trellis_refs_test\\refs\\armor_bright_steel_helm_bascinet.png",
+      "seed": 1,
+      "pipelineType": "1024_cascade",
+      "triangleCount": 989208,
+      "textureSize": 4096,
+      "heightMeters": 0.36,
+      "normalConvention": "n/a (base colour + metallic/roughness maps)",
+      "files": [
+        {
+          "path": "assets_src/models/armor_bright_steel_helm_bascinet/armor_bright_steel_helm_bascinet.glb",
+          "bytes": 84060356
+        }
+      ]
+    },
+    {
+      "assetId": "armor_bright_steel_helm_armet",
+      "name": "armor_bright_steel_helm_armet",
+      "role": "Bright Steel armet helmet, polished silver steel with gold ornaments, ornate 15th-century",
+      "folder": "assets_src/models/armor_bright_steel_helm_armet",
+      "source": "Microsoft TRELLIS.2 (microsoft/TRELLIS.2-4B)",
+      "license": "MIT",
+      "inputImage": "C:\\Users\\sammy\\Documents\\Ny mapp (3)\\build\\trellis_refs_test\\refs\\armor_bright_steel_helm_armet.png",
+      "seed": 1,
+      "pipelineType": "1024_cascade",
+      "triangleCount": 975445,
+      "textureSize": 4096,
+      "heightMeters": 0.36,
+      "normalConvention": "n/a (base colour + metallic/roughness maps)",
+      "files": [
+        {
+          "path": "assets_src/models/armor_bright_steel_helm_armet/armor_bright_steel_helm_armet.glb",
+          "bytes": 83201232
+        }
+      ]
+    },
+    {
+      "assetId": "armor_bright_steel_helm_sallet",
+      "name": "armor_bright_steel_helm_sallet",
+      "role": "Bright Steel sallet helmet, polished silver steel with gold ornaments, ornate 15th-century",
+      "folder": "assets_src/models/armor_bright_steel_helm_sallet",
+      "source": "Microsoft TRELLIS.2 (microsoft/TRELLIS.2-4B)",
+      "license": "MIT",
+      "inputImage": "C:\\Users\\sammy\\Documents\\Ny mapp (3)\\build\\trellis_refs_test\\refs\\armor_bright_steel_helm_sallet.png",
+      "seed": 1,
+      "pipelineType": "1024_cascade",
+      "triangleCount": 965988,
+      "textureSize": 4096,
+      "heightMeters": 0.36,
+      "normalConvention": "n/a (base colour + metallic/roughness maps)",
+      "files": [
+        {
+          "path": "assets_src/models/armor_bright_steel_helm_sallet/armor_bright_steel_helm_sallet.glb",
+          "bytes": 80047748
+        }
+      ]
+    },
+    {
+      "assetId": "armor_bright_steel_helm_barbute",
+      "name": "armor_bright_steel_helm_barbute",
+      "role": "Bright Steel barbute helmet, polished silver steel with gold ornaments, ornate 15th-century",
+      "folder": "assets_src/models/armor_bright_steel_helm_barbute",
+      "source": "Microsoft TRELLIS.2 (microsoft/TRELLIS.2-4B)",
+      "license": "MIT",
+      "inputImage": "C:\\Users\\sammy\\Documents\\Ny mapp (3)\\build\\trellis_refs_test\\refs\\armor_bright_steel_helm_barbute.png",
+      "seed": 1,
+      "pipelineType": "1024_cascade",
+      "triangleCount": 961985,
+      "textureSize": 4096,
+      "heightMeters": 0.36,
+      "normalConvention": "n/a (base colour + metallic/roughness maps)",
+      "files": [
+        {
+          "path": "assets_src/models/armor_bright_steel_helm_barbute/armor_bright_steel_helm_barbute.glb",
+          "bytes": 55221792
+        }
+      ]
+    },
+    {
+      "assetId": "armor_bright_steel_helm_kettlehat",
+      "name": "armor_bright_steel_helm_kettlehat",
+      "role": "Bright Steel kettle hat helmet, polished silver steel with gold ornaments, ornate 15th-century",
+      "folder": "assets_src/models/armor_bright_steel_helm_kettlehat",
+      "source": "Microsoft TRELLIS.2 (microsoft/TRELLIS.2-4B)",
+      "license": "MIT",
+      "inputImage": "C:\\Users\\sammy\\Documents\\Ny mapp (3)\\build\\trellis_refs_test\\refs\\armor_bright_steel_helm_kettlehat.png",
+      "seed": 1,
+      "pipelineType": "1024_cascade",
+      "triangleCount": 952298,
+      "textureSize": 4096,
+      "heightMeters": 0.36,
+      "normalConvention": "n/a (base colour + metallic/roughness maps)",
+      "files": [
+        {
+          "path": "assets_src/models/armor_bright_steel_helm_kettlehat/armor_bright_steel_helm_kettlehat.glb",
+          "bytes": 79930764
+        }
+      ]
+    },
+    {
+      "assetId": "armor_bright_steel_cuirass",
+      "name": "armor_bright_steel_cuirass",
+      "role": "Bright Steel cuirass breastplate, polished silver steel with gold ornaments, ornate 15th-century",
+      "folder": "assets_src/models/armor_bright_steel_cuirass",
+      "source": "Microsoft TRELLIS.2 (microsoft/TRELLIS.2-4B)",
+      "license": "MIT",
+      "inputImage": "C:\\Users\\sammy\\Documents\\Ny mapp (3)\\build\\trellis_refs_test\\refs\\armor_bright_steel_cuirass.png",
+      "seed": 1,
+      "pipelineType": "1024_cascade",
+      "triangleCount": 981340,
+      "textureSize": 4096,
+      "heightMeters": 0.62,
+      "normalConvention": "n/a (base colour + metallic/roughness maps)",
+      "files": [
+        {
+          "path": "assets_src/models/armor_bright_steel_cuirass/armor_bright_steel_cuirass.glb",
+          "bytes": 79632640
+        }
+      ]
+    },
+    {
+      "assetId": "armor_bright_steel_pauldron",
+      "name": "armor_bright_steel_pauldron",
+      "role": "Bright Steel spaulder shoulder guard, polished silver steel with gold crest and filigree, ornate 15th-century",
+      "folder": "assets_src/models/armor_bright_steel_pauldron",
+      "source": "Microsoft TRELLIS.2 (microsoft/TRELLIS.2-4B)",
+      "license": "MIT",
+      "inputImage": "C:\\Users\\sammy\\Documents\\Ny mapp (3)\\build\\trellis_refs_test\\refs\\armor_bright_steel_pauldron.png",
+      "seed": 1,
+      "pipelineType": "1024_cascade",
+      "triangleCount": 963540,
+      "textureSize": 4096,
+      "heightMeters": 0.3,
+      "normalConvention": "n/a (base colour + metallic/roughness maps)",
+      "files": [
+        {
+          "path": "assets_src/models/armor_bright_steel_pauldron/armor_bright_steel_pauldron.glb",
+          "bytes": 71763736
+        }
+      ]
+    }
+  ]
+}

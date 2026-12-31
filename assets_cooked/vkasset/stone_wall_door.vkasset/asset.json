@@ -1,0 +1,63 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "stone_wall_door",
+  "source": "assets_src/medieval_kit_glb/stone_wall_door.glb",
+  "meta": "",
+  "licence": "unknown",
+  "materialClass": "plank_door",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -1.0,
+      -1.5,
+      -0.20000000298023224
+    ],
+    "boundsMax": [
+      1.0,
+      1.5,
+      0.20000000298023224
+    ],
+    "sizeMeters": [
+      2.0,
+      3.0,
+      0.4000000059604645
+    ]
+  },
+  "validation": {
+    "triangles": 132,
+    "solid": true,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "stone_wall_door[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "ashlar_stone",
+        "triangles": 132,
+        "hasUV": true,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 2,
+        "solid": true
+      }
+    ]
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

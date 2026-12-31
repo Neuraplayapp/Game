@@ -1,0 +1,68 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "large_castle_door_frame",
+  "source": "assets_src/buildings/large_castle_door_frame/large_castle_door_frame.glb",
+  "meta": "assets_src/buildings/large_castle_door_frame/large_castle_door_frame.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "plank_door",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -1.006057858467102,
+      0.0,
+      -0.0645010769367218
+    ],
+    "boundsMax": [
+      1.006057858467102,
+      2.964752435684204,
+      0.0645010769367218
+    ],
+    "sizeMeters": [
+      2.012115716934204,
+      2.964752435684204,
+      0.1290021538734436
+    ]
+  },
+  "validation": {
+    "triangles": 880,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "mesh.011[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "large_castle_door",
+        "triangles": 880,
+        "hasUV": true,
+        "boundaryEdges": 104,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 1,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

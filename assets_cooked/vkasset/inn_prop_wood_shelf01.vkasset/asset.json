@@ -1,0 +1,68 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "inn_prop_wood_shelf01",
+  "source": "assets_src/buildings/inn_prop_wood_shelf01/inn_prop_wood_shelf01.glb",
+  "meta": "assets_src/buildings/inn_prop_wood_shelf01/inn_prop_wood_shelf01.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "generic",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -0.5395954251289368,
+      0.0,
+      -1.0505996942520142
+    ],
+    "boundsMax": [
+      0.5395954251289368,
+      3.067429780960083,
+      1.0505996942520142
+    ],
+    "sizeMeters": [
+      1.0791908502578735,
+      3.067429780960083,
+      2.1011993885040283
+    ]
+  },
+  "validation": {
+    "triangles": 654,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "Cube.003[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "inn_prop_wood_shelf01_mat",
+        "triangles": 654,
+        "hasUV": true,
+        "boundaryEdges": 92,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 1,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

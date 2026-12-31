@@ -1,0 +1,20 @@
+{
+  "colliderType": "box",
+  "mass": 90.0,
+  "friction": 0.45,
+  "restitution": 0.06,
+  "destructible": true,
+  "snapGridMeters": 1.0,
+  "supportTag": "gate",
+  "breakStageAssetId": "",
+  "material": {
+    "porosity": 0.02,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  },
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "source": "D:/ASSETS/large_iron_gate_8k.gltf.zip",
+  "phase": 4,
+  "importKind": "iron",
+  "assetId": 4203
+}

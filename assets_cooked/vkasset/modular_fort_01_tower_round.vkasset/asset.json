@@ -1,0 +1,79 @@
+{
+  "format": "vkasset",
+  "version": 1,
+  "id": "modular_fort_01_tower_round",
+  "source": "assets_src/buildings/modular_fort_01_tower_round/modular_fort_01_tower_round.glb",
+  "meta": "assets_src/buildings/modular_fort_01_tower_round/modular_fort_01_tower_round.meta.json",
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "materialClass": "ashlar_block",
+  "normalization": {
+    "units": "meters",
+    "up": "Y",
+    "pivot": "base",
+    "unitScale": 1.0,
+    "boundsMin": [
+      -7.919219970703125,
+      0.0,
+      -7.919223785400391
+    ],
+    "boundsMax": [
+      7.919223785400391,
+      13.498151779174805,
+      7.919221878051758
+    ],
+    "sizeMeters": [
+      15.838443756103516,
+      13.498151779174805,
+      15.838445663452148
+    ]
+  },
+  "validation": {
+    "triangles": 4772,
+    "solid": false,
+    "allUV": true,
+    "missingTextures": [],
+    "textureMax": 0,
+    "elements": [
+      {
+        "element": "Cylinder[0]",
+        "meshIndex": 0,
+        "primitive": 0,
+        "material": "modular_fort_01_wall_1",
+        "triangles": 792,
+        "hasUV": true,
+        "boundaryEdges": 88,
+        "nonManifoldEdges": 0,
+        "solid": false
+      },
+      {
+        "element": "Cylinder[1]",
+        "meshIndex": 0,
+        "primitive": 1,
+        "material": "modular_fort_01_trim_1",
+        "triangles": 3980,
+        "hasUV": true,
+        "boundaryEdges": 244,
+        "nonManifoldEdges": 0,
+        "solid": false
+      }
+    ],
+    "materials": {
+      "ok": true,
+      "checked": 2,
+      "issues": []
+    }
+  },
+  "fracture": {
+    "shards": [],
+    "bonds": [],
+    "interiorMaterial": "dark_brick_wall",
+    "note": "fracture not generated yet"
+  },
+  "runtime": {
+    "meshlets": false,
+    "lods": [],
+    "collision": "pending",
+    "rt": "pending",
+    "thumbnail": "pending"
+  }
+}

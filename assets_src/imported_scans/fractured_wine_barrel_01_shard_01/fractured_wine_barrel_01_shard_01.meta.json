@@ -1,0 +1,22 @@
+{
+  "colliderType": "convex",
+  "mass": 4.0,
+  "friction": 0.55,
+  "restitution": 0.08,
+  "destructible": false,
+  "snapGridMeters": 0.25,
+  "supportTag": "fractured",
+  "breakStageAssetId": "",
+  "fracturedParentId": "wine_barrel_01",
+  "shardIndex": 1,
+  "shardOffsetInParent": [
+    -0.085,
+    -0.188,
+    0.65
+  ],
+  "material": {
+    "porosity": 0.15,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  }
+}
