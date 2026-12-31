@@ -1,0 +1,24 @@
+{
+  "colliderType": "capsule",
+  "mass": 500.0,
+  "friction": 0.6,
+  "restitution": 0.02,
+  "destructible": false,
+  "snapGridMeters": 0.5,
+  "supportTag": "fauna",
+  "breakStageAssetId": "",
+  "maxTriangles": 0,
+  "rigged": true,
+  "proceduralHumanoid": false,
+  "animal": true,
+  "animIdle": "horse_idle",
+  "animWalk": "horse_walk",
+  "animRun": "horse_run",
+  "animEat": "horse_eat",
+  "normalFlipY": false,
+  "material": {
+    "porosity": 0.15,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  }
+}

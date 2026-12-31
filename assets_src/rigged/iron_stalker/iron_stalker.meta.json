@@ -1,0 +1,22 @@
+{
+  "colliderType": "capsule",
+  "mass": 260.0,
+  "friction": 0.6,
+  "restitution": 0.02,
+  "destructible": false,
+  "snapGridMeters": 0.5,
+  "supportTag": "character",
+  "breakStageAssetId": "",
+  "maxTriangles": 120000,
+  "rigged": true,
+  "proceduralHumanoid": false,
+  "animIdle": "Idle",
+  "animWalk": "Walk",
+  "animRun": "Run",
+  "animEat": "",
+  "material": {
+    "porosity": 0.0,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  }
+}

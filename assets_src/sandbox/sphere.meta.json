@@ -1,0 +1,15 @@
+{
+  "colliderType": "convex",
+  "mass": 3.0,
+  "friction": 0.30,
+  "restitution": 0.35,
+  "destructible": false,
+  "snapGridMeters": 0.5,
+  "supportTag": "ground",
+  "breakStageAssetId": "",
+  "material": {
+    "porosity": 0.0,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  }
+}

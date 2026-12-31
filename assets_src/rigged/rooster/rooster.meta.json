@@ -1,0 +1,22 @@
+{
+  "colliderType": "capsule",
+  "mass": 2.5,
+  "friction": 0.6,
+  "restitution": 0.02,
+  "destructible": false,
+  "snapGridMeters": 0.5,
+  "supportTag": "fauna",
+  "breakStageAssetId": "",
+  "maxTriangles": 0,
+  "rigged": true,
+  "proceduralHumanoid": false,
+  "animIdle": "Standing",
+  "animWalk": "Walking",
+  "animRun": "Walking",
+  "animEat": "Pecking.001",
+  "material": {
+    "porosity": 0.15,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  }
+}
