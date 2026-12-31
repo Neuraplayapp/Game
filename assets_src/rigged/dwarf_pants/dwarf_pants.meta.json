@@ -1,0 +1,30 @@
+{
+  "colliderType": "capsule",
+  "mass": 0.5,
+  "friction": 0.6,
+  "restitution": 0.02,
+  "destructible": false,
+  "snapGridMeters": 0.5,
+  "supportTag": "character_part",
+  "breakStageAssetId": "",
+  "maxTriangles": 600000,
+  "rigged": true,
+  "proceduralHumanoid": true,
+  "animIdle": "",
+  "animWalk": "",
+  "animRun": "",
+  "animEat": "",
+  "animLibrary": false,
+  "material": {
+    "porosity": 0.15,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  },
+  "character": "dwarf",
+  "partCategory": "armor",
+  "equipSlot": "legs",
+  "itemId": "dwarf_pants",
+  "displayName": "Dwarf trousers",
+  "defaultEquipped": true,
+  "triangles": 1882
+}
