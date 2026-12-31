@@ -1,0 +1,32 @@
+{
+  "name": "phase3_heightmap_roundtrip",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 16,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "scriptHotkeys": "Ctrl+G@4,Ctrl+H@8",
+  "extraArgs": ["--scene-file", "tools/tests/heightmap_terrain.scene.json"],
+  "screenshot": "build/tests/phase3_heightmap_roundtrip.png",
+  "expect": [
+    "[terrain] heightmap exported: heightmap_export.png 256x256",
+    "[terrain] heightmap imported: heightmap_export.png 256x256",
+    "heightmap roundtrip max error",
+    "-> PASS",
+    "[script] Ctrl+G export heightmap",
+    "[script] Ctrl+H import heightmap"
+  ],
+  "reject": [
+    "-> FAIL",
+    "heightmap import failed",
+    "failed:"
+  ],
+  "timeoutSeconds": 180
+}

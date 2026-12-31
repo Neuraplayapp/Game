@@ -1,0 +1,2218 @@
+{
+  "name": "The Medieval Experience",
+  "version": 1,
+  "loadingScreen": {
+    "title": "Hemlock Vale",
+    "subtitle": "The Medieval Experience",
+    "art": "assets/loading/hemlock_vale.jpg",
+    "tips": [
+      "A tree falls away from the axe. Mind which side you stand on.",
+      "Wet ground is slippery. Rein in before the turn, not in it.",
+      "Dig with the left hand button, put the earth back with the right.",
+      "Tilled soil, seed and water: wheat needs all three.",
+      "Sleep in a bed and the crops will have grown by morning.",
+      "Three handfuls of plant fibre make a bundle of straw.",
+      "A fire pit turns stone and wood into iron, and iron into a sword.",
+      "Hit the same spot twice. Walls remember.",
+      "Fill the bucket at the river or at a well.",
+      "A horse balks at walls. Its rider rarely does."
+    ]
+  },
+  "armorItems": [
+    "iron_helm",
+    "iron_pauldrons",
+    "steel_cuirass",
+    "leather_jerkin",
+    "knight_gloves_1",
+    "iron_greaves",
+    "leather_boots",
+    "iron_boots"
+  ],
+  "characterStats": {
+    "dwarf": {
+      "strength": 8,
+      "endurance": 8,
+      "agility": 3,
+      "mining": 4,
+      "crafting": 3
+    },
+    "knight_templar": {
+      "strength": 7,
+      "endurance": 6,
+      "agility": 5,
+      "riding": 4
+    },
+    "viking_warrior": {
+      "strength": 8,
+      "endurance": 7,
+      "agility": 5,
+      "woodcutting": 3
+    },
+    "archer_forester": {
+      "strength": 5,
+      "endurance": 6,
+      "agility": 8,
+      "woodcutting": 4,
+      "riding": 2
+    },
+    "wizard": {
+      "strength": 3,
+      "endurance": 4,
+      "agility": 4,
+      "crafting": 5,
+      "farming": 3
+    },
+    "monk": {
+      "strength": 4,
+      "endurance": 7,
+      "agility": 5,
+      "farming": 4,
+      "crafting": 3
+    },
+    "noblewoman": {
+      "strength": 3,
+      "endurance": 5,
+      "agility": 6,
+      "riding": 5
+    },
+    "peasant_woman": {
+      "strength": 5,
+      "endurance": 7,
+      "agility": 5,
+      "farming": 5
+    },
+    "townsman_blacksmith": {
+      "strength": 8,
+      "endurance": 6,
+      "agility": 4,
+      "crafting": 6,
+      "mining": 2
+    }
+  },
+  "firstPersonHands": {
+    "source": "set",
+    "progression": [
+      "bare_hands",
+      "knight_gloves_1"
+    ],
+    "armorSet": "knight_gloves_1",
+    "sets": {
+      "bare_hands": {
+        "label": "Bare hands",
+        "kind": "bare",
+        "rightMesh": "assets/hands/male_arm_r.obj",
+        "leftMesh": "assets/hands/male_arm_l.obj",
+        "textureSet": "assets/textures/hands_skin",
+        "roughness": 0.58,
+        "metallic": 0.0,
+        "scale": 1.0,
+        "twoHanded": true
+      },
+      "knight_gloves_1": {
+        "label": "Knight gloves 1",
+        "kind": "gloves",
+        "rightMesh": "assets/hands/knight_glove.obj",
+        "leftMesh": "assets/hands/knight_glove.obj",
+        "sleeveRightMesh": "assets/hands/knight_sleeve_r.obj",
+        "sleeveLeftMesh": "assets/hands/knight_sleeve_l.obj",
+        "textureSet": "assets/textures/hands_knight",
+        "sleeveTextureSet": "assets/textures/knight_sleeve",
+        "roughness": 1.0,
+        "metallic": 0.42,
+        "sleeveRoughness": 0.88,
+        "sleeveMetallic": 0.0,
+        "scale": 1.0,
+        "twoHanded": true,
+        "mirroredGlove": true
+      }
+    }
+  },
+  "demo": {
+    "title": "The Medieval Experience",
+    "startScene": "keep_courtyard",
+    "scenes": [
+      {
+        "id": "open_world",
+        "title": "The Vale (open world)",
+        "sceneFile": "projects/templates/open_world.scene.json"
+      },
+      {
+        "id": "hemlock_forest",
+        "title": "Hemlock Forest",
+        "sceneFile": "projects/templates/hemlock_forest.scene.json"
+      },
+      {
+        "id": "hemlock_forest_builtin",
+        "title": "Hemlock Forest (built-in models)",
+        "sceneFile": "projects/templates/hemlock_forest_builtin.scene.json"
+      },
+      {
+        "id": "keep_courtyard",
+        "title": "Keep Courtyard",
+        "sceneFile": "projects/templates/keep_courtyard.scene.json"
+      },
+      {
+        "id": "great_hall",
+        "title": "Great Hall",
+        "sceneFile": "projects/templates/great_hall.scene.json"
+      },
+      {
+        "id": "gothic_library",
+        "title": "Gothic Library",
+        "sceneFile": "projects/templates/gothic_library.scene.json"
+      },
+      {
+        "id": "gothic_cathedral",
+        "title": "Gothic Cathedral",
+        "sceneFile": "projects/templates/gothic_cathedral.scene.json"
+      },
+      {
+        "id": "banquet_table",
+        "title": "Banquet Table",
+        "sceneFile": "projects/templates/banquet_table.scene.json"
+      },
+      {
+        "id": "village_ruins",
+        "title": "Village Ruins",
+        "sceneFile": "projects/templates/village_ruins.scene.json"
+      },
+      {
+        "id": "pier_shore",
+        "title": "Pier Shore",
+        "sceneFile": "projects/templates/pier_shore.scene.json"
+      },
+      {
+        "id": "coastline",
+        "title": "Coastline",
+        "sceneFile": "projects/templates/coastline.scene.json"
+      },
+      {
+        "id": "palace",
+        "title": "Palace",
+        "sceneFile": "projects/templates/palace.scene.json"
+      },
+      {
+        "id": "dungeon",
+        "title": "Dungeon",
+        "sceneFile": "projects/templates/dungeon.scene.json"
+      },
+      {
+        "id": "castle_village",
+        "title": "Castle Village",
+        "sceneFile": "projects/templates/castle_village.scene.json"
+      },
+      {
+        "id": "hemlock_castle_town",
+        "title": "Hemlock Castle Town",
+        "sceneFile": "projects/templates/hemlock_castle_town.scene.json"
+      }
+    ]
+  },
+  "survival": {
+    "start": {
+      "axe": 1,
+      "pickaxe": 1,
+      "wood_stick": 2,
+      "bread": 2,
+      "wheat_seed": 4
+    },
+    "crops": [
+      {
+        "id": "wheat",
+        "model": "zzzz_ue_sm_talldrygrass",
+        "seed": "wheat_seed",
+        "yields": "wheat",
+        "amount": 3,
+        "seedsBack": 2,
+        "height": 0.95,
+        "seconds": 600
+      },
+      {
+        "id": "herbs",
+        "model": "zzzz_ue_sm_nettle_lush",
+        "seed": "herb_seed",
+        "yields": "herbs",
+        "amount": 2,
+        "seedsBack": 2,
+        "height": 0.6,
+        "seconds": 360
+      }
+    ],
+    "items": [
+      {
+        "id": "pickaxe",
+        "label": "Stone pickaxe",
+        "use": "tool:pickaxe",
+        "group": "tools",
+        "icon": "picke",
+        "about": "Breaks stone and digs hard ground. Strikes with the point.",
+        "power": 1.0,
+        "skill": "mining",
+        "level": 1
+      },
+      {
+        "id": "axe",
+        "label": "Stone axe",
+        "use": "tool:axe",
+        "group": "tools",
+        "icon": "wooden_axe",
+        "about": "Fells trees twice as fast as any other tool.",
+        "power": 1.0,
+        "skill": "woodcutting",
+        "level": 1
+      },
+      {
+        "id": "spade",
+        "label": "Spade",
+        "use": "tool:spade",
+        "group": "tools",
+        "icon": "spade",
+        "about": "Digs earth. Right click puts it back."
+      },
+      {
+        "id": "hoe",
+        "label": "Hoe",
+        "use": "tool:hoe",
+        "group": "tools",
+        "icon": "spade",
+        "about": "Turns grass into soil ready for seed."
+      },
+      {
+        "id": "war_hammer",
+        "label": "War hammer",
+        "use": "tool:sledgehammer",
+        "group": "tools",
+        "icon": "hammer",
+        "about": "Slow, heavy, and walls do not like it.",
+        "skill": "mining",
+        "level": 10,
+        "power": 1.15
+      },
+      {
+        "id": "wood_stick",
+        "label": "Stick",
+        "use": "tool:stick",
+        "group": "tools",
+        "icon": "wood_stick",
+        "about": "A handle for better things, or a poor club."
+      },
+      {
+        "id": "longsword",
+        "label": "Longsword",
+        "use": "weapon",
+        "group": "arms",
+        "icon": "longsword",
+        "about": "One hand, two edges you should mind.",
+        "kind": "blade",
+        "length": 1.08,
+        "damage": 27,
+        "models": [
+          "weapon_gilded_cross_longsword",
+          "longsword",
+          "sword"
+        ],
+        "skill": "blades",
+        "level": 6
+      },
+      {
+        "id": "round_shield",
+        "label": "Round shield",
+        "use": "shield",
+        "group": "arms",
+        "icon": "round_shield",
+        "about": "Hold right click to block.",
+        "length": 0.72,
+        "models": [
+          "shield_royal_lion_round",
+          "round_shield_wood"
+        ],
+        "skill": "defence",
+        "level": 1
+      },
+      {
+        "id": "bucket",
+        "label": "Bucket",
+        "use": "bucket",
+        "group": "tools",
+        "icon": "bucket",
+        "about": "Fill it at a river or a well. Waters five plots."
+      },
+      {
+        "id": "wheat_seed",
+        "label": "Wheat seed",
+        "use": "seed",
+        "crop": "wheat",
+        "group": "materials",
+        "about": "Sow in tilled soil and keep it wet."
+      },
+      {
+        "id": "herb_seed",
+        "label": "Herb seed",
+        "use": "seed",
+        "crop": "herbs",
+        "group": "materials",
+        "about": "Grows faster than wheat."
+      },
+      {
+        "id": "stone_rubble",
+        "label": "Stone",
+        "group": "materials",
+        "about": "Broken from rock and walls."
+      },
+      {
+        "id": "brick_rubble",
+        "label": "Brick",
+        "group": "materials",
+        "about": "Broken from brickwork."
+      },
+      {
+        "id": "cobblestone",
+        "label": "Cobblestone",
+        "group": "materials",
+        "about": "Dug out of old roads."
+      },
+      {
+        "id": "wood_scrap",
+        "label": "Wood",
+        "group": "materials",
+        "about": "From trees, crates and doors."
+      },
+      {
+        "id": "plaster_rubble",
+        "label": "Plaster",
+        "group": "materials",
+        "about": "From plastered walls."
+      },
+      {
+        "id": "straw_bundle",
+        "label": "Straw",
+        "group": "materials",
+        "about": "For beds and roofs."
+      },
+      {
+        "id": "slate_shard",
+        "label": "Slate",
+        "group": "materials",
+        "about": "From roofs."
+      },
+      {
+        "id": "glass_shard",
+        "label": "Glass",
+        "group": "materials",
+        "about": "Sharp. From windows."
+      },
+      {
+        "id": "rubble",
+        "label": "Rubble",
+        "group": "materials",
+        "about": "Good for little."
+      },
+      {
+        "id": "iron_scrap",
+        "label": "Iron bar",
+        "group": "materials",
+        "about": "Smelted at a fire pit, or taken from iron things."
+      },
+      {
+        "id": "plant_fibre",
+        "label": "Plant fibre",
+        "group": "materials",
+        "about": "Cut ferns and grass for it."
+      },
+      {
+        "id": "earth",
+        "label": "Earth",
+        "group": "materials",
+        "about": "Right click with the spade to put it back."
+      },
+      {
+        "id": "wheat",
+        "label": "Wheat",
+        "group": "food",
+        "about": "Bread, or a way to a deer's heart.",
+        "use": "feed"
+      },
+      {
+        "id": "herbs",
+        "label": "Herbs",
+        "group": "food",
+        "about": "Bitter, and good for you. Deer like it too.",
+        "use": "food",
+        "heal": 4,
+        "stamina": 10
+      },
+      {
+        "id": "straw_bed",
+        "label": "Straw bed",
+        "use": "place",
+        "model": "straw_bed",
+        "group": "home",
+        "about": "Sleep as long as you like. The crops grow meanwhile."
+      },
+      {
+        "id": "camp_fire",
+        "label": "Fire pit",
+        "use": "place",
+        "model": "zzzz_fort_fire_pit",
+        "group": "home",
+        "about": "Cook, smelt and forge here."
+      },
+      {
+        "id": "table",
+        "label": "Table",
+        "use": "place",
+        "model": "zzzz_mh_table_01",
+        "group": "home",
+        "about": "A place to sit down to."
+      },
+      {
+        "id": "bench",
+        "label": "Bench",
+        "use": "place",
+        "model": "zzzz_mh_bench_01",
+        "group": "home",
+        "about": "Seats two, or one dwarf."
+      },
+      {
+        "id": "stool",
+        "label": "Stool",
+        "use": "place",
+        "model": "inn_prop_wood_stool02",
+        "group": "home",
+        "about": "Three legs, no wobble."
+      },
+      {
+        "id": "shelf",
+        "label": "Shelf",
+        "use": "place",
+        "model": "inn_prop_wood_shelf01",
+        "group": "home",
+        "about": "For things worth looking at."
+      },
+      {
+        "id": "storage_chest",
+        "label": "Chest",
+        "use": "place",
+        "model": "trellis_storage_chest",
+        "height": 0.7,
+        "group": "home",
+        "about": "Open it with E. What you put in stays in."
+      },
+      {
+        "id": "crate",
+        "label": "Crate",
+        "use": "place",
+        "model": "zzzz_mh_crate_01",
+        "group": "home",
+        "about": "Holds a little. Stacks well."
+      },
+      {
+        "id": "barrel",
+        "label": "Barrel",
+        "use": "place",
+        "model": "zzzz_mh_barrel_01",
+        "group": "home",
+        "about": "Holds a little. Rolls when pushed."
+      },
+      {
+        "id": "fence",
+        "label": "Fence",
+        "use": "place",
+        "model": "zzzz_mh_fence_a",
+        "group": "build",
+        "about": "Four sides of it and a gate make a pen."
+      },
+      {
+        "id": "fence_gate",
+        "label": "Fence gate",
+        "use": "place",
+        "model": "zzzz_mh_fence_entrance",
+        "group": "build",
+        "about": "For walking through fences."
+      },
+      {
+        "id": "stone_wall",
+        "label": "Stone wall",
+        "use": "place",
+        "model": "zzzz_mh_stonefence_01",
+        "group": "build",
+        "about": "Lasts longer than its builder."
+      },
+      {
+        "id": "door",
+        "label": "Door",
+        "use": "place",
+        "model": "zzzz_mh_door_l",
+        "group": "build",
+        "about": "Opens with E."
+      },
+      {
+        "id": "lamp_post",
+        "label": "Lamp post",
+        "use": "place",
+        "model": "zzzz_mh_lamppost_01",
+        "group": "home",
+        "about": "Light for the road home."
+      },
+      {
+        "id": "signpost",
+        "label": "Signpost",
+        "use": "place",
+        "model": "zzzz_mh_signpost_02",
+        "group": "build",
+        "about": "Tells others where they are."
+      },
+      {
+        "id": "well",
+        "label": "Well",
+        "use": "place",
+        "model": "zzzz_mh_well_01",
+        "group": "build",
+        "about": "Water without the walk."
+      },
+      {
+        "id": "cart",
+        "label": "Cart",
+        "use": "place",
+        "model": "zzzz_mh_cart_01",
+        "group": "build",
+        "about": "All it needs is a horse."
+      },
+      {
+        "id": "shelter",
+        "label": "Shelter",
+        "use": "place",
+        "model": "zzzz_mh_shelter_01",
+        "group": "build",
+        "about": "A roof, quickly."
+      },
+      {
+        "id": "house",
+        "label": "House",
+        "use": "place",
+        "model": "zzzz_mh_house_01",
+        "group": "build",
+        "about": "Four walls of your own."
+      },
+      {
+        "id": "pier",
+        "label": "Pier",
+        "use": "place",
+        "model": "zzzz_modular_wooden_pier",
+        "group": "build",
+        "about": "Reaches over the water."
+      },
+      {
+        "id": "stone_stairs",
+        "label": "Stone stairs",
+        "use": "place",
+        "model": "zzzzzz_stairs_stone",
+        "group": "build",
+        "about": "Up."
+      },
+      {
+        "id": "iron_pickaxe",
+        "label": "Iron pickaxe",
+        "use": "tool:pickaxe",
+        "group": "tools",
+        "icon": "picke",
+        "power": 1.4,
+        "skill": "mining",
+        "level": 8,
+        "about": "Bites into stone that only chips under the old one."
+      },
+      {
+        "id": "iron_axe",
+        "label": "Iron axe",
+        "use": "tool:axe",
+        "group": "tools",
+        "icon": "wooden_axe",
+        "power": 1.4,
+        "skill": "woodcutting",
+        "level": 8,
+        "about": "Keeps its edge past the first tree."
+      },
+      {
+        "id": "steel_pickaxe",
+        "label": "Steel pickaxe",
+        "use": "tool:pickaxe",
+        "group": "tools",
+        "icon": "picke",
+        "power": 1.9,
+        "skill": "mining",
+        "level": 22,
+        "about": "For walls that were built to last."
+      },
+      {
+        "id": "steel_axe",
+        "label": "Steel axe",
+        "use": "tool:axe",
+        "group": "tools",
+        "icon": "wooden_axe",
+        "power": 1.9,
+        "skill": "woodcutting",
+        "level": 22,
+        "about": "Two men used to do this."
+      },
+      {
+        "id": "dagger",
+        "label": "Dagger",
+        "use": "weapon",
+        "kind": "blade",
+        "length": 0.42,
+        "damage": 16,
+        "group": "arms",
+        "icon": "weapon_royal_lion_dagger",
+        "models": [
+          "weapon_royal_lion_dagger",
+          "dagger"
+        ],
+        "about": "Quick and quiet. Deadly from behind.",
+        "skill": "blades",
+        "level": 1
+      },
+      {
+        "id": "battleaxe",
+        "label": "Battleaxe",
+        "use": "weapon",
+        "kind": "hafted",
+        "length": 0.95,
+        "damage": 36,
+        "group": "arms",
+        "icon": "weapon_black_sun_battleaxe",
+        "models": [
+          "weapon_black_sun_battleaxe",
+          "battleaxe",
+          "wooden_axe"
+        ],
+        "about": "Slow. It does not need to be fast.",
+        "skill": "blades",
+        "level": 15
+      },
+      {
+        "id": "mace",
+        "label": "Flanged mace",
+        "use": "weapon",
+        "kind": "hafted",
+        "length": 0.75,
+        "damage": 31,
+        "group": "arms",
+        "icon": "weapon_black_sun_flanged_mace",
+        "models": [
+          "weapon_black_sun_flanged_mace",
+          "mace",
+          "ornate_war_hammer"
+        ],
+        "about": "Goes through a raised shield better than a blade.",
+        "skill": "blades",
+        "level": 10
+      },
+      {
+        "id": "heater_shield",
+        "label": "Heater shield",
+        "use": "shield",
+        "length": 0.86,
+        "group": "arms",
+        "icon": "shield_black_sun_heater",
+        "models": [
+          "shield_black_sun_heater",
+          "shield_gilded_cross_heater"
+        ],
+        "about": "Covers more than a round one.",
+        "skill": "defence",
+        "level": 10
+      },
+      {
+        "id": "kite_shield",
+        "label": "Kite shield",
+        "use": "shield",
+        "length": 1.05,
+        "group": "arms",
+        "icon": "shield_gilded_cross_kite",
+        "models": [
+          "shield_gilded_cross_kite"
+        ],
+        "about": "Shoulder to knee. Made for the saddle.",
+        "skill": "defence",
+        "level": 18
+      },
+      {
+        "id": "iron_ore",
+        "label": "Iron ore",
+        "group": "materials",
+        "about": "Rust-red and heavy. Found in rock with a pickaxe."
+      },
+      {
+        "id": "charcoal",
+        "label": "Charcoal",
+        "group": "materials",
+        "about": "Wood burned slowly. Hot enough for iron."
+      },
+      {
+        "id": "steel_bar",
+        "label": "Steel bar",
+        "group": "materials",
+        "about": "Iron, charcoal and patience."
+      },
+      {
+        "id": "hide",
+        "label": "Hide",
+        "group": "materials",
+        "about": "Tan it over a fire to make leather."
+      },
+      {
+        "id": "leather",
+        "label": "Leather",
+        "group": "materials",
+        "about": "For grips, straps and bellows."
+      },
+      {
+        "id": "feather",
+        "label": "Feathers",
+        "group": "materials",
+        "about": "Soft. Somebody misses them."
+      },
+      {
+        "id": "wool",
+        "label": "Wool",
+        "group": "materials",
+        "about": "Warm, and it grows back."
+      },
+      {
+        "id": "burnt_food",
+        "label": "Burnt food",
+        "group": "food",
+        "about": "It was food once."
+      },
+      {
+        "id": "bread",
+        "label": "Bread",
+        "use": "food",
+        "group": "food",
+        "heal": 18,
+        "stamina": 25,
+        "about": "Still warm, if you hurry."
+      },
+      {
+        "id": "venison_raw",
+        "label": "Raw venison",
+        "use": "",
+        "group": "food",
+        "about": "Cook it at a fire."
+      },
+      {
+        "id": "venison",
+        "label": "Roast venison",
+        "use": "food",
+        "group": "food",
+        "heal": 45,
+        "stamina": 40,
+        "about": "Worth the walk."
+      },
+      {
+        "id": "chicken_raw",
+        "label": "Raw chicken",
+        "use": "",
+        "group": "food",
+        "about": "Cook it at a fire."
+      },
+      {
+        "id": "roast_chicken",
+        "label": "Roast chicken",
+        "use": "food",
+        "group": "food",
+        "heal": 28,
+        "stamina": 25,
+        "about": "Crisp on the outside."
+      },
+      {
+        "id": "meat_raw",
+        "label": "Raw meat",
+        "use": "",
+        "group": "food",
+        "about": "Cook it at a fire."
+      },
+      {
+        "id": "roast_meat",
+        "label": "Roast meat",
+        "use": "food",
+        "group": "food",
+        "heal": 38,
+        "stamina": 35,
+        "about": "Nobody asks for seconds twice."
+      },
+      {
+        "id": "egg",
+        "label": "Egg",
+        "use": "",
+        "group": "food",
+        "about": "Fry it."
+      },
+      {
+        "id": "fried_egg",
+        "label": "Fried egg",
+        "use": "food",
+        "group": "food",
+        "heal": 14,
+        "stamina": 15,
+        "about": "Sunny side up."
+      },
+      {
+        "id": "milk",
+        "label": "Milk",
+        "use": "food",
+        "group": "food",
+        "heal": 10,
+        "stamina": 30,
+        "about": "Straight from the source."
+      },
+      {
+        "id": "herb_broth",
+        "label": "Herb broth",
+        "use": "food",
+        "group": "food",
+        "heal": 22,
+        "stamina": 45,
+        "about": "Smells like a forest after rain."
+      },
+      {
+        "id": "hunters_stew",
+        "label": "Hunter's stew",
+        "use": "food",
+        "group": "food",
+        "heal": 80,
+        "stamina": 80,
+        "about": "Venison, herbs and barley-water. Puts you back on your feet."
+      }
+    ],
+    "recipes": [
+      {
+        "makes": "wood_stick",
+        "needs": {
+          "wood_scrap": 1
+        },
+        "count": 2,
+        "level": 1,
+        "xp": 2,
+        "seconds": 0.8
+      },
+      {
+        "makes": "pickaxe",
+        "needs": {
+          "stone_rubble": 3,
+          "wood_stick": 2
+        },
+        "level": 1,
+        "xp": 6
+      },
+      {
+        "makes": "axe",
+        "needs": {
+          "stone_rubble": 2,
+          "wood_stick": 1
+        },
+        "level": 1,
+        "xp": 6
+      },
+      {
+        "makes": "spade",
+        "needs": {
+          "stone_rubble": 1,
+          "wood_stick": 2
+        },
+        "level": 2,
+        "xp": 6
+      },
+      {
+        "makes": "hoe",
+        "needs": {
+          "stone_rubble": 1,
+          "wood_stick": 2
+        },
+        "level": 2,
+        "xp": 6
+      },
+      {
+        "makes": "war_hammer",
+        "needs": {
+          "stone_rubble": 6,
+          "wood_stick": 1,
+          "leather": 1
+        },
+        "level": 10,
+        "xp": 16,
+        "seconds": 3
+      },
+      {
+        "makes": "bucket",
+        "needs": {
+          "wood_scrap": 4
+        },
+        "level": 2,
+        "xp": 6
+      },
+      {
+        "makes": "straw_bundle",
+        "needs": {
+          "plant_fibre": 3
+        },
+        "level": 1,
+        "xp": 2,
+        "seconds": 0.9
+      },
+      {
+        "makes": "iron_scrap",
+        "needs": {
+          "iron_ore": 2,
+          "charcoal": 1
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 1,
+        "xp": 8,
+        "seconds": 2.4
+      },
+      {
+        "makes": "longsword",
+        "needs": {
+          "iron_scrap": 4,
+          "leather": 1,
+          "wood_stick": 1
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 10,
+        "xp": 34,
+        "seconds": 5
+      },
+      {
+        "makes": "round_shield",
+        "needs": {
+          "wood_scrap": 6,
+          "iron_scrap": 1
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 3,
+        "xp": 14,
+        "seconds": 3
+      },
+      {
+        "makes": "straw_bed",
+        "needs": {
+          "wood_scrap": 6,
+          "straw_bundle": 3
+        },
+        "level": 3,
+        "xp": 10,
+        "seconds": 2.5
+      },
+      {
+        "makes": "camp_fire",
+        "needs": {
+          "stone_rubble": 6,
+          "wood_scrap": 3
+        },
+        "level": 1,
+        "xp": 8,
+        "seconds": 2.5
+      },
+      {
+        "makes": "table",
+        "needs": {
+          "wood_scrap": 6
+        },
+        "level": 5,
+        "xp": 10
+      },
+      {
+        "makes": "bench",
+        "needs": {
+          "wood_scrap": 4
+        },
+        "level": 3,
+        "xp": 7
+      },
+      {
+        "makes": "stool",
+        "needs": {
+          "wood_scrap": 2
+        },
+        "level": 1,
+        "xp": 4
+      },
+      {
+        "makes": "shelf",
+        "needs": {
+          "wood_scrap": 5
+        },
+        "level": 6,
+        "xp": 10
+      },
+      {
+        "makes": "storage_chest",
+        "needs": {
+          "wood_scrap": 6,
+          "iron_scrap": 1
+        },
+        "level": 6,
+        "xp": 14,
+        "seconds": 2.5
+      },
+      {
+        "makes": "crate",
+        "needs": {
+          "wood_scrap": 4
+        },
+        "level": 4,
+        "xp": 8
+      },
+      {
+        "makes": "barrel",
+        "needs": {
+          "wood_scrap": 5,
+          "iron_scrap": 1
+        },
+        "level": 9,
+        "xp": 14,
+        "seconds": 2.5
+      },
+      {
+        "makes": "fence",
+        "needs": {
+          "wood_scrap": 3
+        },
+        "level": 4,
+        "xp": 6
+      },
+      {
+        "makes": "fence_gate",
+        "needs": {
+          "wood_scrap": 4
+        },
+        "level": 5,
+        "xp": 8
+      },
+      {
+        "makes": "stone_wall",
+        "needs": {
+          "stone_rubble": 6
+        },
+        "level": 8,
+        "xp": 10,
+        "seconds": 2.5
+      },
+      {
+        "makes": "door",
+        "needs": {
+          "wood_scrap": 6,
+          "iron_scrap": 1
+        },
+        "level": 10,
+        "xp": 16,
+        "seconds": 2.5
+      },
+      {
+        "makes": "lamp_post",
+        "needs": {
+          "wood_scrap": 2,
+          "iron_scrap": 2
+        },
+        "level": 12,
+        "xp": 18,
+        "seconds": 2.5
+      },
+      {
+        "makes": "signpost",
+        "needs": {
+          "wood_scrap": 3
+        },
+        "level": 6,
+        "xp": 7
+      },
+      {
+        "makes": "well",
+        "needs": {
+          "stone_rubble": 14,
+          "wood_scrap": 6
+        },
+        "level": 16,
+        "xp": 40,
+        "seconds": 6
+      },
+      {
+        "makes": "cart",
+        "needs": {
+          "wood_scrap": 14,
+          "iron_scrap": 2
+        },
+        "level": 18,
+        "xp": 45,
+        "seconds": 6
+      },
+      {
+        "makes": "shelter",
+        "needs": {
+          "wood_scrap": 20,
+          "straw_bundle": 8
+        },
+        "level": 14,
+        "xp": 45,
+        "seconds": 6
+      },
+      {
+        "makes": "house",
+        "needs": {
+          "wood_scrap": 40,
+          "stone_rubble": 30,
+          "straw_bundle": 16,
+          "iron_scrap": 4
+        },
+        "level": 28,
+        "xp": 160,
+        "seconds": 12
+      },
+      {
+        "makes": "pier",
+        "needs": {
+          "wood_scrap": 16
+        },
+        "level": 20,
+        "xp": 40,
+        "seconds": 5
+      },
+      {
+        "makes": "stone_stairs",
+        "needs": {
+          "stone_rubble": 12
+        },
+        "level": 15,
+        "xp": 24,
+        "seconds": 4
+      },
+      {
+        "makes": "herb_seed",
+        "needs": {
+          "plant_fibre": 2
+        },
+        "skill": "farming",
+        "level": 1,
+        "xp": 3
+      },
+      {
+        "makes": "leather",
+        "needs": {
+          "hide": 1
+        },
+        "station": "fire_pit",
+        "level": 4,
+        "xp": 10,
+        "seconds": 2.5
+      },
+      {
+        "makes": "charcoal",
+        "needs": {
+          "wood_scrap": 2
+        },
+        "count": 2,
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 1,
+        "xp": 3,
+        "seconds": 1.4
+      },
+      {
+        "makes": "steel_bar",
+        "needs": {
+          "iron_scrap": 2,
+          "charcoal": 2
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 15,
+        "xp": 20,
+        "seconds": 3.4
+      },
+      {
+        "makes": "dagger",
+        "needs": {
+          "iron_scrap": 1,
+          "wood_stick": 1
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 4,
+        "xp": 14,
+        "seconds": 3
+      },
+      {
+        "makes": "iron_axe",
+        "needs": {
+          "iron_scrap": 2,
+          "wood_stick": 1
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 6,
+        "xp": 18,
+        "seconds": 3.4
+      },
+      {
+        "makes": "iron_pickaxe",
+        "needs": {
+          "iron_scrap": 3,
+          "wood_stick": 1
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 7,
+        "xp": 22,
+        "seconds": 3.6
+      },
+      {
+        "makes": "heater_shield",
+        "needs": {
+          "wood_scrap": 6,
+          "iron_scrap": 3,
+          "leather": 1
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 12,
+        "xp": 34,
+        "seconds": 4.5
+      },
+      {
+        "makes": "mace",
+        "needs": {
+          "iron_scrap": 5,
+          "wood_stick": 1,
+          "leather": 1
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 14,
+        "xp": 40,
+        "seconds": 5
+      },
+      {
+        "makes": "steel_axe",
+        "needs": {
+          "steel_bar": 2,
+          "wood_stick": 1,
+          "leather": 1
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 20,
+        "xp": 60,
+        "seconds": 6
+      },
+      {
+        "makes": "battleaxe",
+        "needs": {
+          "steel_bar": 3,
+          "wood_stick": 2,
+          "leather": 1
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 21,
+        "xp": 70,
+        "seconds": 6
+      },
+      {
+        "makes": "steel_pickaxe",
+        "needs": {
+          "steel_bar": 3,
+          "wood_stick": 1,
+          "leather": 1
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 22,
+        "xp": 70,
+        "seconds": 6
+      },
+      {
+        "makes": "kite_shield",
+        "needs": {
+          "steel_bar": 2,
+          "wood_scrap": 8,
+          "leather": 2
+        },
+        "station": "fire_pit",
+        "skill": "smithing",
+        "level": 24,
+        "xp": 75,
+        "seconds": 6
+      },
+      {
+        "makes": "fried_egg",
+        "needs": {
+          "egg": 1
+        },
+        "station": "fire_pit",
+        "skill": "cooking",
+        "level": 1,
+        "xp": 5,
+        "seconds": 1.4,
+        "burns": "burnt_food"
+      },
+      {
+        "makes": "roast_chicken",
+        "needs": {
+          "chicken_raw": 1
+        },
+        "station": "fire_pit",
+        "skill": "cooking",
+        "level": 1,
+        "xp": 8,
+        "seconds": 2.2,
+        "burns": "burnt_food"
+      },
+      {
+        "makes": "bread",
+        "needs": {
+          "wheat": 2
+        },
+        "station": "fire_pit",
+        "skill": "cooking",
+        "level": 3,
+        "xp": 9,
+        "seconds": 2.4,
+        "burns": "burnt_food"
+      },
+      {
+        "makes": "herb_broth",
+        "needs": {
+          "herbs": 3
+        },
+        "station": "fire_pit",
+        "skill": "cooking",
+        "level": 5,
+        "xp": 12,
+        "seconds": 2.4,
+        "burns": "burnt_food"
+      },
+      {
+        "makes": "roast_meat",
+        "needs": {
+          "meat_raw": 1
+        },
+        "station": "fire_pit",
+        "skill": "cooking",
+        "level": 6,
+        "xp": 13,
+        "seconds": 2.6,
+        "burns": "burnt_food"
+      },
+      {
+        "makes": "venison",
+        "needs": {
+          "venison_raw": 1
+        },
+        "station": "fire_pit",
+        "skill": "cooking",
+        "level": 7,
+        "xp": 16,
+        "seconds": 2.8,
+        "burns": "burnt_food"
+      },
+      {
+        "makes": "hunters_stew",
+        "needs": {
+          "venison_raw": 1,
+          "herbs": 2,
+          "wheat": 1
+        },
+        "station": "fire_pit",
+        "skill": "cooking",
+        "level": 14,
+        "xp": 34,
+        "seconds": 4,
+        "burns": "burnt_food"
+      }
+    ],
+    "containers": [
+      {
+        "match": [
+          "chest"
+        ],
+        "label": "Chest",
+        "slots": 24,
+        "loot": [
+          {
+            "item": "bread",
+            "chance": 0.55,
+            "least": 1,
+            "most": 2
+          },
+          {
+            "item": "iron_scrap",
+            "chance": 0.5,
+            "least": 1,
+            "most": 3
+          },
+          {
+            "item": "charcoal",
+            "chance": 0.4,
+            "least": 2,
+            "most": 5
+          },
+          {
+            "item": "leather",
+            "chance": 0.3,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "herbs",
+            "chance": 0.45,
+            "least": 1,
+            "most": 4
+          },
+          {
+            "item": "wheat_seed",
+            "chance": 0.45,
+            "least": 2,
+            "most": 6
+          },
+          {
+            "item": "dagger",
+            "chance": 0.1,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "steel_bar",
+            "chance": 0.08,
+            "least": 1,
+            "most": 1
+          }
+        ]
+      },
+      {
+        "match": [
+          "barrel"
+        ],
+        "label": "Barrel",
+        "slots": 10,
+        "loot": [
+          {
+            "item": "wheat",
+            "chance": 0.5,
+            "least": 2,
+            "most": 6
+          },
+          {
+            "item": "herbs",
+            "chance": 0.35,
+            "least": 1,
+            "most": 3
+          },
+          {
+            "item": "bread",
+            "chance": 0.2,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "charcoal",
+            "chance": 0.2,
+            "least": 2,
+            "most": 4
+          }
+        ]
+      },
+      {
+        "match": [
+          "crate"
+        ],
+        "label": "Crate",
+        "slots": 12,
+        "loot": [
+          {
+            "item": "wood_scrap",
+            "chance": 0.55,
+            "least": 2,
+            "most": 6
+          },
+          {
+            "item": "plant_fibre",
+            "chance": 0.4,
+            "least": 2,
+            "most": 5
+          },
+          {
+            "item": "hide",
+            "chance": 0.2,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "iron_ore",
+            "chance": 0.25,
+            "least": 1,
+            "most": 3
+          },
+          {
+            "item": "feather",
+            "chance": 0.2,
+            "least": 2,
+            "most": 6
+          }
+        ]
+      },
+      {
+        "match": [
+          "cupboard",
+          "cabinet",
+          "wardrobe",
+          "drawer",
+          "shelf01",
+          "sack"
+        ],
+        "label": "Shelf",
+        "slots": 14,
+        "loot": [
+          {
+            "item": "bread",
+            "chance": 0.4,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "herbs",
+            "chance": 0.4,
+            "least": 1,
+            "most": 3
+          },
+          {
+            "item": "wheat",
+            "chance": 0.3,
+            "least": 1,
+            "most": 4
+          }
+        ]
+      },
+      {
+        "match": [
+          "body:bandit"
+        ],
+        "label": "Bandit",
+        "slots": 12,
+        "loot": [
+          {
+            "item": "iron_scrap",
+            "chance": 0.55,
+            "least": 1,
+            "most": 2
+          },
+          {
+            "item": "bread",
+            "chance": 0.5,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "dagger",
+            "chance": 0.35,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "longsword",
+            "chance": 0.15,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "leather",
+            "chance": 0.3,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "herbs",
+            "chance": 0.4,
+            "least": 1,
+            "most": 2
+          }
+        ]
+      },
+      {
+        "match": [
+          "body:guard"
+        ],
+        "label": "Guard",
+        "slots": 12,
+        "loot": [
+          {
+            "item": "bread",
+            "chance": 0.6,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "iron_scrap",
+            "chance": 0.5,
+            "least": 1,
+            "most": 3
+          },
+          {
+            "item": "round_shield",
+            "chance": 0.25,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "longsword",
+            "chance": 0.25,
+            "least": 1,
+            "most": 1
+          }
+        ]
+      },
+      {
+        "match": [
+          "body:"
+        ],
+        "label": "Villager",
+        "slots": 12,
+        "loot": [
+          {
+            "item": "wheat",
+            "chance": 0.6,
+            "least": 1,
+            "most": 3
+          },
+          {
+            "item": "bread",
+            "chance": 0.4,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "herbs",
+            "chance": 0.3,
+            "least": 1,
+            "most": 1
+          }
+        ]
+      }
+    ],
+    "gates": [
+      {
+        "match": "hemlock_forest",
+        "skill": "woodcutting",
+        "level": 8
+      },
+      {
+        "match": "hemlock_field",
+        "skill": "woodcutting",
+        "level": 3
+      },
+      {
+        "match": "jacaranda",
+        "skill": "woodcutting",
+        "level": 10
+      },
+      {
+        "match": "castle",
+        "skill": "mining",
+        "level": 30
+      },
+      {
+        "match": "cathedral",
+        "skill": "mining",
+        "level": 30
+      },
+      {
+        "match": "palace",
+        "skill": "mining",
+        "level": 30
+      },
+      {
+        "match": "fort_wall",
+        "skill": "mining",
+        "level": 25
+      },
+      {
+        "match": "fort_tower",
+        "skill": "mining",
+        "level": 25
+      },
+      {
+        "match": "fort_gate",
+        "skill": "mining",
+        "level": 25
+      },
+      {
+        "match": "great_hall",
+        "skill": "mining",
+        "level": 22
+      },
+      {
+        "match": "gothic_library",
+        "skill": "mining",
+        "level": 22
+      },
+      {
+        "match": "mh_house",
+        "skill": "mining",
+        "level": 12
+      },
+      {
+        "match": "cliff_",
+        "skill": "mining",
+        "level": 12
+      }
+    ],
+    "animals": [
+      {
+        "id": "chicken",
+        "label": "Hen",
+        "models": [
+          "chicken",
+          "rooster"
+        ],
+        "health": 10,
+        "walk": 0.55,
+        "run": 3.4,
+        "shy": 2.2,
+        "width": 0.18,
+        "food": [
+          "wheat_seed",
+          "wheat"
+        ],
+        "feeds": 3,
+        "level": 1,
+        "xp": 8,
+        "loot": [
+          {
+            "item": "chicken_raw",
+            "chance": 1,
+            "least": 1,
+            "most": 1
+          },
+          {
+            "item": "feather",
+            "chance": 1,
+            "least": 1,
+            "most": 4
+          }
+        ],
+        "gives": "egg",
+        "givesEvery": 240
+      },
+      {
+        "id": "deer",
+        "label": "Deer",
+        "models": [
+          "deer"
+        ],
+        "health": 55,
+        "walk": 1.1,
+        "run": 8.5,
+        "shy": 13,
+        "width": 0.45,
+        "food": [
+          "wheat",
+          "herbs"
+        ],
+        "feeds": 6,
+        "level": 8,
+        "xp": 24,
+        "loot": [
+          {
+            "item": "venison_raw",
+            "chance": 1,
+            "least": 2,
+            "most": 4
+          },
+          {
+            "item": "hide",
+            "chance": 1,
+            "least": 1,
+            "most": 2
+          }
+        ]
+      },
+      {
+        "id": "sheep",
+        "label": "Sheep",
+        "models": [
+          "sheep",
+          "lamb"
+        ],
+        "health": 40,
+        "walk": 0.9,
+        "run": 5,
+        "shy": 5,
+        "width": 0.4,
+        "food": [
+          "wheat",
+          "herbs"
+        ],
+        "feeds": 4,
+        "level": 3,
+        "xp": 14,
+        "loot": [
+          {
+            "item": "meat_raw",
+            "chance": 1,
+            "least": 1,
+            "most": 3
+          },
+          {
+            "item": "wool",
+            "chance": 1,
+            "least": 1,
+            "most": 2
+          }
+        ],
+        "gives": "wool",
+        "givesEvery": 420
+      },
+      {
+        "id": "cow",
+        "label": "Cow",
+        "models": [
+          "cow",
+          "cattle",
+          "bull"
+        ],
+        "health": 90,
+        "walk": 0.9,
+        "run": 5,
+        "shy": 4,
+        "width": 0.7,
+        "food": [
+          "wheat"
+        ],
+        "feeds": 5,
+        "level": 6,
+        "xp": 20,
+        "loot": [
+          {
+            "item": "meat_raw",
+            "chance": 1,
+            "least": 3,
+            "most": 6
+          },
+          {
+            "item": "hide",
+            "chance": 1,
+            "least": 1,
+            "most": 2
+          }
+        ],
+        "gives": "milk",
+        "givesEvery": 300
+      },
+      {
+        "id": "pig",
+        "label": "Pig",
+        "models": [
+          "pig",
+          "boar"
+        ],
+        "health": 50,
+        "walk": 0.8,
+        "run": 6,
+        "shy": 5,
+        "width": 0.4,
+        "food": [
+          "wheat",
+          "herbs",
+          "bread"
+        ],
+        "feeds": 4,
+        "level": 4,
+        "xp": 16,
+        "loot": [
+          {
+            "item": "meat_raw",
+            "chance": 1,
+            "least": 2,
+            "most": 4
+          },
+          {
+            "item": "hide",
+            "chance": 0.6,
+            "least": 1,
+            "most": 1
+          }
+        ]
+      }
+    ],
+    "veins": [
+      {
+        "item": "iron_ore",
+        "level": 1,
+        "chance": 0.13,
+        "xp": 4
+      },
+      {
+        "item": "iron_ore",
+        "level": 12,
+        "chance": 0.1,
+        "xp": 6
+      }
+    ]
+  },
+  "perks": [
+    {
+      "id": "deep_breath",
+      "label": "Deep breath",
+      "branch": "body",
+      "skill": "endurance",
+      "level": 5,
+      "gives": {
+        "stamina": 0.15
+      },
+      "about": "Every swing costs 15% less."
+    },
+    {
+      "id": "light_feet",
+      "label": "Light feet",
+      "branch": "body",
+      "skill": "agility",
+      "level": 5,
+      "gives": {
+        "quiet": 0.4
+      },
+      "about": "Your steps are heard 40% less far."
+    },
+    {
+      "id": "thick_skin",
+      "label": "Thick skin",
+      "branch": "body",
+      "skill": "defence",
+      "level": 10,
+      "needs": [
+        "deep_breath"
+      ],
+      "gives": {
+        "armour": 0.12
+      },
+      "about": "Wounds go 12% less deep."
+    },
+    {
+      "id": "lucky",
+      "label": "Good nose",
+      "branch": "body",
+      "skill": "agility",
+      "level": 12,
+      "needs": [
+        "light_feet"
+      ],
+      "gives": {
+        "luck": 0.35
+      },
+      "about": "More to find in chests and pockets."
+    },
+    {
+      "id": "edge",
+      "label": "Keen edge",
+      "branch": "arms",
+      "skill": "blades",
+      "level": 5,
+      "gives": {
+        "weapon_damage": 0.12
+      },
+      "about": "Weapons do 12% more."
+    },
+    {
+      "id": "from_behind",
+      "label": "From behind",
+      "branch": "arms",
+      "skill": "blades",
+      "level": 8,
+      "needs": [
+        "edge"
+      ],
+      "gives": {
+        "sneak_damage": 1.0
+      },
+      "about": "Unseen blows do much more."
+    },
+    {
+      "id": "shield_wall",
+      "label": "Rooted",
+      "branch": "arms",
+      "skill": "defence",
+      "level": 5,
+      "gives": {
+        "guard": 0.5
+      },
+      "about": "A heavy blow on the shield costs half."
+    },
+    {
+      "id": "master_arms",
+      "label": "Master at arms",
+      "branch": "arms",
+      "skill": "blades",
+      "level": 20,
+      "needs": [
+        "from_behind",
+        "shield_wall"
+      ],
+      "gives": {
+        "weapon_damage": 0.2
+      },
+      "about": "Another 20%."
+    },
+    {
+      "id": "clean_cut",
+      "label": "Clean cut",
+      "branch": "woods",
+      "skill": "woodcutting",
+      "level": 5,
+      "gives": {
+        "tree_blows": 0.25
+      },
+      "about": "Trees fall a quarter sooner."
+    },
+    {
+      "id": "thrift",
+      "label": "Nothing wasted",
+      "branch": "woods",
+      "skill": "crafting",
+      "level": 5,
+      "gives": {
+        "craft_save": 0.12
+      },
+      "about": "Now and then a piece is left over."
+    },
+    {
+      "id": "quick_hands",
+      "label": "Quick hands",
+      "branch": "woods",
+      "skill": "crafting",
+      "level": 12,
+      "needs": [
+        "thrift"
+      ],
+      "gives": {
+        "craft_speed": 0.4
+      },
+      "about": "Everything is made 40% faster."
+    },
+    {
+      "id": "feller",
+      "label": "Feller",
+      "branch": "woods",
+      "skill": "woodcutting",
+      "level": 20,
+      "needs": [
+        "clean_cut"
+      ],
+      "gives": {
+        "tree_blows": 0.4
+      },
+      "about": "Another 40%."
+    },
+    {
+      "id": "ore_sense",
+      "label": "Red streaks",
+      "branch": "stone",
+      "skill": "mining",
+      "level": 5,
+      "gives": {
+        "ore": 0.6
+      },
+      "about": "Much more ore from the same rock."
+    },
+    {
+      "id": "bellows",
+      "label": "Bellows",
+      "branch": "stone",
+      "skill": "smithing",
+      "level": 5,
+      "gives": {
+        "smelt_save": 0.15
+      },
+      "about": "The fire takes less."
+    },
+    {
+      "id": "stone_breaker",
+      "label": "Stone breaker",
+      "branch": "stone",
+      "skill": "mining",
+      "level": 15,
+      "needs": [
+        "ore_sense"
+      ],
+      "gives": {
+        "stone_blows": 0.35
+      },
+      "about": "Stone gives way a third sooner."
+    },
+    {
+      "id": "master_smith",
+      "label": "Master smith",
+      "branch": "stone",
+      "skill": "smithing",
+      "level": 20,
+      "needs": [
+        "bellows"
+      ],
+      "gives": {
+        "smelt_save": 0.15,
+        "weapon_damage": 0.08
+      },
+      "about": "You know what to forge, and how to use it."
+    },
+    {
+      "id": "green_thumb",
+      "label": "Green thumb",
+      "branch": "land",
+      "skill": "farming",
+      "level": 5,
+      "gives": {
+        "farm_yield": 1
+      },
+      "about": "One more from every harvest."
+    },
+    {
+      "id": "slow_hands",
+      "label": "Slow hands",
+      "branch": "land",
+      "skill": "taming",
+      "level": 5,
+      "gives": {
+        "tame_ease": 0.5,
+        "calm": 0.4
+      },
+      "about": "Animals let you closer and trust you sooner."
+    },
+    {
+      "id": "good_cook",
+      "label": "Watchful cook",
+      "branch": "land",
+      "skill": "cooking",
+      "level": 5,
+      "gives": {
+        "cook_care": 0.15,
+        "food_heal": 0.2
+      },
+      "about": "Less burnt, and it does more good."
+    },
+    {
+      "id": "butcher",
+      "label": "Butcher",
+      "branch": "land",
+      "skill": "cooking",
+      "level": 12,
+      "needs": [
+        "good_cook"
+      ],
+      "gives": {
+        "animal_loot": 0.6
+      },
+      "about": "More meat and hide from every animal."
+    }
+  ]
+}

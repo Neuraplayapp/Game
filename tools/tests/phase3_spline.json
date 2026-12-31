@@ -1,0 +1,42 @@
+{
+  "name": "phase3_spline",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 60,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "-16,12,4",
+  "look": "-16,0,-16",
+  "scriptHotkeys": "splinept -28 -10@4,splinept -16 -12@5,splinept -4 -16@6,splinefence@10,splineclear@14,splinept -28 -17@15,splinept -16 -19@16,splinept -4 -22@17,splineroad@20,splinecheck@52",
+  "extraArgs": [
+    "--scene-file",
+    "tools/tests/phase3_spline.scene.json"
+  ],
+  "screenshot": "build/tests/phase3_spline.png",
+  "expect": [
+    "[command] run spline_fence (Spline fence) source=script",
+    "[command] run spline_road (Spline road) source=script",
+    "[spline] fence: 25 station(s), placed 25, blocked 0, length 25.0 m, spacing 1.00 m",
+    "[spline] road: 27 dab(s) applied 27, width 2.40 m, depth 0.08 m, length 24.6 m, layer 3",
+    "[spline-pure] ",
+    "[spline] verify fences=25 onTerrain=25 headingOk=25",
+    "-> PASS"
+  ],
+  "reject": [
+    "failed to load",
+    "failed:",
+    "FAIL",
+    "ISSUE",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 240
+}

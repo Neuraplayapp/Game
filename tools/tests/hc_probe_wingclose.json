@@ -1,0 +1,32 @@
+{
+  "name": "hc_probe_wingclose",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 34,
+  "width": 960,
+  "height": 540,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,flyto 8 24 -36 20 -12@10,shot build/tests/hc27_wingclose.png@24",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[capture] wrote build/tests/hc27_wingclose.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 240
+}

@@ -1,0 +1,40 @@
+{
+  "name": "l17b_frame_gen",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "runSeconds": 8,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "quality"
+  },
+  "extraArgs": ["--dlss", "quality", "--dlss-fg", "2x"],
+  "expect": [
+    "[dlssg] surface: recreated through Streamline interposer (window handle registered)",
+    "(Streamline DLSS-G swapchain)",
+    "[dlssg] options: mode=sl::DLSSGMode::eOn numFramesToGenerate=1 (2x presented) hudless=1 ui=1 recomposition=1 853x480 -> 1280x720",
+    "[dlssg] present: app frames=1 presented_total=2 last_present=2 (ok, 6x max)",
+    "[dlssg] exit: active app frames=",
+    "last=2 state=ok"
+  ],
+  "numeric": [
+    {
+      "label": "mf2_frames_presented",
+      "regex": "exit: active app frames=[0-9]+ presents=[0-9]+ presented=([0-9]+) ",
+      "min": 2000
+    },
+    {
+      "label": "mf2_multiplier",
+      "regex": "exit: .*avg multiplier=([0-9.]+)x",
+      "min": 1.95,
+      "max": 2.05
+    }
+  ],
+  "reject": [
+    "Could not find a window corresponding to this application",
+    "DLSS-G disabled: window not focused"
+  ],
+  "timeoutSeconds": 600
+}

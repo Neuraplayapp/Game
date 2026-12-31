@@ -1,0 +1,35 @@
+{
+  "name": "tmp_castle_probe",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 150,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0,
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene castle_village@4,playerstatus spawn@10,shot build/tests/tmp_cv_1_spawn.png@18,walksim 3.0@24,playerstatus mid1@26,walksim 3.5@40,playerstatus mid2@42,walksim 3.0@56,walksim 1.8@60,playerstatus gate@62,shot build/tests/tmp_cv_4_gate.png@72,walksim 1.6@78,playerstatus bailey@80,shot build/tests/tmp_cv_5_bailey.png@92,flyto 26 26 22 -42 -26@98,shot build/tests/tmp_cv_6_aerial.png@112",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn castle_village",
+    "[capture] wrote build/tests/tmp_cv_1_spawn.png",
+    "[capture] wrote build/tests/tmp_cv_4_gate.png",
+    "[capture] wrote build/tests/tmp_cv_5_bailey.png",
+    "[capture] wrote build/tests/tmp_cv_6_aerial.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 360
+}

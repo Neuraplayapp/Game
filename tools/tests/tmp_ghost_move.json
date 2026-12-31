@@ -1,0 +1,37 @@
+{
+  "name": "tmp_ghost_move",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 52,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 64,
+  "optics": {
+    "launcherEnabled": false,
+    "playerModel": "knight_templar",
+    "playerMode": "walk",
+    "cameraMode": "first",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "timeOfDay": 10.0
+  },
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "eye": "-9.6,1.45,2.6",
+  "look": "-2.5,0.95,2.6",
+  "scriptHotkeys": "animwalk 4.0 1.4@8",
+  "screenshot": "build/tests/tmp_ghost_move.png",
+  "expect": [
+    "wrote screenshot: build/tests/tmp_ghost_move.png"
+  ],
+  "reject": [
+    "failed:",
+    "ISSUE",
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 300
+}

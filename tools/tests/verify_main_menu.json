@@ -1,0 +1,38 @@
+{
+  "name": "verify_main_menu",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": true,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "worldgenAutoPopulate": false
+  },
+  "extraArgs": ["--launcher", "on"],
+  "scriptHotkeys": "menupage world@10,menupage single@16,charstatus@18,menupage character@22,charstatus@26,menupage menu@34",
+  "screenshot": "build/tests/verify_main_menu.png",
+  "expect": [
+    "[mainmenu] page=main-menu (boot)",
+    "[charcreate] profile 'Character Creation' v1: 9 characters",
+    "[charcreate]   dwarf: 5 categories, 8 part options",
+    "[mainmenu] page=world-creator (script)",
+    "[mainmenu] page=single-player (script)",
+    "[mainmenu] page=character-creation (script)",
+    "[part] attached dwarf_hair -> dwarf slot=head item=dwarf_hair visible=1",
+    "[mainmenu] page=main-menu (script)",
+    "wrote screenshot: build/tests/verify_main_menu.png"
+  ],
+  "expectRegex": [
+    "\\[charcreate\\] status page=single-player character=dwarf model=knight_templar",
+    "\\[charcreate\\] status page=character-creation character=dwarf model=dwarf"
+  ],
+  "reject": ["-> ISSUE", "unavailable="],
+  "timeoutSeconds": 420
+}

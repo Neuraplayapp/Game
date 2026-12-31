@@ -1,0 +1,29 @@
+{
+  "name": "phase5_viewmodel_bare_audit",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 960,
+  "height": 540,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "walk",
+    "cameraMode": "first",
+    "showViewmodel": true,
+    "dlssPreset": "off",
+    "armorEquipped": false,
+    "toolMode": "pickaxe",
+    "sandboxBodyCount": 6
+  },
+  "extraArgs": ["--imgui", "off"],
+  "screenshot": "build/tests/phase5_viewmodel_bare_audit.png",
+  "expect": [
+    "[viewmodel] bare hands",
+    "hands_skin/normal",
+    "hands_skin/roughness",
+    "wrote screenshot: build/tests/phase5_viewmodel_bare_audit.png"
+  ],
+  "reject": ["FAIL", "VUID", "failed to load"],
+  "timeoutSeconds": 300
+}

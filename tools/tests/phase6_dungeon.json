@@ -1,0 +1,22 @@
+{
+  "name": "phase6_dungeon",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": "dlssPreset=off,launcherEnabled=false,showViewmodel=false",
+  "screenshot": "build/tests/phase6_dungeon.png",
+  "extraArgs": [
+    "--imgui", "off",
+    "--scene-file", "projects/templates/dungeon.scene.json",
+    "--eye", "4.0,-1.25,4.0",
+    "--look", "-5.0,-1.45,-5.0"
+  ],
+  "expect": [
+    "[scene] loaded manifest projects/templates/dungeon.scene.json: ops=1 instances=3",
+    "[asset] model zzzz_dungeon: assetId=8122 tris=135690",
+    "[vk_triangle] rendered 24 frame(s), exiting"
+  ],
+  "reject": ["VUID", "failed to load", "tamper check failed"]
+}

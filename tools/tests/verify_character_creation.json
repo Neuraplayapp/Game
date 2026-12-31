@@ -1,0 +1,71 @@
+{
+  "name": "verify_character_creation",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 196,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": true,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "worldgenAutoPopulate": false,
+    "timeOfDay": 10.0
+  },
+  "extraArgs": [
+    "--launcher",
+    "on"
+  ],
+  "scriptHotkeys": "menupage character@8,charcreate dwarf@10,charstatus@14,charoption dwarf_belt@30,charoption dwarf_boots@34,charoption dwarf_bracelet_1@38,charoption dwarf_bracelet_2@42,charoption dwarf_bag@46,charoption dwarf_fabric@50,charstatus@56,charcam 220 2.9@60,shot build/tests/verify_character_creation_full.png@70,charoption none_head@84,charstatus@90,charcam 150 2.7@94,shot build/tests/verify_character_creation_bald.png@104,charoption longsword_round_shield@116,charoption dwarf_hair@122,charstatus@130,charcam 212 3.1@134,charoption dwarf_warpaint@140,charstatus@146,charcam 180 0.78 1.46@150,shot build/tests/verify_character_creation_warpaint.png@162,charoption none_tattoo@170,charstatus@176,charcam 212 3.1@180",
+  "screenshot": "build/tests/verify_character_creation.png",
+  "expect": [
+    "[charcreate] profile 'Character Creation' v1: 9 characters",
+    "[mainmenu] page=character-creation (script)",
+    "[charcreate] character -> Dwarf (dwarf) model=dwarf",
+    "[part] loading dwarf_hair: owner=dwarf category=hair slot=head item=dwarf_hair default=1",
+    "[part] loading dwarf_warpaint: owner=dwarf category=paint slot= item=dwarf_warpaint default=0",
+    "[part] loading dwarf_belt: owner=dwarf category=armor slot=waist item=dwarf_belt default=0",
+    "[part] attached dwarf_hair -> dwarf slot=head item=dwarf_hair visible=1",
+    "[part] attached dwarf_pants -> dwarf slot=legs item=dwarf_pants visible=1",
+    "[part] attached dwarf_belt -> dwarf slot=waist item=dwarf_belt visible=0",
+    "[part] attached dwarf_warpaint -> dwarf slot= item=dwarf_warpaint visible=0",
+    "[armor] placed 'dwarf_hair' into Head slot (equipped 1/8)",
+    "[armor] placed 'dwarf_pants' into Legs slot (equipped 2/8)",
+    "[armor] placed 'dwarf_belt' into Waist slot (equipped 3/8)",
+    "[armor] placed 'dwarf_boots' into Feet slot (equipped 4/8)",
+    "[armor] placed 'dwarf_bracelet_1' into Shoulders slot (equipped 5/8)",
+    "[armor] placed 'dwarf_bracelet_2' into Hands slot (equipped 6/8)",
+    "[armor] placed 'dwarf_bag' into Back slot (equipped 7/8)",
+    "[armor] placed 'dwarf_fabric' into Chest slot (equipped 8/8)",
+    "[parts] player parts visible=8/9 items=8",
+    "[capture] wrote build/tests/verify_character_creation_full.png",
+    "[charcreate] option 'none_head' -> Head slot cleared",
+    "[armor] removed 'dwarf_hair' from Head slot (equipped 7/8)",
+    "[parts] player parts visible=7/9 items=7",
+    "[capture] wrote build/tests/verify_character_creation_bald.png",
+    "[charcreate] weapon -> longsword_round_shield (Longsword + round shield)",
+    "[armor] placed 'dwarf_hair' into Head slot (equipped 8/8)",
+    "[charcreate] paint -> dwarf_warpaint (Red war paint (eyes band))",
+    "[parts] player parts visible=9/9 items=9",
+    "[capture] wrote build/tests/verify_character_creation_warpaint.png",
+    "[charcreate] paint -> none",
+    "wrote screenshot: build/tests/verify_character_creation.png"
+  ],
+  "expectRegex": [
+    "\\[charcreate\\] status page=character-creation character=dwarf model=dwarf weapon=unarmed parts_on=dwarf_hair\\+dwarf_pants parts_total=9 armor=2/8 slots=Head=dwarf_hair,Shoulders=-,Chest=-,Hands=-,Legs=dwarf_pants,Feet=-,Waist=-,Back=-",
+    "\\[charcreate\\] status page=character-creation character=dwarf model=dwarf weapon=unarmed parts_on=dwarf_bag\\+dwarf_belt\\+dwarf_boots\\+dwarf_bracelet_1\\+dwarf_bracelet_2\\+dwarf_fabric\\+dwarf_hair\\+dwarf_pants parts_total=9 armor=8/8 slots=Head=dwarf_hair,Shoulders=dwarf_bracelet_1,Chest=dwarf_fabric,Hands=dwarf_bracelet_2,Legs=dwarf_pants,Feet=dwarf_boots,Waist=dwarf_belt,Back=dwarf_bag",
+    "\\[charcreate\\] status page=character-creation character=dwarf model=dwarf weapon=unarmed parts_on=dwarf_bag\\+dwarf_belt\\+dwarf_boots\\+dwarf_bracelet_1\\+dwarf_bracelet_2\\+dwarf_fabric\\+dwarf_pants parts_total=9 armor=7/8 slots=Head=-,Shoulders=dwarf_bracelet_1,Chest=dwarf_fabric,Hands=dwarf_bracelet_2,Legs=dwarf_pants,Feet=dwarf_boots,Waist=dwarf_belt,Back=dwarf_bag",
+    "\\[charcreate\\] status page=character-creation character=dwarf model=dwarf weapon=longsword_round_shield parts_on=dwarf_bag\\+dwarf_belt\\+dwarf_boots\\+dwarf_bracelet_1\\+dwarf_bracelet_2\\+dwarf_fabric\\+dwarf_hair\\+dwarf_pants parts_total=9 armor=8/8",
+    "\\[charcreate\\] status page=character-creation character=dwarf model=dwarf weapon=longsword_round_shield parts_on=dwarf_bag\\+dwarf_belt\\+dwarf_boots\\+dwarf_bracelet_1\\+dwarf_bracelet_2\\+dwarf_fabric\\+dwarf_hair\\+dwarf_pants\\+dwarf_warpaint parts_total=9 armor=8/8",
+    "\\[charcreate\\] status page=character-creation character=dwarf model=dwarf weapon=longsword_round_shield parts_on=dwarf_bag\\+dwarf_belt\\+dwarf_boots\\+dwarf_bracelet_1\\+dwarf_bracelet_2\\+dwarf_fabric\\+dwarf_hair\\+dwarf_pants parts_total=9 armor=8/8 slots=Head=dwarf_hair"
+  ],
+  "reject": [
+    "-> ISSUE",
+    "unavailable="
+  ],
+  "timeoutSeconds": 480
+}

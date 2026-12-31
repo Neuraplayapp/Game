@@ -1,0 +1,36 @@
+{
+  "name": "hc_stream",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 108,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,flyto -5.5 3.2 29.5 55 -18@8,shot build/tests/hcstream_1.png@24,flyto -1.5 2.2 27.0 19 -14@28,shot build/tests/hcstream_2_log.png@44,flyto 3.5 2.4 25.0 -25 -15@48,shot build/tests/hcstream_3_log2.png@64,flyto 4.0 2.0 16.0 130 -8@68,shot build/tests/hcstream_4_back.png@84",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "[capture] wrote build/tests/hcstream_1.png",
+    "[capture] wrote build/tests/hcstream_2_log.png",
+    "[capture] wrote build/tests/hcstream_3_log2.png",
+    "[capture] wrote build/tests/hcstream_4_back.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 300
+}

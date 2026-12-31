@@ -1,0 +1,49 @@
+{
+  "name": "phase5_ambience_music_debug",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 120,
+  "width": 320,
+  "height": 180,
+  "maxTexSize": 128,
+  "requireValidation": true,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "rainIntensity": 0.0,
+    "windSpeed": 0.0,
+    "timeOfDay": 10.0
+  },
+  "eye": "30.8,1.3,29.2",
+  "look": "31.0,1.1,27.0",
+  "scriptHotkeys": "ambiencetest@2,ambienceset tavern=1 forest=0@4,ambiencecheck tavern@36,ambienceset tavern=0 danger=0.5@38,ambiencecheck tension@86,ambienceexplode@88,ambiencebirds@114,ambiencecheck explosion@116",
+  "extraArgs": ["--scene-file", "tools/tests/phase4_reflections.scene.json"],
+  "screenshot": "build/tests/phase5_ambience_music_debug.png",
+  "expect": [
+    "validation layers: ON",
+    "[ambience] procedural ambience ready",
+    "[music] loaded layer=calm source=asset",
+    "[music] loaded layer=tension source=asset",
+    "[music] loaded layer=danger source=asset",
+    "[ambience-test] beds=7 distinct=1 blend=1 point=1 birds=1 duck=1 music=1 voices=1 -> PASS",
+    "[ambience] verify stage=tavern",
+    "[ambience] verify stage=tension",
+    "[ambience] verify stage=explosion",
+    "[ambience] music layer=calm -> tension",
+    "[ambience] explosion at",
+    "[ambience] point suppressed kind=birds",
+    "[ambience] birds silent=1",
+    "wrote screenshot: build/tests/phase5_ambience_music_debug.png"
+  ],
+  "expectRegex": [
+    "\\[ambience\\] verify stage=tavern .*-> PASS",
+    "\\[ambience\\] verify stage=tension .*-> PASS",
+    "\\[ambience\\] verify stage=explosion .*-> PASS",
+    "\\[ambience\\] birds silent=1 remaining=.*-> PASS"
+  ],
+  "reject": ["failed to load", "failed:", "ISSUE", "FAIL", "VUID-", "Validation Error"],
+  "timeoutSeconds": 900
+}

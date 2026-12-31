@@ -1,0 +1,35 @@
+{
+  "name": "phase4_fire_rain",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 12,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "30.8,1.3,29.2",
+  "look": "31.0,1.1,27.0",
+  "scriptHotkeys": "ignite@4",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--weather", "rain"
+  ],
+  "screenshot": "build/tests/phase4_fire_rain.png",
+  "expect": [
+    "[fire] ignited body",
+    "'wooden_door' at (31.00 1.10 27.00) fuel=1.00 burn=6.0s",
+    "[fire] rain extinguished 'wooden_door' char=0.00",
+    "wrote screenshot: build/tests/phase4_fire_rain.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

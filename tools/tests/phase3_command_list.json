@@ -1,0 +1,33 @@
+{
+  "name": "phase3_command_list",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 34,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,F9@8,cmdpalette@12,cmdsearchdrop@14,cmdrunfirst@18,undo@22,cmdpalette@26,cmdsearchdrop@28",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_command_list.png",
+  "expect": [
+    "[command] registry PASS: 173 commands",
+    "F/walk=sword_kick Ctrl+K=command_palette -> PASS",
+    "[script] F9 duplicate",
+    "[command] run duplicate (Duplicate selection) source=script",
+    "[command] palette open",
+    "[command] search 'drop' -> 1 match(es) first=Drop to surface",
+    "[command] run drop_to_surface (Drop to surface) source=palette",
+    "[command] run undo (Undo) source=script"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE"],
+  "timeoutSeconds": 180
+}

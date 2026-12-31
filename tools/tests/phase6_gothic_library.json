@@ -1,0 +1,24 @@
+{
+  "name": "phase6_gothic_library",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": "dlssPreset=off,launcherEnabled=false,showViewmodel=false",
+  "screenshot": "build/tests/phase6_gothic_library.png",
+  "scriptHotkeys": "gothiccheck@18",
+  "extraArgs": [
+    "--imgui", "off",
+    "--scene-file", "projects/templates/gothic_library.scene.json",
+    "--eye", "8,4.6,11",
+    "--look", "-6,4.2,-9"
+  ],
+  "expect": [
+    "[scene] loaded manifest projects/templates/gothic_library.scene.json: ops=0 instances=1",
+    "[asset] model zzzz_gothic_library: assetId=8121 tris=350001",
+    "[gothic] underfloor blocked=7/7 open=0 -> PASS",
+    "[vk_triangle] rendered 24 frame(s), exiting"
+  ],
+  "reject": ["VUID", "failed to load", "tamper check failed"]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "w17_projects",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 64,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "scriptHotkeys": "projectlist@4,placeat wine_barrel_01 2 0 2 0@6,projectsave w17 demo|A test world@8,projectstatus check1@10,projectnew w17 empty@12,projectstatus new@14,projectopen w17_demo@16,projectstatus check2@40,projectsavecopy w17 demo|copy of demo@42,projectlist@44,projectrename w17_demo_copy w17 renamed@46,projectduplicate w17_demo w17 second@48,projectlist@50,projectdelete w17_renamed@52,projectdelete w17_second@54,projectdelete w17_demo@56,projectlist@58,projectstatus final@60",
+  "screenshot": "build/tests/w17_projects.png",
+  "expect": [
+    "[project] list count=0",
+    "[project] saved slug=w17_demo path=projects/worlds/w17_demo.scene.json bodies=2",
+    "[project] new name=\"w17 empty\" slug=w17_empty",
+    "[project] open slug=w17_demo name=\"w17 demo\" path=projects/worlds/w17_demo.scene.json bodies=2 source=script",
+    "[scene] loaded manifest projects/worlds/w17_demo.scene.json: ops=0 instances=2",
+    "[project] saved slug=w17_demo_copy path=projects/worlds/w17_demo_copy.scene.json bodies=2",
+    "[project] renamed slug=w17_demo_copy new=w17_renamed source=script",
+    "[project] duplicated slug=w17_demo new=w17_second source=script",
+    "[project] deleted slug=w17_renamed source=script",
+    "[project] deleted slug=w17_second source=script",
+    "[project] deleted slug=w17_demo source=script",
+    "[project] list count=0\n"
+  ],
+  "expectRegex": [
+    "\\[project\\] status tag=check1 active=w17_demo name=\"w17 demo\" dirty=0 bodies=[0-9]+ edits=[0-9]+ hash=([0-9a-f]{16}) saved=\\1 listed=1 -> PASS",
+    "\\[project\\] status tag=check2 active=w17_demo name=\"w17 demo\" dirty=0 bodies=[0-9]+ edits=[0-9]+ hash=([0-9a-f]{16}) saved=\\1 listed=1 -> PASS",
+    "\\[project\\] list count=2 w17_demo\\(2\\) w17_demo_copy\\(2\\)",
+    "\\[project\\] list count=3 w17_demo\\(2\\) w17_renamed\\(2\\) w17_second\\(2\\)",
+    "\\[project\\] status tag=final active=- name=\"-\" dirty=1 bodies=[0-9]+ edits=[0-9]+ hash=[0-9a-f]{16} saved=[0-9a-f]{16} listed=0 -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 360
+}

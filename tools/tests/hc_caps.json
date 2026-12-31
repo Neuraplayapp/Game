@@ -1,0 +1,37 @@
+{
+  "name": "hc_caps",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 130,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,shot build/tests/hc17_spawn.png@20,flyto 0 16 -38 0 6@24,shot build/tests/hc17_hill.png@40,flyto 22 40 -8 -26 -24@44,shot build/tests/hc17_aerial.png@64,flyto 0 12 -32 0 14@68,shot build/tests/hc17_street_up.png@88,flyto -5.5 3.2 29.5 55 -18@92,shot build/tests/hc17_stream.png@112",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "[capture] wrote build/tests/hc17_spawn.png",
+    "[capture] wrote build/tests/hc17_hill.png",
+    "[capture] wrote build/tests/hc17_aerial.png",
+    "[capture] wrote build/tests/hc17_street_up.png",
+    "[capture] wrote build/tests/hc17_stream.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 240
+}

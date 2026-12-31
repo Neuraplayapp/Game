@@ -1,0 +1,97 @@
+{
+  "name": "phase3_fidelity_room",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "rainIntensity": 0.0,
+    "windSpeed": 0.0,
+    "timeOfDay": 23.0
+  },
+  "eye": "0,0.45,2.5",
+  "look": "0,0.30,0",
+  "scriptHotkeys": "chartplace 0 0 0 0@8,lmeterzone grey 106 142 184 218@10,lmeterzone chrome 302 188 335 222@10,lmeterzone chart 433 152 554 228@10,fidelitycheck -1.0 0.30 0.0 0 0 1 0 0.3 0 1.5@40",
+  "extraArgs": [
+    "--scene-file",
+    "tools/tests/phase3_fidelity_room.scene.json"
+  ],
+  "screenshot": "build/tests/phase3_fidelity_room.png",
+  "expect": [
+    "[fidelity] uploaded colour chart texture 384x256 (24 patches)",
+    "[fidelity] placed 3 reference prop(s) at (0.00 0.00 0.00) yaw=0.0",
+    "[frame-sample] zone=grey rect=(106,142)-(184,218)",
+    "[frame-sample] zone=chrome rect=(302,188)-(335,222)",
+    "[frame-sample] zone=chart rect=(433,152)-(554,228)",
+    "[frame-sample] pixel=(145,180) zone=grey rgba=",
+    "[frame-sample] pixel=(318,205) zone=chrome rgba=",
+    "[frame-sample] pixel=(493,190) zone=chart rgba=",
+    "[fidelity] probe=(-1.00 0.30 0.00) lux=",
+    "[fidelity] checklist capture=1 room_light=1 room_uniform=1 exposure=1 white_balance=1 chrome=1 chart=1 calibrated=1 passed=8/8 -> PASS",
+    "wrote screenshot: build/tests/phase3_fidelity_room.png"
+  ],
+  "numeric": [
+    {
+      "label": "grey_luma",
+      "regex": "grey_luma=([0-9.]+) grey_expected",
+      "min": 85,
+      "max": 180
+    },
+    {
+      "label": "grey_expected",
+      "regex": "grey_expected=([0-9.]+) wb_rg",
+      "min": 85,
+      "max": 180
+    },
+    {
+      "label": "wb_rg",
+      "regex": "wb_rg=([0-9.]+)",
+      "min": 0.85,
+      "max": 1.15
+    },
+    {
+      "label": "wb_bg",
+      "regex": "wb_bg=([0-9.]+)",
+      "min": 0.85,
+      "max": 1.15
+    },
+    {
+      "label": "card_lux",
+      "regex": "probe=\\(-1\\.00 0\\.30 0\\.00\\) lux=([0-9.]+)",
+      "min": 4.9,
+      "max": 5.05
+    },
+    {
+      "label": "room_uniformity",
+      "regex": "room probes=9 lit=9 avg_lux=[0-9.]+ uniformity=([0-9.]+)",
+      "min": 0.25,
+      "max": 0.35
+    },
+    {
+      "label": "chart_err",
+      "regex": "chart_patches=24 chart_err=([0-9.]+)",
+      "min": 0.05,
+      "max": 0.65
+    },
+    {
+      "label": "chrome_range",
+      "regex": "chrome_found=1 range=([0-9.]+)",
+      "min": 50,
+      "max": 255
+    }
+  ],
+  "reject": [
+    "failed:",
+    "FAIL",
+    "ISSUE",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 300
+}

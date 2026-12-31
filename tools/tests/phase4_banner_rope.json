@@ -1,0 +1,34 @@
+{
+  "name": "phase4_banner_rope",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "l6bTestMode": 1,
+    "imguiEnabled": "False"
+  },
+  "eye": "8.3,15.6,12.6",
+  "look": "13.6,12.6,6.2",
+  "extraArgs": ["--weather", "clear", "--weather-blend", "0.01", "--lighting", "windSpeed=6.0"],
+  "screenshot": "build/tests/phase4_banner_rope.png",
+  "expect": [
+    "[l6b-banner] body=",
+    "anchors=1 -> PASS",
+    "[l6b-rope] climb=1 state=1 groundErr=",
+    "[l6b-burn] ignited=1",
+    "[l6b-cut]",
+    "-> PASS",
+    "[fire] 'climbing_rope' burned through -> anchor broken",
+    "[rope] top support broken -> falls with climber",
+    "[l6b-test] banner=1 rope=1 cut=1 burn=1 -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-", "-> ISSUE"],
+  "timeoutSeconds": 300
+}

@@ -1,0 +1,18 @@
+{
+  "name": "phase3_audit_validation_smoke",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 3,
+  "width": 320,
+  "height": 180,
+  "maxTexSize": 128,
+  "optics": "launcherEnabled=false,showViewmodel=false,dlssPreset=off",
+  "env": {"VK_TRIANGLE_VALIDATION": "1"},
+  "requireValidation": true,
+  "expect": [
+    "[vk_triangle] validation layers: ON",
+    "[vk_triangle] rendered 3 frame(s), exiting"
+  ],
+  "reject": ["VUID", "Validation Error", "failed to load"],
+  "timeoutSeconds": 300
+}

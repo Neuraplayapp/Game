@@ -1,0 +1,29 @@
+{
+  "name": "phase3_quicksave_bg",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "quicksavebg@8",
+  "extraArgs": [
+    "--scene-file", "tools/tests/wall_test.scene.json",
+    "--quick-save", "build/tests/phase3_quicksave_bg.scene.json"
+  ],
+  "screenshot": "build/tests/phase3_quicksave_bg.png",
+  "expect": [
+    "[save] F6 background save started build/tests/phase3_quicksave_bg.scene.json",
+    "[hotkey] F6 saved manifest build/tests/phase3_quicksave_bg.scene.json (background)"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE"],
+  "timeoutSeconds": 180
+}

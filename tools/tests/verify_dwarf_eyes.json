@@ -1,0 +1,34 @@
+{
+  "name": "verify_dwarf_eyes",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 120,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": true,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "worldgenAutoPopulate": false,
+    "timeOfDay": 10.0
+  },
+  "extraArgs": ["--launcher", "on"],
+  "scriptHotkeys": "menupage character@8,charcreate dwarf@10,charstatus@14,charcam 180 0.72 1.47@30,shot build/tests/verify_dwarf_eyes_face.png@42,charcam 215 0.72 1.47@54,shot build/tests/verify_dwarf_eyes_face34.png@66,charoption none_head@78,charcam 185 0.72 1.47@86,shot build/tests/verify_dwarf_eyes_bald.png@98,charcam 190 0.85 1.44@108",
+  "screenshot": "build/tests/verify_dwarf_eyes.png",
+  "expect": [
+    "[charcreate] character -> Dwarf (dwarf) model=dwarf",
+    "[part] attached dwarf_hair -> dwarf slot=head item=dwarf_hair visible=1",
+    "[capture] wrote build/tests/verify_dwarf_eyes_face.png",
+    "[capture] wrote build/tests/verify_dwarf_eyes_face34.png",
+    "[charcreate] option 'none_head' -> Head slot cleared",
+    "[capture] wrote build/tests/verify_dwarf_eyes_bald.png",
+    "[charcreate] camera orbit=180.0 dist=0.72 look=1.47",
+    "wrote screenshot: build/tests/verify_dwarf_eyes.png"
+  ],
+  "reject": ["-> ISSUE", "unavailable="],
+  "timeoutSeconds": 480
+}

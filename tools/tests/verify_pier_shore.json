@@ -1,0 +1,48 @@
+{
+  "name": "verify_pier_shore",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0,
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene pier_shore@4,shot build/tests/verify_pier_shore_1_spawn.png@16,playerstatus spawn@18,walksim 0.6@22,shot build/tests/verify_pier_shore_2_walk.png@32,playerstatus walk@34",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn pier_shore: source=projects/templates/pier_shore.scene.json foot=",
+    "[capture] wrote build/tests/verify_pier_shore_1_spawn.png",
+    "[capture] wrote build/tests/verify_pier_shore_2_walk.png",
+    "[player] status walk foot="
+  ],
+  "numeric": [
+    {
+      "label": "spawn_grounded",
+      "regex": "\\[player\\] status spawn .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "label": "walk_grounded",
+      "regex": "\\[player\\] status walk .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 360
+}

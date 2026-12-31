@@ -1,0 +1,27 @@
+{
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 768,
+  "height": 768,
+  "maxTexSize": 2048,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "name": "player_front_knight_templar",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "knight_templar",
+    "timeOfDay": 13.5
+  },
+  "eye": "-1.95,1.12,1.55",
+  "look": "-2.6,1.0,4.4",
+  "screenshot": "docs/player_models/knight_templar.png",
+  "expect": [
+    "[player] rigged avatar 'knight_templar' spawned",
+    "wrote screenshot: docs/player_models/knight_templar.png"
+  ]
+}

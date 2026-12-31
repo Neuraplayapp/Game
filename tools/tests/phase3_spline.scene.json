@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [8, 3, 8],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "rolling",
+  "csgOps": [],
+  "instances": []
+}

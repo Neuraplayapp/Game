@@ -1,0 +1,28 @@
+{
+  "name": "phase3_array",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 20,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,arrayx@8,u@14",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_array.png",
+  "expect": [
+    "[editor] array created: 3 copies (one undo step)",
+    "[script] array x3",
+    "[cmd] undo kind=5"
+  ],
+  "reject": ["failed:", "FAIL"],
+  "timeoutSeconds": 180
+}

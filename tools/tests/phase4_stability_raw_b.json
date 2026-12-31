@@ -1,0 +1,40 @@
+{
+  "name": "phase4_stability_raw_b",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 50,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "autoExposure": "False"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6",
+    "--stream-orbit", "30.6,1.0,32.0,4.5,1.4,12",
+    "--capture-frame", "48",
+    "--lighting", "giSamplesPerPixel=1",
+    "--lighting", "denoiserEnabled=false",
+    "--lighting", "taaEnabled=false"
+  ],
+  "screenshot": "build/tests/phase4_stability_raw_b.png",
+  "expect": [
+    "denoiser=0",
+    "taa=0",
+    "wrote screenshot: build/tests/phase4_stability_raw_b.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

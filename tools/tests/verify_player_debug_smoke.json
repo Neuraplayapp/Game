@@ -1,0 +1,37 @@
+{
+  "name": "verify_player_debug_smoke",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 8,
+  "width": 320,
+  "height": 180,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "playerModel": "viking_warrior",
+    "playerMode": "walk"
+  },
+  "env": {
+    "VK_TRIANGLE_VALIDATION": "1",
+    "SDL_AUDIODRIVER": "dummy"
+  },
+  "requireValidation": true,
+  "scriptHotkeys": "togglesword@2,playerclip opening@4",
+  "expect": [
+    "[vk_triangle] validation layers: ON",
+    "[rig] model viking_warrior",
+    "[player] rigged avatar 'viking_warrior' spawned",
+    "[player] sword equipped anim=equip handled=1",
+    "[player] anim -> opening (clip handled=1)",
+    "[vk_triangle] rendered 8 frame(s), exiting"
+  ],
+  "reject": [
+    "VUID",
+    "Validation Error",
+    "failed to load",
+    "FAIL"
+  ],
+  "timeoutSeconds": 300
+}

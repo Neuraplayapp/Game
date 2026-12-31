@@ -1,0 +1,31 @@
+{
+  "name": "verify_dwarf_waist",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 170,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 2048,
+  "optics": {
+    "launcherEnabled": true,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "worldgenAutoPopulate": false,
+    "timeOfDay": 13.5
+  },
+  "extraArgs": [
+    "--launcher",
+    "on"
+  ],
+  "scriptHotkeys": "menupage character@8,charcreate dwarf@10,charcam 200 1.6 0.95@24,shot build/tests/verify_dwarf_waist_front.png@44,charcam 260 1.6 0.95@54,shot build/tests/verify_dwarf_waist_side.png@74,charcam 20 1.6 0.95@84,shot build/tests/verify_dwarf_waist_back.png@104,charoption dwarf_belt@112,charcam 200 1.6 0.95@118,shot build/tests/verify_dwarf_waist_belt_front.png@138,charcam 260 1.6 0.95@146,shot build/tests/verify_dwarf_waist_belt_side.png@164",
+  "screenshot": "build/tests/verify_dwarf_waist.png",
+  "expect": [
+    "[charcreate] character -> Dwarf (dwarf) model=dwarf",
+    "[armor] placed 'dwarf_belt' into Waist slot",
+    "wrote screenshot: build/tests/verify_dwarf_waist.png"
+  ],
+  "timeoutSeconds": 480
+}

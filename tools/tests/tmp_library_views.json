@@ -1,0 +1,37 @@
+{
+  "name": "tmp_library_views",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 74,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerCam": true,
+    "playerMode": "walk"
+  },
+  "scriptHotkeys": "playerat -1.5 0.02 1.0 90 0@10,shot build/tests/tmp_lib_v1_east.png@20,playerat -1.5 0.02 1.0 270 0@24,shot build/tests/tmp_lib_v2_west.png@34,playerat -1.5 0.02 -4.0 90 0@38,shot build/tests/tmp_lib_v3_nave_east.png@48,playerat -8 0.02 1.0 90 0@52,shot build/tests/tmp_lib_v4_westbay.png@62",
+  "extraArgs": [
+    "--imgui",
+    "off",
+    "--scene-file",
+    "build/tests/tmp_library_probe.scene.json"
+  ],
+  "expect": [
+    "[capture] wrote build/tests/tmp_lib_v1_east.png",
+    "[capture] wrote build/tests/tmp_lib_v2_west.png",
+    "[capture] wrote build/tests/tmp_lib_v3_nave_east.png",
+    "[capture] wrote build/tests/tmp_lib_v4_westbay.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 300
+}

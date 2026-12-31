@@ -1,0 +1,28 @@
+{
+  "name": "phase5_acoustics_live",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 10,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--acoustic-audio-test", "1"],
+  "screenshot": "build/tests/phase5_acoustics_live.png",
+  "expect": [
+    "[audio] acoustic break at (-4.00 1.50 0.00) r=1.00 changes=1 portals=1 rooms=2",
+    "[audio] at material=4 bank=stone acoustic_gain=0.39 wet=0.03 reverb=0.40 strength=1.00",
+    "[audio] pair tool=iron target=stone weight=light bank=iron_on_stone_light dur=0.22s peak=0.184 energy=0.20 acoustic_gain=0.39 wet=0.03 reverb=0.40",
+    "[audio] pair tool=wood target=wood weight=medium bank=wood_on_wood_medium dur=0.36s peak=0.235 energy=0.60",
+    "[audio] pair tool=stone target=cobble weight=heavy bank=stone_on_cobble_heavy dur=0.50s peak=0.281 energy=0.95",
+    "[audio] pair tool=iron target=slate weight=medium bank=iron_on_slate_medium dur=0.36s peak=0.235 energy=0.60",
+    "[acoustic-audio] pairs=4 distinct=1 acoustic=1 gain=0.18->0.39 changes=1 calls=5 -> PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 180
+}

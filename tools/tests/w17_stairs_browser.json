@@ -1,0 +1,30 @@
+{
+  "name": "w17_stairs_browser",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 22,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "imguiInventoryOpen": true
+  },
+  "scriptHotkeys": "assetsearch stairs@4,assettabs@14",
+  "screenshot": "build/tests/w17_stairs_browser.png",
+  "expect": [
+    "[assets] search 'stairs'",
+    "[model] zzzzzz_stairs_stone: tris=14539",
+    "[model] zzzzzz_stairs_classic: tris=20490"
+  ],
+  "expectRegex": [
+    "\\[assets\\] tabs=12 total=225 .* keyStairs=3 unclassified=0 sum=225 -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 300
+}

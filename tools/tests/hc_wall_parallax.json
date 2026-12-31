@@ -1,0 +1,38 @@
+{
+  "name": "hc_wall_parallax",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 96,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,flyto 1.8 22.6 -64.6 -26.6 2.8@10,shot build/tests/hc_hall_facade.png@30,flyto 8.5 22.6 -65.5 -76 4.8@34,shot build/tests/hc_hall_wall_grazing.png@52,flyto -9.5 23.0 -65.2 76 3@56,shot build/tests/hc_hall_wall_grazing2.png@74",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "[castle] height map bound for material 'Castle Wall': /castle_wall/stone_wall_small_height.jpg",
+    "[castle] height map bound for material 'Castle Wall No Rocks': /castle_wall/castle_wall_no_rocks_height.jpg",
+    "pom=1",
+    "[capture] wrote build/tests/hc_hall_facade.png",
+    "[capture] wrote build/tests/hc_hall_wall_grazing.png",
+    "[capture] wrote build/tests/hc_hall_wall_grazing2.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 300
+}

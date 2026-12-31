@@ -1,0 +1,29 @@
+{
+  "name": "phase5_combat_polish",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "walk",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--combat-test", "1"],
+  "screenshot": "build/tests/phase5_combat_polish.png",
+  "expect": [
+    "[combat] sweep npc dist=2.00 angle=0.0 range=1 cone=1 hit=1 blocked=0 parried=0 dodge=0 guardbreak=0 dmg=28.0",
+    "[combat] npc hit hp=72.0/100 stagger=0.32s counter in 0.75s",
+    "[combat] npc parried player -> player staggered 1.20s",
+    "[combat] clash sparks 16 at",
+    "[combat] clash light intensity=4.50 duration=0.18s at",
+    "[combat-polish] clash=1",
+    "director=approach/parry/attack world=1",
+    "-> PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 240
+}

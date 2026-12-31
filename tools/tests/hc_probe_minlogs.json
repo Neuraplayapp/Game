@@ -1,0 +1,36 @@
+{
+  "name": "hc_probe_minlogs",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 960,
+  "height": 540,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "fly",
+    "playerCam": false
+  },
+  "eye": "-2,12,34",
+  "look": "-2,7,8",
+  "extraArgs": [
+    "--scene-file",
+    "build/tests/hc_min_logs.scene.json",
+    "--imgui",
+    "off"
+  ],
+  "scriptHotkeys": "shot build/tests/hc25_minlogs.png@16",
+  "expect": [
+    "[capture] wrote build/tests/hc25_minlogs.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 120
+}

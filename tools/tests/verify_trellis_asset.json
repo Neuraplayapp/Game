@@ -1,0 +1,35 @@
+{
+  "name": "verify_trellis_asset",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 8,
+  "width": 320,
+  "height": 180,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "showViewmodel": false
+  },
+  "env": {
+    "VK_TRIANGLE_VALIDATION": "1",
+    "SDL_AUDIODRIVER": "dummy"
+  },
+  "requireValidation": true,
+  "expectRegex": [
+    "\\[model\\] loaded assets_src/models\\\\trellis_storage_chest\\\\trellis_storage_chest\\.glb: verts=\\d+ tris=\\d+ materials=1 textures=2",
+    "\\[scene\\] material \\d+ 'trellis_storage_chest_pbr': baseColor=\\d+ mr=\\d+",
+    "\\[model\\] trellis_storage_chest: tris=\\d+ .*bounds=\\(-0\\.4[0-9]+ -0\\.4[0-9]+ -0\\.3[0-9]+\\)\\.\\.\\(0\\.4[0-9]+ 0\\.4[0-9]+ 0\\.3[0-9]+\\) collider=convex",
+    "\\[vk_triangle\\] rendered 8 frame\\(s\\), exiting"
+  ],
+  "numeric": [
+    {"label": "tris", "regex": "trellis_storage_chest: tris=(\\d+)", "min": 280000, "max": 300000},
+    {"label": "sourceTris", "regex": "decimated .*trellis_storage_chest\\.glb: (\\d+) ->", "min": 500000, "max": 2000000}
+  ],
+  "reject": [
+    "VUID",
+    "Validation Error",
+    "failed to load",
+    "FAIL"
+  ],
+  "timeoutSeconds": 600
+}

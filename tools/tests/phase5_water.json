@@ -1,0 +1,29 @@
+{
+  "name": "phase5_water",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 700,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--water-test", "1", "--terrain-preset", "flat"],
+  "screenshot": "build/tests/phase5_water.png",
+  "expect": [
+    "[water-pure] wood_float=1 waves=1 enter=1 dive=1 breath=1 exit=1 -> PASS",
+    "[water-test] placed barrel pid=",
+    "[buoy] body",
+    "floats at y=",
+    "[water-test] surface enter=1",
+    "[water-test] dive submerged=1",
+    "[swim] out of breath -> pushed to the surface",
+    "[water-test] pure=1 float=1 sink=1 enter=1 dive=1 breath=1 exit=1 -> PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 600
+}

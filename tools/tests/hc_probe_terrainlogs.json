@@ -1,0 +1,36 @@
+{
+  "name": "hc_probe_terrainlogs",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 960,
+  "height": 540,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "fly",
+    "playerCam": false
+  },
+  "eye": "-2,20,-15",
+  "look": "0,20,-58",
+  "extraArgs": [
+    "--scene-file",
+    "build/tests/hc_terrain_logs.scene.json",
+    "--imgui",
+    "off"
+  ],
+  "scriptHotkeys": "shot build/tests/hc26_terrainlogs.png@16",
+  "expect": [
+    "[capture] wrote build/tests/hc26_terrainlogs.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 180
+}

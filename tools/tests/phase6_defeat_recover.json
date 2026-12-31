@@ -1,0 +1,25 @@
+{
+  "name": "phase6_defeat_recover",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 36,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0
+  },
+  "scriptHotkeys": "demoscene great_hall@4,defeattest@16",
+  "extraArgs": ["--imgui", "off"],
+  "expect": [
+    "[game] spawn great_hall: source=projects/templates/great_hall.scene.json foot=(-12.00 0.02 8.00)",
+    "[combat] player defeated at (",
+    "[combat] player recovered at spawn (",
+    "[defeat] locked=1 early_recover=0 recovered=1 hp=100 at_spawn=1 -> PASS"
+  ],
+  "reject": ["FAIL", "VUID-", "Validation Error"],
+  "timeoutSeconds": 300
+}

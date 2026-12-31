@@ -1,0 +1,28 @@
+{
+  "name": "phase3_context_menu",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 26,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "select",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,ctxasset@8,ctxviewport@12,ctxoutliner@16,ctxviewport@20",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_context_menu.png",
+  "expect": [
+    "[menu] open source=AssetCard target=stone_wall body=-1",
+    "[menu] open source=Viewport target=stone_wall body=0",
+    "[menu] open source=Outliner target=stone_wall body=0"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE"],
+  "timeoutSeconds": 180
+}

@@ -1,0 +1,35 @@
+{
+  "name": "phase2_load_solver",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 110,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 1
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "k@5",
+  "extraArgs": [
+    "--scene-file",
+    "tools/tests/load_stack.scene.json"
+  ],
+  "screenshot": "build/tests/phase2_load_solver.png",
+  "expect": [
+    "stone_pillar -> 10 chunks",
+    "2 unsupported piece(s) scheduled for load failure",
+    "[load] piece id=103 (stone_pillar) failed under load",
+    "[load] piece id=104 (wood_floor) failed under load"
+  ],
+  "reject": [
+    "failed:"
+  ],
+  "timeoutSeconds": 180
+}

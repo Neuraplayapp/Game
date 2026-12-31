@@ -1,0 +1,36 @@
+{
+  "name": "phase3_lights_ies",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 56,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "selectedAsset": "editor_light_spot",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,2.5,8",
+  "look": "2,0,4",
+  "scriptHotkeys": "b@6,selectlastlight@10,lightspot@14,lighties 1@18,iescheck@22,lighties wallwash@26,iescheck@30,F6@34,F7@40,selectlastlight@46,iescheck@50",
+  "extraArgs": ["--quick-save", "build/tests/phase3_lights_ies.scene.json"],
+  "screenshot": "build/tests/phase3_lights_ies.png",
+  "expect": [
+    "[ies] profiles=4 1=downlight_spot 2=wallwash 3=torch_flame 4=candle_omni",
+    "[ies] set body=",
+    "profile=1 name=downlight_spot",
+    "profile=1 expected=1 name=downlight_spot active=",
+    "profile=2 name=wallwash",
+    "profile=2 expected=2 name=wallwash active=",
+    "[hotkey] F6 saved manifest build/tests/phase3_lights_ies.scene.json",
+    "loaded manifest build/tests/phase3_lights_ies.scene.json",
+    "profile=2 expected=2 name=wallwash active=",
+    "-> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 240
+}

@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [4, 3, 4],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "flat",
+  "csgOps": [],
+  "instances": [
+    {
+      "id": "7101",
+      "assetId": 3105,
+      "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.0, 2.0, 0.0, 1],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "lightType": 2,
+      "lightLumens": 250.0,
+      "lightKelvin": 1900.0,
+      "lightRadius": 9.0,
+      "lightConeDeg": 45.0,
+      "lightFlicker": 0.35,
+      "lightCastShadow": true
+    },
+    {
+      "id": "7102",
+      "assetId": 3105,
+      "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 3.0, 2.0, 0.0, 1],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "lightType": 2,
+      "lightLumens": 250.0,
+      "lightKelvin": 1900.0,
+      "lightRadius": 9.0,
+      "lightConeDeg": 45.0,
+      "lightFlicker": 0.35,
+      "lightCastShadow": true
+    }
+  ]
+}

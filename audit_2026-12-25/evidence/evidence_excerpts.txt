@@ -1,0 +1,365 @@
+
+=== tools/run_scripted_test.py acceptance logic (lines 78-104) ===
+tools/run_scripted_test.py:78:             logf.write("CMD " + " ".join(args) + "\n")
+tools/run_scripted_test.py:79:             logf.flush()
+tools/run_scripted_test.py:80:             proc = subprocess.run(args, cwd=ROOT, stdout=logf, stderr=subprocess.STDOUT,
+tools/run_scripted_test.py:81:                                   timeout=timeout)
+tools/run_scripted_test.py:82:         rc = proc.returncode
+tools/run_scripted_test.py:83:     except subprocess.TimeoutExpired:
+tools/run_scripted_test.py:84:         print(f"FAIL {name}: timed out after {timeout:.0f}s")
+tools/run_scripted_test.py:85:         return False
+tools/run_scripted_test.py:86:     elapsed = time.time() - start
+tools/run_scripted_test.py:87:     with open(log_path, "r", encoding="utf-8", errors="replace") as f:
+tools/run_scripted_test.py:88:         log_text = f.read()
+tools/run_scripted_test.py:89:     failures = []
+tools/run_scripted_test.py:90:     if rc != 0:
+tools/run_scripted_test.py:91:         failures.append(f"exit code {rc}")
+tools/run_scripted_test.py:92:     for needle in data.get("expect", []):
+tools/run_scripted_test.py:93:         if needle not in log_text:
+tools/run_scripted_test.py:94:             failures.append(f"missing expected: {needle!r}")
+tools/run_scripted_test.py:95:     for needle in data.get("reject", []):
+tools/run_scripted_test.py:96:         if needle in log_text:
+tools/run_scripted_test.py:97:             failures.append(f"forbidden text present: {needle!r}")
+tools/run_scripted_test.py:98:     if shot_path:
+tools/run_scripted_test.py:99:         if not os.path.exists(shot_path):
+tools/run_scripted_test.py:100:             failures.append(f"screenshot missing: {shot_path}")
+tools/run_scripted_test.py:101:         elif os.path.getsize(shot_path) == 0:
+tools/run_scripted_test.py:102:             failures.append(f"screenshot empty: {shot_path}")
+tools/run_scripted_test.py:103:     if failures:
+tools/run_scripted_test.py:104:         print(f"FAIL {name} ({elapsed:.1f}s) log={log_path}")
+
+=== Release validation disabled (src/main.cpp 1939-1945) ===
+src/main.cpp:1939:         bool enableValidation = false;
+src/main.cpp:1940: #ifndef NDEBUG
+src/main.cpp:1941:         auto systemInfoRet = vkb::SystemInfo::get_system_info();
+src/main.cpp:1942:         if (systemInfoRet) {
+src/main.cpp:1943:             const vkb::SystemInfo& systemInfo = systemInfoRet.value();
+src/main.cpp:1944:             enableValidation = systemInfo.validation_layers_available && systemInfo.debug_utils_available;
+src/main.cpp:1945:             if (!enableValidation) {
+
+=== Hardcoded one-home PASS string (src/main.cpp 13596-13599) ===
+src/main.cpp:13596:                 kKick ? kKick->idName : "-", kPalette ? kPalette->idName : "-",
+src/main.cpp:13597:                 wired ? "PASS" : "ISSUE");
+src/main.cpp:13598:             std::printf("[ui] one-home audit: world+snap+grid+player=World & Builder; weather+sky+cycle=Weather & Lens Drops; optics+lights=Graphics & Optics; stats=Terrain & Perf Stats; Esc menu=actions+Content+Controls; topbar=scene+undo/redo+save/settings/launcher -> PASS\n");
+src/main.cpp:13599:         }
+
+=== combat resolveMelee (src/combat.cpp 159-199) ===
+src/combat.cpp:159: SweepResult resolveMelee(const FighterState& attacker, const glm::vec3& attackerPos,
+src/combat.cpp:160:     const glm::vec3& attackerForward, const SweepTarget& target, float now, bool kick) {
+src/combat.cpp:161:     SweepResult out;
+src/combat.cpp:162:     if (!attacker.alive || !target.alive) return out;
+src/combat.cpp:163: 
+src/combat.cpp:164:     const glm::vec3 delta = target.pos - attackerPos;
+src/combat.cpp:165:     const float dx = delta.x;
+src/combat.cpp:166:     const float dz = delta.z;
+src/combat.cpp:167:     out.distance = std::sqrt(dx * dx + dz * dz);
+src/combat.cpp:168:     out.inRange = out.distance <= kMeleeRange + kTimeEps &&
+src/combat.cpp:169:         std::fabs(delta.y) <= kMeleeRange + kTimeEps;
+src/combat.cpp:170: 
+src/combat.cpp:171:     const glm::vec3 dir = horizontalForward(attackerForward);
+src/combat.cpp:172:     const glm::vec3 toTarget = (out.distance > 1e-4f)
+src/combat.cpp:173:         ? glm::vec3(dx / out.distance, 0.0f, dz / out.distance)
+src/combat.cpp:174:         : dir;
+src/combat.cpp:175:     const float dot = std::clamp(glm::dot(dir, toTarget), -1.0f, 1.0f);
+src/combat.cpp:176:     out.angleDeg = std::acos(dot) * 180.0f / kPi;
+src/combat.cpp:177:     const float halfRad = kMeleeHalfAngleDeg * kPi / 180.0f;
+src/combat.cpp:178:     out.inCone = out.distance <= 0.35f || dot >= std::cos(halfRad);
+src/combat.cpp:179: 
+src/combat.cpp:180:     if (!out.inRange || !out.inCone) return out;
+src/combat.cpp:181: 
+src/combat.cpp:182:     if (now < target.iframeUntil) {
+src/combat.cpp:183:         out.targetDodged = true;
+src/combat.cpp:184:         return out;
+src/combat.cpp:185:     }
+src/combat.cpp:186: 
+src/combat.cpp:187:     out.hit = true;
+src/combat.cpp:188:     const float baseDamage = kick ? kKickDamage
+src/combat.cpp:189:         : (attacker.armed ? kArmedDamage : kUnarmedDamage);
+src/combat.cpp:190:     const bool targetBlocking = target.blocking && now >= target.guardBreakUntil;
+src/combat.cpp:191:     if (targetBlocking) {
+src/combat.cpp:192:         if (isParryActive(target.blocking, target.blockStartedAt, now)) {
+src/combat.cpp:193:             out.parried = true;
+src/combat.cpp:194:             out.attackerStaggered = true;
+src/combat.cpp:195:             out.staggerUntil = now + kStaggerDuration;
+src/combat.cpp:196:             out.hitStopUntil = now + 0.12f;
+src/combat.cpp:197:             out.damage = 0.0f;
+src/combat.cpp:198:             return out;
+src/combat.cpp:199:         }
+
+=== world reaction hardcodes (src/main.cpp 6563-6582) ===
+src/main.cpp:6563:     void applyWorldBodyReaction() {
+src/main.cpp:6564:         const glm::vec3 origin = playerCombatCenter();
+src/main.cpp:6565:         const glm::vec3 dir = playerCombatForward();
+src/main.cpp:6566:         const int bodyIdx = meshlet_.sandboxRaycastBodyIndex(origin, dir, combat::kMeleeRange);
+src/main.cpp:6567:         if (bodyIdx < 0) return;
+src/main.cpp:6568:         glm::vec3 hitPos = origin + dir * 1.2f;
+src/main.cpp:6569:         glm::vec3 hitNormal(0.0f, 1.0f, 0.0f);
+src/main.cpp:6570:         if (meshlet_.sandboxRaycast(origin, dir, combat::kMeleeRange, hitPos, hitNormal)) {
+src/main.cpp:6571:             (void)hitNormal;
+src/main.cpp:6572:         }
+src/main.cpp:6573:         combat::WorldStrikeTarget target;
+src/main.cpp:6574:         target.present = true;
+src/main.cpp:6575:         target.pos = hitPos;
+src/main.cpp:6576:         target.radius = 0.35f;
+src/main.cpp:6577:         target.mass = 2.0f;
+src/main.cpp:6578:         const bool kick = playerCombat_.action == combat::Action::Kick;
+src/main.cpp:6579:         const combat::WorldStrikeResult r = combat::resolveWorldStrike(playerCombat_, origin,
+src/main.cpp:6580:             dir, target, combatNow(), kick);
+src/main.cpp:6581:         if (!r.hit) return;
+src/main.cpp:6582:         const int moved = meshlet_.sandboxApplyImpulseAt(hitPos, 0.9f, r.impulse);
+
+=== animation time magic numbers (src/meshlet.cpp 5160-5168, 5248-5264) ===
+src/meshlet.cpp:5160:                 }
+src/meshlet.cpp:5161:                 if (inst.isPlayer && playerJustLanded &&
+src/meshlet.cpp:5162:                     (inst.currentKey == "jump" || inst.currentKey == "jumpForward")) {
+src/meshlet.cpp:5163:                     // Land into the recovery tail of the jump clip instead of
+src/meshlet.cpp:5164:                     // snapping from the mid-air pose straight to locomotion.
+src/meshlet.cpp:5165:                     inst.clipTime = 1.18f;
+src/meshlet.cpp:5166:                     inst.loopCurrent = false;
+src/meshlet.cpp:5167:                     playerActionTimer_ = 0.34f;
+src/meshlet.cpp:5168:                 }
+src/meshlet.cpp:5248:                     // Fit the stand_to_roll ground roll (pelvis drop 0.82 s..2.05 s)
+src/meshlet.cpp:5249:                     // across the 0.5 s dodge so the body is tucked while the player
+src/meshlet.cpp:5250:                     // travels and rises exactly as the action ends.
+src/meshlet.cpp:5251:                     const float prog = std::clamp(1.0f - playerActionTimer_ / 0.50f, 0.0f, 1.0f);
+src/meshlet.cpp:5252:                     inst.clipTime = 0.82f + prog * 1.23f;
+src/meshlet.cpp:5253:                 }
+src/meshlet.cpp:5254:                 if (inst.isPlayer && !playerGrounded_ && playerActionTimer_ <= 0.01f &&
+src/meshlet.cpp:5255:                     (inst.currentKey == "jump" || inst.currentKey == "jumpForward")) {
+src/meshlet.cpp:5256:                     // Map the clip's airborne window (0.78..1.18 s) across the
+src/meshlet.cpp:5257:                     // physics arc so takeoff, apex and descent line up.
+src/meshlet.cpp:5258:                     const float jumpSpeed = std::max(settings_.jumpSpeed, 2.0f);
+src/meshlet.cpp:5259:                     const float totalAir = std::max(2.0f * jumpSpeed / 9.81f, 0.45f);
+src/meshlet.cpp:5260:                     const float prog = std::clamp(playerAirTime_ / totalAir, 0.0f, 1.0f);
+src/meshlet.cpp:5261:                     inst.clipTime = 0.78f + prog * 0.40f;
+src/meshlet.cpp:5262:                 }
+src/meshlet.cpp:5263:                 const RigPoseWeights none{0.0f, 0.0f, 0.0f, 0.0f};
+src/meshlet.cpp:5264:                 if (inst.activeClip >= 0) {
+
+=== holdRot magic matrix (src/meshlet.cpp 5360-5373) ===
+src/meshlet.cpp:5360:                 const int handR = rigFindJoint(rig, "hand_r");
+src/meshlet.cpp:5361:                 // Hold frame extracted from the knight's own crudesword bind pose:
+src/meshlet.cpp:5362:                 // maps tool +Y (handle toward head/tip) onto the blade direction and
+src/meshlet.cpp:5363:                 // tool +X (head span) onto the blade width in hand_r local space, so
+src/meshlet.cpp:5364:                 // third-person weapons and tools sit in the same grip as the model.
+src/meshlet.cpp:5365:                 const glm::mat4 holdRot(
+src/meshlet.cpp:5366:                     glm::vec4(-0.449f, 0.891f, 0.062f, 0.0f),
+src/meshlet.cpp:5367:                     glm::vec4(0.734f, 0.329f, 0.594f, 0.0f),
+src/meshlet.cpp:5368:                     glm::vec4(0.509f, 0.312f, -0.802f, 0.0f),
+src/meshlet.cpp:5369:                     glm::vec4(0.0f, 0.0f, 0.0f, 1.0f));
+src/meshlet.cpp:5370:                 if (weaponBody >= 0 &&
+src/meshlet.cpp:5371:                     weaponBody < static_cast<int>(sandboxBodies_.size())) {
+src/meshlet.cpp:5372:                     SandboxBody& wb = sandboxBodies_[static_cast<size_t>(weaponBody)];
+src/meshlet.cpp:5373:                     if (inst.swordEquipped && handR >= 0) {
+
+=== asset_pack key and header parse (src/asset_pack.cpp 14-20, 196-245) ===
+src/asset_pack.cpp:14: constexpr uint8_t kKey[32] = {
+src/asset_pack.cpp:15:     0x7a, 0x3f, 0x1c, 0x9e, 0x5b, 0x2d, 0x86, 0x40,
+src/asset_pack.cpp:16:     0xa1, 0xf0, 0xc3, 0xe7, 0xb9, 0xd2, 0x54, 0x6f,
+src/asset_pack.cpp:17:     0x8c, 0x1e, 0x0a, 0x4b, 0x6d, 0x9f, 0x2c, 0x3e,
+src/asset_pack.cpp:18:     0x5a, 0x7b, 0x8c, 0x9d, 0x0e, 0x1f, 0x24, 0x36};
+src/asset_pack.cpp:19: 
+src/asset_pack.cpp:20: constexpr uint8_t kMagic[8] = {'V', 'K', 'A', 'S', 'S', 'E', 'T', '1'};
+src/asset_pack.cpp:196:     in.seekg(0);
+src/asset_pack.cpp:197:     std::vector<uint8_t> file(static_cast<size_t>(end));
+src/asset_pack.cpp:198:     if (!in.read(reinterpret_cast<char*>(file.data()), end)) {
+src/asset_pack.cpp:199:         error = "cannot read asset pack " + path;
+src/asset_pack.cpp:200:         return false;
+src/asset_pack.cpp:201:     }
+src/asset_pack.cpp:202:     if (std::memcmp(file.data(), kMagic, 8) != 0) {
+src/asset_pack.cpp:203:         error = "bad asset pack magic: " + path;
+src/asset_pack.cpp:204:         return false;
+src/asset_pack.cpp:205:     }
+src/asset_pack.cpp:206:     const uint32_t version = readU32(file.data() + 8);
+src/asset_pack.cpp:207:     const uint32_t rawType = readU32(file.data() + 12);
+src/asset_pack.cpp:208:     width = readU32(file.data() + 16);
+src/asset_pack.cpp:209:     height = readU32(file.data() + 20);
+src/asset_pack.cpp:210:     const uint32_t plainSize = readU32(file.data() + 24);
+src/asset_pack.cpp:211:     const uint32_t payloadSize = readU32(file.data() + 28);
+src/asset_pack.cpp:212:     if (version != kVersion) {
+src/asset_pack.cpp:213:         error = "unsupported asset pack version " + std::to_string(version);
+src/asset_pack.cpp:214:         return false;
+src/asset_pack.cpp:215:     }
+src/asset_pack.cpp:216:     if (rawType > static_cast<uint32_t>(PackType::Blob)) {
+src/asset_pack.cpp:217:         error = "unknown asset pack type";
+src/asset_pack.cpp:218:         return false;
+src/asset_pack.cpp:219:     }
+src/asset_pack.cpp:220:     if (static_cast<size_t>(kHeaderSize) + payloadSize != file.size()) {
+src/asset_pack.cpp:221:         error = "asset pack size mismatch (truncated or extended)";
+src/asset_pack.cpp:222:         return false;
+src/asset_pack.cpp:223:     }
+src/asset_pack.cpp:224:     if (plainSize > 512u * 1024u * 1024u) {
+src/asset_pack.cpp:225:         error = "asset pack plaintext size out of range";
+src/asset_pack.cpp:226:         return false;
+src/asset_pack.cpp:227:     }
+src/asset_pack.cpp:228:     const uint8_t* nonce = file.data() + 32;
+src/asset_pack.cpp:229:     const uint8_t* storedMac = file.data() + 48;
+src/asset_pack.cpp:230:     const uint8_t* cipher = file.data() + kHeaderSize;
+src/asset_pack.cpp:231:     uint8_t expectedMac[32];
+src/asset_pack.cpp:232:     uint8_t headerAndNonce[48];
+src/asset_pack.cpp:233:     std::memcpy(headerAndNonce, file.data(), 48);
+src/asset_pack.cpp:234:     hmacSha256Two(headerAndNonce, 48, cipher, payloadSize, expectedMac);
+src/asset_pack.cpp:235:     uint8_t diff = 0;
+src/asset_pack.cpp:236:     for (int i = 0; i < 32; ++i) diff |= static_cast<uint8_t>(storedMac[i] ^ expectedMac[i]);
+src/asset_pack.cpp:237:     if (diff != 0) {
+src/asset_pack.cpp:238:         error = "asset pack tamper check failed: " + path;
+src/asset_pack.cpp:239:         return false;
+src/asset_pack.cpp:240:     }
+src/asset_pack.cpp:241:     payload.resize(plainSize);
+src/asset_pack.cpp:242:     xorKeystream(nonce, cipher, payload.data(), plainSize);
+src/asset_pack.cpp:243:     type = static_cast<PackType>(rawType);
+src/asset_pack.cpp:244:     return true;
+src/asset_pack.cpp:245: }
+
+=== package_release key/nonce/signature/validation (lines 37, 69-73, 557-573, 339-350) ===
+tools/package_release.py:37: PACK_KEY = bytes.fromhex("7a3f1c9e5b2d8640a1f0c3e7b9d2546f8c1e0a4b6d9f2c3e5a7b8c9d0e1f2436")
+tools/package_release.py:69:     nonce = hashlib.sha256(PACK_KEY + struct.pack("<I", ptype) + payload).digest()[:16]
+tools/package_release.py:70:     cipher = xor_keystream(payload, nonce)
+tools/package_release.py:71:     prefix = HEADER_PREFIX.pack(MAGIC, 1, ptype, int(width), int(height), len(payload),
+tools/package_release.py:72:                                 len(cipher), nonce)
+tools/package_release.py:73:     mac = hmac.new(PACK_KEY, prefix + cipher, hashlib.sha256).digest()
+tools/package_release.py:557:     signature = hmac.new(PACK_KEY, data, hashlib.sha256).hexdigest()
+tools/package_release.py:558:     (out_dir / "package_manifest.json").write_bytes(data)
+tools/package_release.py:559:     (out_dir / "package_manifest.sig").write_text(signature + "\n", encoding="ascii")
+tools/package_release.py:560:     return manifest, len(file_entries)
+tools/package_release.py:561: 
+tools/package_release.py:562: 
+tools/package_release.py:563: def load_signed_manifest(package_dir):
+tools/package_release.py:564:     manifest_path = package_dir / "package_manifest.json"
+tools/package_release.py:565:     sig_path = package_dir / "package_manifest.sig"
+tools/package_release.py:566:     if not manifest_path.exists() or not sig_path.exists():
+tools/package_release.py:567:         raise FileNotFoundError("package manifest or signature missing")
+tools/package_release.py:568:     data = manifest_path.read_bytes()
+tools/package_release.py:569:     expected = hmac.new(PACK_KEY, data, hashlib.sha256).hexdigest()
+tools/package_release.py:570:     actual = sig_path.read_text(encoding="ascii").strip()
+tools/package_release.py:571:     if not hmac.compare_digest(expected, actual):
+tools/package_release.py:572:         raise ValueError("package manifest signature does not match")
+tools/package_release.py:573:     return json.loads(data.decode("utf-8"))
+tools/package_release.py:339: def validate_asset_entry(entry):
+tools/package_release.py:340:     for key in ("id", "kind", "source", "licence", "orderNumber"):
+tools/package_release.py:341:         value = str(entry.get(key, "")).strip()
+tools/package_release.py:342:         if not value:
+tools/package_release.py:343:             return f"{entry.get('id', '?')}: missing {key}"
+tools/package_release.py:344:         if key in ("licence", "orderNumber"):
+tools/package_release.py:345:             low = value.lower()
+tools/package_release.py:346:             if low in ("?", "-", "n/a", "unknown") or "unknown" in low or "verify" in low:
+tools/package_release.py:347:                 return f"{entry.get('id', '?')}: incomplete {key} ({value})"
+tools/package_release.py:348:     if not entry.get("files"):
+tools/package_release.py:349:         return f"{entry.get('id', '?')}: no files"
+tools/package_release.py:350:     return None
+
+=== package bans scene files (line 606-613) ===
+tools/package_release.py:606:         if "assets_src" in Path(rel).parts:
+tools/package_release.py:607:             errors.append(f"source asset directory in package: {rel}")
+tools/package_release.py:608:         if rel.endswith(".scene.json"):
+tools/package_release.py:609:             errors.append(f"editor scene file in package: {rel}")
+tools/package_release.py:610:         if ext == ".vkasset":
+tools/package_release.py:611:             pack_count += 1
+tools/package_release.py:612:             try:
+tools/package_release.py:613:                 info = verify_pack_bytes(path.read_bytes(), rel)
+
+=== job system only used for autosave ===
+src/main.cpp:13928:                     SceneManifest snapshot;
+src/main.cpp:13929:                     if (meshlet_.captureSandboxManifest(snapshot)) {
+src/main.cpp:13930:                         autosaveJob_ = jobs_.enqueue("autosave",
+src/main.cpp:13931:                             [snapshot, autoPath](JobSystem::Status& st) {
+src/main.cpp:13932:                                 std::string err;
+src/main.cpp:13933:                                 if (saveSceneManifest(autoPath, snapshot, err)) {
+src/main.cpp:13934:                                     st.message = autoPath;
+src/main.cpp:13935:                                 } else {
+src/main.cpp:13936:                                     st.message = err;
+src/main.cpp:13937:                                     st.cancel.store(true);
+src/main.cpp:13938:                                 }
+src/main.cpp:13939:                             });
+src/main.cpp:13940:                     }
+src/main.cpp:13941:                 }
+src/main.cpp:13942:             }
+src/main.cpp:13943:             if (autosaveJob_ && autosaveJob_->done.load()) {
+src/main.cpp:13944:                 if (autosaveJob_->ok.load()) {
+
+=== non-undoable setters (src/meshlet.cpp 11906-11935, 12058-12066) ===
+src/meshlet.cpp:11906: bool MeshletRenderer::sandboxSetBodyName(uint32_t bodyIndex, const std::string& name) {
+src/meshlet.cpp:11907:     if (!sandboxActive_ || bodyIndex >= sandboxBodies_.size()) return false;
+src/meshlet.cpp:11908:     sandboxBodies_[bodyIndex].customName = name;
+src/meshlet.cpp:11909:     std::printf("[editor] body %u renamed to '%s'\n", bodyIndex, name.c_str());
+src/meshlet.cpp:11910:     return true;
+src/meshlet.cpp:11911: }
+src/meshlet.cpp:11912: 
+src/meshlet.cpp:11913: std::string MeshletRenderer::sandboxBodyName(uint32_t bodyIndex) const {
+src/meshlet.cpp:11914:     if (bodyIndex >= sandboxBodies_.size()) return std::string();
+src/meshlet.cpp:11915:     return sandboxBodies_[bodyIndex].customName;
+src/meshlet.cpp:11916: }
+src/meshlet.cpp:11917: 
+src/meshlet.cpp:11918: bool MeshletRenderer::sandboxSetBodyLocked(uint32_t bodyIndex, bool locked) {
+src/meshlet.cpp:11919:     if (!sandboxActive_ || bodyIndex >= sandboxBodies_.size()) return false;
+src/meshlet.cpp:11920:     sandboxBodies_[bodyIndex].locked = locked;
+src/meshlet.cpp:11921:     std::printf("[editor] body %u %s\n", bodyIndex, locked ? "locked" : "unlocked");
+src/meshlet.cpp:11922:     return true;
+src/meshlet.cpp:11923: }
+src/meshlet.cpp:11924: 
+src/meshlet.cpp:11925: bool MeshletRenderer::sandboxBodyLocked(uint32_t bodyIndex) const {
+src/meshlet.cpp:11926:     if (bodyIndex >= sandboxBodies_.size()) return false;
+src/meshlet.cpp:11927:     return sandboxBodies_[bodyIndex].locked;
+src/meshlet.cpp:11928: }
+src/meshlet.cpp:11929: 
+src/meshlet.cpp:11930: bool MeshletRenderer::sandboxSetBodyGroup(uint32_t bodyIndex, const std::string& group) {
+src/meshlet.cpp:11931:     if (!sandboxActive_ || bodyIndex >= sandboxBodies_.size()) return false;
+src/meshlet.cpp:11932:     sandboxBodies_[bodyIndex].group = group;
+src/meshlet.cpp:11933:     std::printf("[editor] body %u group '%s'\n", bodyIndex, group.c_str());
+src/meshlet.cpp:11934:     return true;
+src/meshlet.cpp:11935: }
+src/meshlet.cpp:12058: bool MeshletRenderer::sandboxSetBodyMaterialOverride(uint32_t bodyIndex, int materialId) {
+src/meshlet.cpp:12059:     if (!sandboxActive_ || bodyIndex >= sandboxBodies_.size()) return false;
+src/meshlet.cpp:12060:     sandboxBodies_[bodyIndex].materialOverrideId = materialId;
+src/meshlet.cpp:12061:     if (!refreshSandboxRenderGeometry()) rebuildSandboxRenderGeometry();
+src/meshlet.cpp:12062:     updateSandboxInstancesAndTlas();
+src/meshlet.cpp:12063:     std::printf("[editor] material override body %u -> %d\n", bodyIndex, materialId);
+src/meshlet.cpp:12064:     return true;
+src/meshlet.cpp:12065: }
+src/meshlet.cpp:12066: 
+
+=== Debug first-break budget failures ===
+build/tests/phase4_courtyard_closed_debug.log:1780: [collapse] BFS connectivity from (-14.40 4.30 -3.70): 0 unsupported piece(s) scheduled for load failure (anchored=16 supported=16 groundQueue=16)
+build/tests/phase4_courtyard_closed_debug.log:1781: [audio] impact material=4 bank=stone dur=0.42s peak=0.650 strength=1.00
+build/tests/phase4_courtyard_closed_debug.log:1782: [audio] collapse material=4 bank=stone dur=1.45s peak=0.650 strength=0.90
+build/tests/phase4_courtyard_closed_debug.log:1783: [perf] kit fracture cpu 28.85 ms (spawn 25.31 collapse 0.58 refresh 2.92 tlas 0.04) chunks=56 profile=ashlar_block
+build/tests/phase4_courtyard_closed_debug.log:1784: [warm] first break kit cpu 28.85 ms (budget 25 ms) -> FAIL
+build/tests/phase4_courtyard_closed_debug.log:1785: [pickaxe] broke body 11 (modular_fort_01_wall_thin_straight_02) -> 56 fracture chunks profile=ashlar_block
+build/tests/phase4_courtyard_closed_debug.log:1786: [projectile] flew free: hits=1 remaining_energy=13550
+build/tests/phase4_materials_debug.log:1772: [audio] impact material=4 bank=stone dur=0.42s peak=0.650 strength=1.00
+build/tests/phase4_materials_debug.log:1773: [audio] collapse material=4 bank=stone dur=1.45s peak=0.650 strength=0.90
+build/tests/phase4_materials_debug.log:1774: [perf] kit fracture cpu 26.60 ms (spawn 22.85 collapse 0.56 refresh 3.16 tlas 0.04) chunks=44 profile=ashlar_block
+build/tests/phase4_materials_debug.log:1775: [warm] first break kit cpu 26.60 ms (budget 25 ms) -> FAIL
+build/tests/phase4_materials_debug.log:1776: [pickaxe] broke body 0 (modular_fort_01_wall_thick_straight_01) -> 44 fracture chunks profile=ashlar_block
+build/tests/phase4_materials_debug.log:1777: [materials] modular_fort_01_wall_thick_straight_01 classify=ashlar_block expected=ashlar_block profile=ashlar_block chips=6 broken=1 -> PASS
+
+=== Release validation OFF ===
+build/tests/phase6_great_hall.log:2: [crash] handler installed (CPU minidump + GPU diagnostics to build/crash)
+build/tests/phase6_great_hall.log:3: File 'C:\Users\sammy\Documents\Ny mapp (3)\external\streamline\bin\x64/sl.common.dll' is signed by NVIDIA and the signature was verified.
+build/tests/phase6_great_hall.log:4: File 'C:\Users\sammy\Documents\Ny mapp (3)\external\streamline\bin\x64/sl.deepdvc.dll' is signed by NVIDIA and the signature was verified.
+build/tests/phase4_rr.log:2: [crash] handler installed (CPU minidump + GPU diagnostics to build/crash)
+build/tests/phase4_rr.log:3: File 'C:\Users\sammy\Documents\Ny mapp (3)\external\streamline\bin\x64/sl.common.dll' is signed by NVIDIA and the signature was verified.
+build/tests/phase4_rr.log:4: File 'C:\Users\sammy\Documents\Ny mapp (3)\external\streamline\bin\x64/sl.deepdvc.dll' is signed by NVIDIA and the signature was verified.
+
+=== phase4_bloom GPU profile (640x360) ===
+build/tests/phase4_bloom.log:1: CMD C:\Users\sammy\Documents\Ny mapp (3)\build/windows-x64-release/vk_triangle.exe --scene sandbox --frames 36 --width 640 --height 360 --max-tex-size 512 --optics launcherEnabled=False,playerMode=fly,showViewmodel=False,dlssPreset=off --eye 30.6,1.15,36.2 --look 30.6,0.7,28 --screenshot build/tests/phase4_bloom.png --scene-file tools/tests/phase4_reflections.scene.json --bloom on --bloom-strength 0.04 --wetness 1.0 --puddle-amount 0.6
+
+=== one-home test expects literal string ===
+tools/tests/phase3_one_home.json:22:     "[ui] one-home audit: world+snap+grid+player=World & Builder; weather+sky+cycle=Weather & Lens Drops; optics+lights=Graphics & Optics; stats=Terrain & Perf Stats; Esc menu=actions+Content+Controls; topbar=scene+undo/redo+save/settings/launcher -> PASS",
+tools/tests/phase3_one_home.json:23:     "[command] run toggle_menu (Pause and settings menu) source=script"
+tools/tests/phase3_one_home.json:24:   ],
+tools/tests/phase3_one_home.json:25:   "reject": ["failed:", "FAIL", "ISSUE"],
+tools/tests/phase3_one_home.json:26:   "timeoutSeconds": 180
+tools/tests/phase3_one_home.json:27: }
+
+=== unwired acoustic API grep ===
+src/meshlet.cpp / main.cpp calls to playImpactSoundAt/playImpactPair/impactAudioBreakWall: NONE (only impact_audio.cpp self-test).
+
+=== tracker stale contradiction lines 112-116 ===
+BACKLOG_STATUS.md:112: ## Later: Phases 4 to 6 (L1 to L19)
+BACKLOG_STATUS.md:113: 
+BACKLOG_STATUS.md:114: All open as written in the plan. Existing baseline relevant to them: RT sun shadows with 4-ray soft penumbra, diffuse RT GI with SHaRC and NRD ReBLUR/SIGMA, AgX tonemap, TAA, DLSS SR with motion vectors, auto exposure, volumetric fog half-res with temporal accumulation, rain streaks with shelter test, wetness, lens drops, point lights, Jolt destruction with 1,000 awake + 8,000 asleep bodies, 12 kit GLBs cooked, 41 texture sets reachable, heightmap round-trip.
+BACKLOG_STATUS.md:115: 
+BACKLOG_STATUS.md:116: None of the new Visual fidelity work is implemented yet: real light units, single ambient source, ray-traced reflections, Ray Reconstruction, many shadowed lights, material value checks, bevels/thickness, physical sky, volumetric clouds, local fog from flames, dust, bloom, grading presets, three quality modes, reference path tracer, twelve cameras, fidelity editor tools.
+
+=== tracker open rows ===

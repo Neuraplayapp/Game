@@ -1,0 +1,24 @@
+{
+  "name": "phase6_grounding_audit",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 256,
+  "optics": "dlssPreset=off,launcherEnabled=false,showViewmodel=false",
+  "extraArgs": [
+    "--imgui", "off",
+    "--scene-file", "projects/templates/gothic_library.scene.json",
+    "--eye", "26,5.0,27",
+    "--look", "0,3.0,0"
+  ],
+  "screenshot": "build/tests/phase6_grounding_audit.png",
+  "expect": [
+    "[scene] loaded manifest projects/templates/gothic_library.scene.json: ops=0 instances=1",
+    "[asset] model zzzz_gothic_library: assetId=8121 tris=350001",
+    "wrote screenshot: build/tests/phase6_grounding_audit.png"
+  ],
+  "reject": ["VUID", "failed to load", "tamper check failed"],
+  "timeoutSeconds": 300
+}

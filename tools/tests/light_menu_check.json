@@ -1,0 +1,35 @@
+{
+  "name": "light_menu_check",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 44,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0,
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene pier_shore@4,modelight@10,shot build/tests/light_menu_check.png@22,modecheck@24",
+  "expect": [
+    "[mode] -> light",
+    "[capture] wrote build/tests/light_menu_check.png",
+    "[mode] verify mode=light"
+  ],
+  "extraArgs": [
+    "--imgui",
+    "on",
+    "--imgui-open",
+    "on"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 240
+}

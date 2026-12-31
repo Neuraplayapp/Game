@@ -1,0 +1,35 @@
+{
+  "name": "hc_diag",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 70,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,flyto 0 105 -80.5 0 -89.5@8,shot build/tests/hcdiag_1_top.png@26,flyto 0 34 -74 0 -42@30,shot build/tests/hcdiag_2_backhigh.png@48,flyto 0 23.4 -93 180 -4@52,shot build/tests/hcdiag_3_lookback.png@68",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "[capture] wrote build/tests/hcdiag_1_top.png",
+    "[capture] wrote build/tests/hcdiag_2_backhigh.png",
+    "[capture] wrote build/tests/hcdiag_3_lookback.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 300
+}

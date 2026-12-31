@@ -1,0 +1,29 @@
+{
+  "name": "phase4_kit_depth",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "-3.2,2.3,4.0",
+  "look": "0.6,1.9,0",
+  "extraArgs": ["--scene-file", "tools/tests/phase4_kit_depth.scene.json"],
+  "screenshot": "build/tests/phase4_kit_depth.png",
+  "expect": [
+    "instances=6",
+    "wrote screenshot: build/tests/phase4_kit_depth.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

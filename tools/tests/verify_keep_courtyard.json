@@ -1,0 +1,80 @@
+{
+  "name": "verify_keep_courtyard",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 116,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0,
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene keep_courtyard@4,shot build/tests/verify_keep_courtyard_1_spawn.png@16,playerstatus spawn@18,walksim 2.2@22,shot build/tests/verify_keep_courtyard_2_gate.png@32,playerstatus gate@34,interact@38,doorstep 1.0@42,doorstatus gate_open@46,walksim 1.5@50,shot build/tests/verify_keep_courtyard_3_courtyard.png@62,playerstatus courtyard@64,walksim 2.5@68,playerstatus keep_door@70,interact@74,doorstep 1.0@78,doorstatus keep_open@82,walksim 0.6@86,shot build/tests/verify_keep_courtyard_4_inside.png@98,playerstatus inside@100",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn keep_courtyard: source=projects/templates/keep_courtyard.scene.json foot=(-1.00 0.00 18.00) yaw=180.0",
+    "[traversal] door body=",
+    "[script] interact handled=1",
+    "toggle -> opening angle=1.55",
+    "[door] status gate_open body=",
+    "[door] status keep_open body=",
+    "[capture] wrote build/tests/verify_keep_courtyard_1_spawn.png",
+    "[capture] wrote build/tests/verify_keep_courtyard_2_gate.png",
+    "[capture] wrote build/tests/verify_keep_courtyard_3_courtyard.png",
+    "[capture] wrote build/tests/verify_keep_courtyard_4_inside.png",
+    "[player] status courtyard foot=",
+    "[player] status inside foot="
+  ],
+  "numeric": [
+    {
+      "label": "spawn_grounded",
+      "regex": "\\[player\\] status spawn .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "label": "gate_open",
+      "regex": "\\[door\\] status gate_open body=\\d+ open=([\\d.]+)",
+      "min": 0.95,
+      "max": 1.0
+    },
+    {
+      "label": "courtyard_z",
+      "regex": "\\[player\\] status courtyard foot=\\(-?[\\d.]+ [\\d.-]+ (-?[\\d.]+)",
+      "min": 1.0,
+      "max": 5.5
+    },
+    {
+      "label": "keep_open",
+      "regex": "\\[door\\] status keep_open body=\\d+ open=([\\d.]+)",
+      "min": 0.95,
+      "max": 1.0
+    },
+    {
+      "label": "inside_z",
+      "regex": "\\[player\\] status inside foot=\\(-?[\\d.]+ [\\d.-]+ (-?[\\d.]+)",
+      "min": -10.6,
+      "max": -8.9
+    },
+    {
+      "label": "inside_grounded",
+      "regex": "\\[player\\] status inside .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 420
+}

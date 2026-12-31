@@ -1,0 +1,25 @@
+{
+  "name": "phase5_combat_core",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "walk",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--combat-test", "1"],
+  "screenshot": "build/tests/phase5_combat_core.png",
+  "expect": [
+    "[combat] sweep npc dist=2.00 angle=0.0 range=1 cone=1 hit=1 blocked=0 parried=0 dodge=0 guardbreak=0 dmg=28.0",
+    "[combat] npc hit hp=72.0/100 stagger=0.32s counter in 0.75s",
+    "[combat] sweep npc dist=2.40 angle=0.0 range=0 cone=1 hit=0 blocked=0 parried=0 dodge=0 guardbreak=0 dmg=0.0",
+    "[combat-test] range=1 impact=1 parry=1 block=1 parry_stagger=1 dodge_iframe=1 kick_guardbreak=1 hitstop=1 engine=1 dist=2.00 hit=1 -> PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 240
+}

@@ -1,0 +1,27 @@
+{
+  "name": "phase3_heightmap_clear",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "scriptHotkeys": "Ctrl+G@4,Ctrl+H@8,clearheight@12",
+  "extraArgs": ["--scene-file", "tools/tests/heightmap_terrain.scene.json"],
+  "screenshot": "build/tests/phase3_heightmap_clear.png",
+  "expect": [
+    "[terrain] heightmap imported: heightmap_export.png",
+    "[message] info: Heightmap active: heightmap_export.png",
+    "[terrain] heightmap cleared: heightmap_export.png",
+    "[message] info: Heightmap cleared; terrain restored",
+    "[sandbox] rebuilt resources for changed config"
+  ],
+  "reject": ["FAIL", "failed:"],
+  "timeoutSeconds": 180
+}

@@ -1,0 +1,1515 @@
+{
+  "acceptedExternalGaps": {
+    "assets/sky.hdr": {
+      "note": "external archive for assets/sky.hdr not vendored (origin: project CC0 HDRI sky asset); the extracted repo files are pinned"
+    },
+    "assets_src/models/Lantern_01": {
+      "note": "external archive for assets_src/models/Lantern_01 not vendored (origin: https://polyhaven.com/a/Lantern_01); the extracted repo files are pinned"
+    },
+    "assets_src/models/boulder_01": {
+      "note": "external archive for assets_src/models/boulder_01 not vendored (origin: https://polyhaven.com/a/boulder_01); the extracted repo files are pinned"
+    },
+    "assets_src/models/fern_02": {
+      "note": "external archive for assets_src/models/fern_02 not vendored (origin: https://polyhaven.com/a/fern_02); the extracted repo files are pinned"
+    },
+    "assets_src/models/folding_wooden_stool": {
+      "note": "external archive for assets_src/models/folding_wooden_stool not vendored (origin: https://polyhaven.com/a/folding_wooden_stool); the extracted repo files are pinned"
+    },
+    "assets_src/models/treasure_chest": {
+      "note": "external archive for assets_src/models/treasure_chest not vendored (origin: https://polyhaven.com/a/treasure_chest); the extracted repo files are pinned"
+    },
+    "assets_src/models/wine_barrel_01": {
+      "note": "external archive for assets_src/models/wine_barrel_01 not vendored (origin: https://polyhaven.com/a/wine_barrel_01); the extracted repo files are pinned"
+    },
+    "assets_src/packs/zz_bananas": {
+      "note": "external archive for assets_src/packs/zz_bananas not vendored (origin: 4K CC0 Poly Haven); the extracted repo files are pinned"
+    },
+    "assets_src/packs/zz_bark_debris_01": {
+      "note": "external archive for assets_src/packs/zz_bark_debris_01 not vendored (origin: 4K CC0 Poly Haven); the extracted repo files are pinned"
+    },
+    "assets_src/packs/zz_brass_candleholders": {
+      "note": "external archive for assets_src/packs/zz_brass_candleholders not vendored (origin: 4K CC0 Poly Haven); the extracted repo files are pinned"
+    },
+    "assets_src/packs/zz_brass_goblets": {
+      "note": "external archive for assets_src/packs/zz_brass_goblets not vendored (origin: 4K CC0 Poly Haven); the extracted repo files are pinned"
+    },
+    "assets_src/packs/zz_dandelion_01": {
+      "note": "external archive for assets_src/packs/zz_dandelion_01 not vendored (origin: Poly Haven blend -> GLB (flora import)); the extracted repo files are pinned"
+    },
+    "assets_src/packs/zz_grass_bermuda_01": {
+      "note": "external archive for assets_src/packs/zz_grass_bermuda_01 not vendored (origin: Poly Haven blend -> GLB (flora import)); the extracted repo files are pinned"
+    },
+    "assets_src/packs/zz_grass_medium_01": {
+      "note": "external archive for assets_src/packs/zz_grass_medium_01 not vendored (origin: Poly Haven blend -> GLB (flora import)); the extracted repo files are pinned"
+    },
+    "assets_src/packs/zz_rock_moss_set_01": {
+      "note": "external archive for assets_src/packs/zz_rock_moss_set_01 not vendored (origin: Poly Haven blend -> GLB (flora import)); the extracted repo files are pinned"
+    },
+    "assets_src/packs/zz_rock_moss_set_02": {
+      "note": "external archive for assets_src/packs/zz_rock_moss_set_02 not vendored (origin: Poly Haven blend -> GLB (flora import)); the extracted repo files are pinned"
+    },
+    "assets_src/packs/zz_wooden_bowl_01": {
+      "note": "external archive for assets_src/packs/zz_wooden_bowl_01 not vendored (origin: 4K CC0 Poly Haven); the extracted repo files are pinned"
+    },
+    "assets_src/textures/aerial_grass_rock": {
+      "note": "external archive for assets_src/textures/aerial_grass_rock not vendored (origin: https://polyhaven.com/a/aerial_grass_rock); the extracted repo files are pinned"
+    },
+    "assets_src/textures/aged_oak": {
+      "note": "external archive for assets_src/textures/aged_oak not vendored (origin: https://polyhaven.com/a/old_wood_floor); the extracted repo files are pinned"
+    },
+    "assets_src/textures/ashlar_stone": {
+      "note": "external archive for assets_src/textures/ashlar_stone not vendored (origin: https://polyhaven.com/a/castle_wall_slates); the extracted repo files are pinned"
+    },
+    "assets_src/textures/brown_mud_03": {
+      "note": "external archive for assets_src/textures/brown_mud_03 not vendored (origin: https://polyhaven.com/a/brown_mud_03); the extracted repo files are pinned"
+    },
+    "assets_src/textures/cobblestone": {
+      "note": "external archive for assets_src/textures/cobblestone not vendored (origin: https://polyhaven.com/a/cobblestone_floor_08); the extracted repo files are pinned"
+    },
+    "assets_src/textures/cobblestone_floor_04": {
+      "note": "external archive for assets_src/textures/cobblestone_floor_04 not vendored (origin: https://polyhaven.com/a/cobblestone_floor_04); the extracted repo files are pinned"
+    },
+    "assets_src/textures/forrest_ground_01": {
+      "note": "external archive for assets_src/textures/forrest_ground_01 not vendored (origin: https://polyhaven.com/a/forrest_ground_01); the extracted repo files are pinned"
+    },
+    "assets_src/textures/mossy_cliff": {
+      "note": "external archive for assets_src/textures/mossy_cliff not vendored (origin: https://polyhaven.com/a/mossy_rock); the extracted repo files are pinned"
+    },
+    "assets_src/textures/rock_wall_06": {
+      "note": "external archive for assets_src/textures/rock_wall_06 not vendored (origin: https://polyhaven.com/a/rock_wall_06); the extracted repo files are pinned"
+    },
+    "assets_src/textures/slate_roof": {
+      "note": "external archive for assets_src/textures/slate_roof not vendored (origin: https://polyhaven.com/a/roof_slates_02); the extracted repo files are pinned"
+    },
+    "assets_src/textures/stone_pathway": {
+      "note": "external archive for assets_src/textures/stone_pathway not vendored (origin: https://polyhaven.com/a/stone_pathway); the extracted repo files are pinned"
+    },
+    "assets_src/textures/terrain_ground": {
+      "note": "external archive for assets_src/textures/terrain_ground not vendored (origin: https://polyhaven.com/a/brown_mud_leaves_01); the extracted repo files are pinned"
+    }
+  },
+  "format": "vk_triangle_source_pins",
+  "generatedBy": "python tools/package_release.py --write-pins",
+  "licencePolicy": {
+    "allowlist": [
+      "CC0-1.0",
+      "CC0",
+      "CC-BY-4.0",
+      "CC-BY-SA-4.0",
+      "project"
+    ],
+    "rule": "Allowlisted licences may be packaged. Any other licence (purchased or third-party) needs licenceApproval {approved: true, approvedBy, approvedAt} on the asset entry or pin; packaging and verify fail without it."
+  },
+  "sources": {
+    "assets/sky.hdr": {
+      "cook": {
+        "params": "make_pack_hdr",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 1500948,
+          "path": "assets/sky.hdr",
+          "sha256": "38199a31e945906f6778431e989256a92d9d78b0cfc0f902accad9f5244bf50f"
+        }
+      ],
+      "inputsSha256": "1e6fdbd2a1fdc49d4d247202412e2736ac4ccf4b42024bbbef228354796fcbdd",
+      "kind": "sky",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "project CC0 HDRI sky asset",
+      "path": "assets/sky.hdr",
+      "sourceArchive": {
+        "externalOrigin": "project CC0 HDRI sky asset",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/models/Lantern_01": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 864852,
+          "path": "assets_src/models/Lantern_01/Lantern_01.bin",
+          "sha256": "cb0c7eaaea361546201ba1c4324581ac7147c221851657b6e23d2f854beabe49"
+        },
+        {
+          "bytes": 302,
+          "path": "assets_src/models/Lantern_01/Lantern_01.meta.json",
+          "sha256": "1407d1b03cdef6ce6c7c46cfa01d97cc77daf732448eaa23a81c9f555bbaa706"
+        },
+        {
+          "bytes": 4866,
+          "path": "assets_src/models/Lantern_01/Lantern_01_4k.gltf",
+          "sha256": "a9424aa1f946774bbd092812b77fe9f6e9180daf89de84e79836b822603234b9"
+        },
+        {
+          "bytes": 3527913,
+          "path": "assets_src/models/Lantern_01/textures/Lantern_01_brass_arm_4k.jpg",
+          "sha256": "b8d483174abd41b1c7ada1acbafdc3d3225e6c404f8348c748d72abc446241a9"
+        },
+        {
+          "bytes": 2110267,
+          "path": "assets_src/models/Lantern_01/textures/Lantern_01_brass_diff_4k.jpg",
+          "sha256": "e7a83bf05d2a88e47ffd0d7fa82bf5e46ae7c18f67115469da7faf8cc2af3378"
+        },
+        {
+          "bytes": 3293998,
+          "path": "assets_src/models/Lantern_01/textures/Lantern_01_brass_nor_gl_4k.jpg",
+          "sha256": "a35b0e0ae7def4d51f176fa55398841d583fb266ee206b658c7c0ede3659c498"
+        }
+      ],
+      "inputsSha256": "3cba014b2603a23f297b7c67cbc7d21e4742f3eb02a0da41a8847c2027e68467",
+      "kind": "model",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/Lantern_01",
+      "path": "assets_src/models/Lantern_01",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/Lantern_01",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/models/boulder_01": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 2938808,
+          "path": "assets_src/models/boulder_01/boulder_01.bin",
+          "sha256": "7f5b06503d62bd95bfe9c6b8a354a5cc8ff04a4d271a8cf87a3e3125db4232d7"
+        },
+        {
+          "bytes": 311,
+          "path": "assets_src/models/boulder_01/boulder_01.meta.json",
+          "sha256": "0a77157a2d07552ccd8e5428bffa503d24cfed5dbd806872960159f83100f841"
+        },
+        {
+          "bytes": 2773,
+          "path": "assets_src/models/boulder_01/boulder_01_4k.gltf",
+          "sha256": "1d0f157fdb8878dad735efea2c7a85870cef12f9844615677e2b6a532fafbc49"
+        },
+        {
+          "bytes": 7802675,
+          "path": "assets_src/models/boulder_01/textures/boulder_01_arm_4k.jpg",
+          "sha256": "cb99da133f1b5abc475be3bfc7e5651079c5b969a3c3bb225ba93404345f7a1d"
+        },
+        {
+          "bytes": 13282817,
+          "path": "assets_src/models/boulder_01/textures/boulder_01_diff_4k.jpg",
+          "sha256": "2f724790e7f1be1eae7f79c525ea2ac32df3944721e114fd278da1e786fc1eb2"
+        },
+        {
+          "bytes": 19220463,
+          "path": "assets_src/models/boulder_01/textures/boulder_01_nor_gl_4k.jpg",
+          "sha256": "554fbffe087d310ebc86af203ae9951843b51a1e770a33e7153ce16b236b7574"
+        }
+      ],
+      "inputsSha256": "afc272b0f93f3a917018f0462baa3f4a759a3358a4f74d8dfd6d81128f960f2f",
+      "kind": "model",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/boulder_01",
+      "path": "assets_src/models/boulder_01",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/boulder_01",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/models/fern_02": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 176176,
+          "path": "assets_src/models/fern_02/fern_02.bin",
+          "sha256": "fe1abb762bcbbc7ad9e86925c8080437a62add257d9280e9142fdc85c226e64c"
+        },
+        {
+          "bytes": 300,
+          "path": "assets_src/models/fern_02/fern_02.meta.json",
+          "sha256": "320b37d757f6328c1b753450ccac19884561d88b81b12d0a053d0fc228a2d45d"
+        },
+        {
+          "bytes": 6899,
+          "path": "assets_src/models/fern_02/fern_02_4k.gltf",
+          "sha256": "7d5d458d4be38edceff922586234fa906377db5257e66d7cdde34b37e79788f7"
+        },
+        {
+          "bytes": 2569142,
+          "path": "assets_src/models/fern_02/textures/fern_02_arm_4k.jpg",
+          "sha256": "0ccfb4d98966c0e69769e9ddd5be872e34bb1d2f8aece3aff6d42fd3e61f8f1c"
+        },
+        {
+          "bytes": 3025392,
+          "path": "assets_src/models/fern_02/textures/fern_02_diff_4k.jpg",
+          "sha256": "f924354b032fcde77830b0c33c4dff80b4b143f793e70126894788f199b61960"
+        },
+        {
+          "bytes": 5058951,
+          "path": "assets_src/models/fern_02/textures/fern_02_nor_gl_4k.jpg",
+          "sha256": "14125a030e3fab96f52343215a65167ea46bcabae4bdef3444ba8ae22cb05e41"
+        }
+      ],
+      "inputsSha256": "da013a269460d6051833cfcbbfdf8e1d9e760174fc0dfed1b27ed8b1b1dfa17d",
+      "kind": "model",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/fern_02",
+      "path": "assets_src/models/fern_02",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/fern_02",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/models/folding_wooden_stool": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 193016,
+          "path": "assets_src/models/folding_wooden_stool/folding_wooden_stool.bin",
+          "sha256": "84fcfeea3355ff011b9e821691fca04110705cfddba8b8617db868b4c33864fa"
+        },
+        {
+          "bytes": 498,
+          "path": "assets_src/models/folding_wooden_stool/folding_wooden_stool.meta.json",
+          "sha256": "d320a3e349b4c86a97a5db00f59b85e03a85ac02830f7439830d30f1a0cfa459"
+        },
+        {
+          "bytes": 2842,
+          "path": "assets_src/models/folding_wooden_stool/folding_wooden_stool_4k.gltf",
+          "sha256": "3e92920cb409a73d99706e7f5044874851f3da2905be314aa07a99f46d5b374e"
+        },
+        {
+          "bytes": 9119674,
+          "path": "assets_src/models/folding_wooden_stool/textures/folding_wooden_stool_arm_4k.jpg",
+          "sha256": "b46a416266c59359a52f1e8fafbd13da022e0293e2e71c19f9d5da4880ac2685"
+        },
+        {
+          "bytes": 248241,
+          "path": "assets_src/models/folding_wooden_stool/textures/folding_wooden_stool_arm_4k_cap1024.jpg",
+          "sha256": "9e4a658f8975bfa2fd18b8ba0d8f5983152aaddd75c2b632c3f8e5f93d2beb5d"
+        },
+        {
+          "bytes": 9016999,
+          "path": "assets_src/models/folding_wooden_stool/textures/folding_wooden_stool_diff_4k.jpg",
+          "sha256": "4278798e81ddcdc372de704875e9ea68108a7b4d5d51fc4c09c6dbb922c67687"
+        },
+        {
+          "bytes": 262495,
+          "path": "assets_src/models/folding_wooden_stool/textures/folding_wooden_stool_diff_4k_cap1024.jpg",
+          "sha256": "f900e44683718cdad594e242ff0b1c8173844999f01acd01da593da0b1675d1a"
+        },
+        {
+          "bytes": 12999607,
+          "path": "assets_src/models/folding_wooden_stool/textures/folding_wooden_stool_nor_gl_4k.jpg",
+          "sha256": "5d876cf0bc52450f6118fc2c004fd457dac5f6297f993b4d4e175b9689e37de0"
+        },
+        {
+          "bytes": 248018,
+          "path": "assets_src/models/folding_wooden_stool/textures/folding_wooden_stool_nor_gl_4k_cap1024.jpg",
+          "sha256": "75faf8e40f3cf3270e3ed20dedf6bbc87ddd326305473ce3a60284db80984171"
+        }
+      ],
+      "inputsSha256": "5094b4dab4b5d63199ed0bf9ec3522bdfbdb903cb0b7e909b19a33e3a1da25b4",
+      "kind": "model",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/folding_wooden_stool",
+      "path": "assets_src/models/folding_wooden_stool",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/folding_wooden_stool",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/models/treasure_chest": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 12079218,
+          "path": "assets_src/models/treasure_chest/textures/treasure_chest_arm_4k.jpg",
+          "sha256": "65051179039ea6239ab66c112c3444ca3203c031b9b1ec12365cb4496832afb1"
+        },
+        {
+          "bytes": 11027800,
+          "path": "assets_src/models/treasure_chest/textures/treasure_chest_diff_4k.jpg",
+          "sha256": "ef34adca8e3ddfd7fc14fde9227957f0703d53fb2cb07830e0044638fb40c632"
+        },
+        {
+          "bytes": 16385180,
+          "path": "assets_src/models/treasure_chest/textures/treasure_chest_nor_gl_4k.jpg",
+          "sha256": "e3942764029f988ad85596c371e21c75f734a7907efd628865f43905fab1d391"
+        },
+        {
+          "bytes": 2811372,
+          "path": "assets_src/models/treasure_chest/treasure_chest.bin",
+          "sha256": "6e8fd5b5c641c3535bf26767fc7b0e7295c314d43613726da9679ee8cffecb03"
+        },
+        {
+          "bytes": 302,
+          "path": "assets_src/models/treasure_chest/treasure_chest.meta.json",
+          "sha256": "48a3ae173cf8fece48c080753eff6b3b6bd2a36b50f7653e1584d97508910c7d"
+        },
+        {
+          "bytes": 8584,
+          "path": "assets_src/models/treasure_chest/treasure_chest_4k.gltf",
+          "sha256": "4af6c193b99fcb4a2c5c6c1c3aa191631764ef1a6551782a5ad980073c2a66cc"
+        }
+      ],
+      "inputsSha256": "b31e63eb2376594838f7d8f223a3dbccfb9c8c640a81fd9de2443346c70ea049",
+      "kind": "model",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/treasure_chest",
+      "path": "assets_src/models/treasure_chest",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/treasure_chest",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/models/wine_barrel_01": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 2152333,
+          "path": "assets_src/models/wine_barrel_01/textures/wine_barrel_01_arm_4k.jpg",
+          "sha256": "ccdd2e9f59e1b7b666c06c54401efecf825bacd03aae250dda1ba3a64801c6f6"
+        },
+        {
+          "bytes": 215069,
+          "path": "assets_src/models/wine_barrel_01/textures/wine_barrel_01_arm_4k_cap1024.jpg",
+          "sha256": "02c3c43194e0dd570f69967fa5ea970e31d647b217e655194c38bc96d7b2c912"
+        },
+        {
+          "bytes": 2958633,
+          "path": "assets_src/models/wine_barrel_01/textures/wine_barrel_01_diff_4k.jpg",
+          "sha256": "a9f465cfd32d784e9249fc59a589ac8d80da70573174b1594e31e8431812e83f"
+        },
+        {
+          "bytes": 250937,
+          "path": "assets_src/models/wine_barrel_01/textures/wine_barrel_01_diff_4k_cap1024.jpg",
+          "sha256": "e38abebf6cb1dbb9c77460992a3421f1c5f04e5e2d60fab41376cf902e159593"
+        },
+        {
+          "bytes": 1890853,
+          "path": "assets_src/models/wine_barrel_01/textures/wine_barrel_01_nor_gl_4k.jpg",
+          "sha256": "09851fd02651d5df084a494ffe47b70c7a7374415fb7bb93826a44bdefb734bc"
+        },
+        {
+          "bytes": 201199,
+          "path": "assets_src/models/wine_barrel_01/textures/wine_barrel_01_nor_gl_4k_cap1024.jpg",
+          "sha256": "1c6dac1878759e7fc93411b96b8014b0ce3af8b4d1fda5c01342fb9bfa367067"
+        },
+        {
+          "bytes": 385912,
+          "path": "assets_src/models/wine_barrel_01/wine_barrel_01.bin",
+          "sha256": "d827c31afed824b923ea9168462c93ab3ad3a88c4a68b155bd35efb1a02cbf00"
+        },
+        {
+          "bytes": 487,
+          "path": "assets_src/models/wine_barrel_01/wine_barrel_01.meta.json",
+          "sha256": "fba55935812a505ea767eac4ad622fe45382703e492404cc1886bf134d6e30ca"
+        },
+        {
+          "bytes": 6673,
+          "path": "assets_src/models/wine_barrel_01/wine_barrel_01_4k.gltf",
+          "sha256": "7c5ca293d01b56e70200ea20feca94167fc0be2aadf87094d8c077951de1706a"
+        }
+      ],
+      "inputsSha256": "55945d7e4c51a261a749418bf3834d561efef39147a8ffaffafdbf617d20339c",
+      "kind": "model",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/wine_barrel_01",
+      "path": "assets_src/models/wine_barrel_01",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/wine_barrel_01",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/packs/zz_bananas": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 1088376,
+          "path": "assets_src/packs/zz_bananas/bananas.bin",
+          "sha256": "c98b7dbabd8ceb70c9b8ea92611c7c7833dd86c118c8013b941eb379bee26774"
+        },
+        {
+          "bytes": 8796,
+          "path": "assets_src/packs/zz_bananas/bananas_4k.gltf",
+          "sha256": "e3ac4d897fc071dd5737d77fdc0d785e8cf4593490d8fd5f0cefd44f804c0a17"
+        },
+        {
+          "bytes": 6141159,
+          "path": "assets_src/packs/zz_bananas/textures/bananas_arm_4k.jpg",
+          "sha256": "6df0908f2506f153189b76f3fbd57ab0d7a66aab57d5b3d95686347496e45976"
+        },
+        {
+          "bytes": 6015194,
+          "path": "assets_src/packs/zz_bananas/textures/bananas_diff_4k.jpg",
+          "sha256": "9d1577b277930c138433737e9290223809921c7ad618b61a3b63b8e723610f41"
+        },
+        {
+          "bytes": 2695654,
+          "path": "assets_src/packs/zz_bananas/textures/bananas_nor_gl_4k.jpg",
+          "sha256": "dd3599360b89bf534f1836a697faac753d256bf21ed42ea56d8714921dc9d00b"
+        },
+        {
+          "bytes": 335,
+          "path": "assets_src/packs/zz_bananas/zz_bananas.meta.json",
+          "sha256": "37719622eaefb85ca657868e4326f6d34a52abdd37c6b2c4366ecdd84b131bd0"
+        }
+      ],
+      "inputsSha256": "a04e15a447518c81e6e12bd7cec4526bd2abc5771b49816ac64cf44508d71bb6",
+      "kind": "pack",
+      "licence": "CC0",
+      "licenceApproved": true,
+      "origin": "4K CC0 Poly Haven",
+      "path": "assets_src/packs/zz_bananas",
+      "sourceArchive": {
+        "externalOrigin": "4K CC0 Poly Haven",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/packs/zz_bark_debris_01": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 4869268,
+          "path": "assets_src/packs/zz_bark_debris_01/bark_debris_01.bin",
+          "sha256": "c22b98d6c42741cf9002b237c386d62e10fb90ce11210d974ae179bba9490a17"
+        },
+        {
+          "bytes": 7646,
+          "path": "assets_src/packs/zz_bark_debris_01/bark_debris_01_4k.gltf",
+          "sha256": "7e235cc44b3f33686bb1e9956d779d0426307e5891d5986c4db39a7bfc5d69a0"
+        },
+        {
+          "bytes": 12623758,
+          "path": "assets_src/packs/zz_bark_debris_01/textures/bark_debris_01_arm_4k.jpg",
+          "sha256": "c40c896bf8de646444308b81904334c6e7c3324c1629280abdfd4c302e2f33ea"
+        },
+        {
+          "bytes": 13049455,
+          "path": "assets_src/packs/zz_bark_debris_01/textures/bark_debris_01_diff_4k.jpg",
+          "sha256": "091fd6a1ab5861dfe64af4567ce82f022245d20726f73597aa62648d6ae1cd26"
+        },
+        {
+          "bytes": 16307494,
+          "path": "assets_src/packs/zz_bark_debris_01/textures/bark_debris_01_nor_gl_4k.jpg",
+          "sha256": "b4fad30f2f2edc406e121ef3045cb18f6d6486f82d00600ca468cb1240f3df39"
+        },
+        {
+          "bytes": 360,
+          "path": "assets_src/packs/zz_bark_debris_01/zz_bark_debris_01.meta.json",
+          "sha256": "37a97a9d28552491c6581c6bdfd2361875ede992da49b1598d863276711bc1a2"
+        }
+      ],
+      "inputsSha256": "5171d396d3fbc7682dcb535f36e1edb44ea99e02ce1528b05a522b893e1f7406",
+      "kind": "pack",
+      "licence": "CC0",
+      "licenceApproved": true,
+      "origin": "4K CC0 Poly Haven",
+      "path": "assets_src/packs/zz_bark_debris_01",
+      "sourceArchive": {
+        "externalOrigin": "4K CC0 Poly Haven",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/packs/zz_brass_candleholders": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 1189088,
+          "path": "assets_src/packs/zz_brass_candleholders/brass_candleholders.bin",
+          "sha256": "a2f406ea19e6e606ba6b618958cb496b2c18a41fa580409512afd6e644878d51"
+        },
+        {
+          "bytes": 14865,
+          "path": "assets_src/packs/zz_brass_candleholders/brass_candleholders_4k.gltf",
+          "sha256": "e8930ee1a67654fc785f23a0ea68704d61e89265db77ec7dc85c934705a04970"
+        },
+        {
+          "bytes": 12941802,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_01_arm_4k.jpg",
+          "sha256": "51c80b3b32f026ce674c37ea92120f3b4b60ac792ca3e1c59613afb1b1c0ba5a"
+        },
+        {
+          "bytes": 12910583,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_01_diff_4k.jpg",
+          "sha256": "9bf419aae7e1c369cb0d19dfb952d24d1c9743e84ebfaeb9ab176a1f4e26058b"
+        },
+        {
+          "bytes": 8080340,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_01_nor_gl_4k.jpg",
+          "sha256": "58ea5021c5b173833a17fb617030ef78981cf649147d63e3a22a8aff279e7c6c"
+        },
+        {
+          "bytes": 11355815,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_02_arm_4k.jpg",
+          "sha256": "6803a2c9edc87b17a30464e7f324b4811f9d89ab1b6c7599ddff092f47a305b7"
+        },
+        {
+          "bytes": 12806329,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_02_diff_4k.jpg",
+          "sha256": "63eb60fd95b5a78663833502fccb3ba9b70ba113fb7d8a4019cbf06aa1fd2f35"
+        },
+        {
+          "bytes": 8589974,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_02_nor_gl_4k.jpg",
+          "sha256": "e838496aa20cb6bd026103f9aad7859221f723e40eed8756b6a25d2e444bebe1"
+        },
+        {
+          "bytes": 13458925,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_03_arm_4k.jpg",
+          "sha256": "7478065dd8651afdb555affb31cc2328fc5279562e4207d29a7c28fd5124466f"
+        },
+        {
+          "bytes": 13202235,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_03_diff_4k.jpg",
+          "sha256": "3d176d664fa0f7638b9fab2650c3e4e064034e5e3cc947560b3cf7a9202cb5b6"
+        },
+        {
+          "bytes": 10521653,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_03_nor_gl_4k.jpg",
+          "sha256": "3ad71dde7118aa94cc250bd1346be228189a93e903365a738b78d3231bdb1666"
+        },
+        {
+          "bytes": 3967304,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_candles_arm_4k.jpg",
+          "sha256": "806457b9766f40fe81183a4a3a3fccd31ba906120fe44bfbed052950b40b99ec"
+        },
+        {
+          "bytes": 3545939,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_candles_diff_4k.jpg",
+          "sha256": "bd96960a1f762359a2c5aad62d3746679ac7c62bfeba1a81dcb118fd6b197593"
+        },
+        {
+          "bytes": 1380665,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_candles_nor_gl_4k.jpg",
+          "sha256": "98fdabaeb207c2cfb71f4e95fb9c2d41132f00e189ed9b96e6253d13601a0653"
+        },
+        {
+          "bytes": 1139007,
+          "path": "assets_src/packs/zz_brass_candleholders/textures/brass_candleholders_flame_diff_4k.jpg",
+          "sha256": "3388bc473af5db0662b35df8d4fe255a0b04443332d24037465ebbdaf49138e1"
+        },
+        {
+          "bytes": 335,
+          "path": "assets_src/packs/zz_brass_candleholders/zz_brass_candleholders.meta.json",
+          "sha256": "37719622eaefb85ca657868e4326f6d34a52abdd37c6b2c4366ecdd84b131bd0"
+        }
+      ],
+      "inputsSha256": "65f44687171bc3075048be5c43ddc9085e365254c5cbff97ed66f44c6bede3a4",
+      "kind": "pack",
+      "licence": "CC0",
+      "licenceApproved": true,
+      "origin": "4K CC0 Poly Haven",
+      "path": "assets_src/packs/zz_brass_candleholders",
+      "sourceArchive": {
+        "externalOrigin": "4K CC0 Poly Haven",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/packs/zz_brass_goblets": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 261728,
+          "path": "assets_src/packs/zz_brass_goblets/brass_goblets.bin",
+          "sha256": "a9f5a889632e96a78cf2491b28a9947eff05a7d0507329d20a757dfab1a3c7cd"
+        },
+        {
+          "bytes": 7782,
+          "path": "assets_src/packs/zz_brass_goblets/brass_goblets_4k.gltf",
+          "sha256": "4b38c1c042cacbf0e2abf1f67ec69ed7466377ef6275bf42aa4282dd8cce7175"
+        },
+        {
+          "bytes": 11221377,
+          "path": "assets_src/packs/zz_brass_goblets/textures/brass_goblet_01_arm_4k.jpg",
+          "sha256": "4e0ac72ae321d307f9f802fc676c08ce60aba18fc805f3ae2a8c5d3b183c02c3"
+        },
+        {
+          "bytes": 9505877,
+          "path": "assets_src/packs/zz_brass_goblets/textures/brass_goblet_01_diff_4k.jpg",
+          "sha256": "7d425da6b3f066970965b4f1baf02f407c3074a5aaf4b622fc9a81168a5caac1"
+        },
+        {
+          "bytes": 5496557,
+          "path": "assets_src/packs/zz_brass_goblets/textures/brass_goblet_01_nor_gl_4k.jpg",
+          "sha256": "637efd61d739d2e4e12392afae9311e1bdd69025608dcb3f569ce281256b9b2a"
+        },
+        {
+          "bytes": 9291715,
+          "path": "assets_src/packs/zz_brass_goblets/textures/brass_goblet_02_arm_4k.jpg",
+          "sha256": "8de3096173cb3a7ec49b29c998cecf8d3afbe05cf6a1a5224be0aeac33fdae53"
+        },
+        {
+          "bytes": 8997671,
+          "path": "assets_src/packs/zz_brass_goblets/textures/brass_goblet_02_diff_4k.jpg",
+          "sha256": "872a9f5d530f2f2ef133c390d3cd6fb28d77bace4ddfef5fb8aa73a34b6fc211"
+        },
+        {
+          "bytes": 4519755,
+          "path": "assets_src/packs/zz_brass_goblets/textures/brass_goblet_02_nor_gl_4k.jpg",
+          "sha256": "a3e7943728e941e22a963fccc506e084f601f283b12aeee86b09871a65d3f9e9"
+        },
+        {
+          "bytes": 4800982,
+          "path": "assets_src/packs/zz_brass_goblets/textures/brass_goblet_03_arm_4k.jpg",
+          "sha256": "f9b335d1c1424cf5acbd076c32d7edce06cf560d9cb6f607cf8e3d1ee668331b"
+        },
+        {
+          "bytes": 9365114,
+          "path": "assets_src/packs/zz_brass_goblets/textures/brass_goblet_03_diff_4k.jpg",
+          "sha256": "16931ba4213a86cf569f4df1a2daf298e1a8f374e78933f4202ccd846f4b681f"
+        },
+        {
+          "bytes": 3747827,
+          "path": "assets_src/packs/zz_brass_goblets/textures/brass_goblet_03_nor_gl_4k.jpg",
+          "sha256": "fabfa5026990333b74da3e1534cef1e9a7f60dc8d34036e80b65f1e899b97ceb"
+        },
+        {
+          "bytes": 335,
+          "path": "assets_src/packs/zz_brass_goblets/zz_brass_goblets.meta.json",
+          "sha256": "37719622eaefb85ca657868e4326f6d34a52abdd37c6b2c4366ecdd84b131bd0"
+        }
+      ],
+      "inputsSha256": "06c30f2c1f0c41ab10a9e11e21fb3faab3f9c8aa5e9da761bfd233c2be03b59b",
+      "kind": "pack",
+      "licence": "CC0",
+      "licenceApproved": true,
+      "origin": "4K CC0 Poly Haven",
+      "path": "assets_src/packs/zz_brass_goblets",
+      "sourceArchive": {
+        "externalOrigin": "4K CC0 Poly Haven",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/packs/zz_dandelion_01": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 23322848,
+          "path": "assets_src/packs/zz_dandelion_01/zz_dandelion_01.glb",
+          "sha256": "6653f0b1a553199d19fc302858064a597a84e814b5a764eacd83036ad3ded842"
+        },
+        {
+          "bytes": 335,
+          "path": "assets_src/packs/zz_dandelion_01/zz_dandelion_01.meta.json",
+          "sha256": "62eb86729ba3e95b3d8fde74b8bc2a9283f640c88a635f985f383bb29614c0b2"
+        }
+      ],
+      "inputsSha256": "aeb787a37e55b1b98d4d4017ff9b923e1f2b0283a41ba594024db3d105061242",
+      "kind": "pack",
+      "licence": "CC0",
+      "licenceApproved": true,
+      "origin": "Poly Haven blend -> GLB (flora import)",
+      "path": "assets_src/packs/zz_dandelion_01",
+      "sourceArchive": {
+        "externalOrigin": "Poly Haven blend -> GLB (flora import)",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/packs/zz_grass_bermuda_01": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 19746908,
+          "path": "assets_src/packs/zz_grass_bermuda_01/zz_grass_bermuda_01.glb",
+          "sha256": "2819f3b63d69d8ad238a585fbc592a258c184296655080f657cddf9770af6378"
+        },
+        {
+          "bytes": 335,
+          "path": "assets_src/packs/zz_grass_bermuda_01/zz_grass_bermuda_01.meta.json",
+          "sha256": "62eb86729ba3e95b3d8fde74b8bc2a9283f640c88a635f985f383bb29614c0b2"
+        }
+      ],
+      "inputsSha256": "9a3065192c543f737cecd4a6b8a45040865ad28dd938e0fb88551836f7c73d1d",
+      "kind": "pack",
+      "licence": "CC0",
+      "licenceApproved": true,
+      "origin": "Poly Haven blend -> GLB (flora import)",
+      "path": "assets_src/packs/zz_grass_bermuda_01",
+      "sourceArchive": {
+        "externalOrigin": "Poly Haven blend -> GLB (flora import)",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/packs/zz_grass_medium_01": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 33228120,
+          "path": "assets_src/packs/zz_grass_medium_01/zz_grass_medium_01.glb",
+          "sha256": "5f946e3d48bd8ead73bcc27eab1b18fa561a3ecc7ad67ebb315372b07ce3d776"
+        },
+        {
+          "bytes": 335,
+          "path": "assets_src/packs/zz_grass_medium_01/zz_grass_medium_01.meta.json",
+          "sha256": "62eb86729ba3e95b3d8fde74b8bc2a9283f640c88a635f985f383bb29614c0b2"
+        }
+      ],
+      "inputsSha256": "85ff0867228340744becddc134c47cfbffeec3ca1a7d71df87e64e54e614a757",
+      "kind": "pack",
+      "licence": "CC0",
+      "licenceApproved": true,
+      "origin": "Poly Haven blend -> GLB (flora import)",
+      "path": "assets_src/packs/zz_grass_medium_01",
+      "sourceArchive": {
+        "externalOrigin": "Poly Haven blend -> GLB (flora import)",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/packs/zz_rock_moss_set_01": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 19530092,
+          "path": "assets_src/packs/zz_rock_moss_set_01/zz_rock_moss_set_01.glb",
+          "sha256": "8ff16968da5d11a2eca80ed305418c7c047ddc6b146053d423d5003c92912bf1"
+        },
+        {
+          "bytes": 336,
+          "path": "assets_src/packs/zz_rock_moss_set_01/zz_rock_moss_set_01.meta.json",
+          "sha256": "99d32e1030f51d339e188354c52f15f6b05f3700f5cad740d3a37b2ef99244e5"
+        }
+      ],
+      "inputsSha256": "d80c3442d6cb27b6880ed8e15b7b367c6bf4e402a97cf9a772b979251477d900",
+      "kind": "pack",
+      "licence": "CC0",
+      "licenceApproved": true,
+      "origin": "Poly Haven blend -> GLB (flora import)",
+      "path": "assets_src/packs/zz_rock_moss_set_01",
+      "sourceArchive": {
+        "externalOrigin": "Poly Haven blend -> GLB (flora import)",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/packs/zz_rock_moss_set_02": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 23860028,
+          "path": "assets_src/packs/zz_rock_moss_set_02/zz_rock_moss_set_02.glb",
+          "sha256": "f4d99ada1c00619c153bd94d0f067fb35ab124749e73833e146d3c379a15a91a"
+        },
+        {
+          "bytes": 336,
+          "path": "assets_src/packs/zz_rock_moss_set_02/zz_rock_moss_set_02.meta.json",
+          "sha256": "99d32e1030f51d339e188354c52f15f6b05f3700f5cad740d3a37b2ef99244e5"
+        }
+      ],
+      "inputsSha256": "a32d6b3aec988941d6c143ebb2fb0470249dd239d55c5ad109caf48befdb8b6e",
+      "kind": "pack",
+      "licence": "CC0",
+      "licenceApproved": true,
+      "origin": "Poly Haven blend -> GLB (flora import)",
+      "path": "assets_src/packs/zz_rock_moss_set_02",
+      "sourceArchive": {
+        "externalOrigin": "Poly Haven blend -> GLB (flora import)",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/packs/zz_wooden_bowl_01": {
+      "cook": {
+        "params": "cook_glb",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 8755222,
+          "path": "assets_src/packs/zz_wooden_bowl_01/textures/wooden_bowl_01_arm_4k.jpg",
+          "sha256": "f8fe97572146022727e72bdf81ddf360973723d75681a7579ea0d13a6f5c57e5"
+        },
+        {
+          "bytes": 6632473,
+          "path": "assets_src/packs/zz_wooden_bowl_01/textures/wooden_bowl_01_diff_4k.jpg",
+          "sha256": "118d429177d1804835904cc8821c5d7e1b73b8284272c4198f1752d2c785f56d"
+        },
+        {
+          "bytes": 10210628,
+          "path": "assets_src/packs/zz_wooden_bowl_01/textures/wooden_bowl_01_nor_gl_4k.jpg",
+          "sha256": "580bc64ecd3a3688f6dade4f67bd87e71b006dfcfd499d99b9ad958c8b1a7474"
+        },
+        {
+          "bytes": 321052,
+          "path": "assets_src/packs/zz_wooden_bowl_01/wooden_bowl_01.bin",
+          "sha256": "2659e19ea140aed29edca6761b6ee117e0a488ac14cd32c30fd0f1116f645761"
+        },
+        {
+          "bytes": 2811,
+          "path": "assets_src/packs/zz_wooden_bowl_01/wooden_bowl_01_4k.gltf",
+          "sha256": "4abfd5a75085d5b2f8d70eea04b2495059346004a35e96f8a8f299bdc3c684aa"
+        },
+        {
+          "bytes": 335,
+          "path": "assets_src/packs/zz_wooden_bowl_01/zz_wooden_bowl_01.meta.json",
+          "sha256": "37719622eaefb85ca657868e4326f6d34a52abdd37c6b2c4366ecdd84b131bd0"
+        }
+      ],
+      "inputsSha256": "72aa1d8cd4c1574119b4bfad268fe32795355105630feefecc4e540543d0fa4c",
+      "kind": "pack",
+      "licence": "CC0",
+      "licenceApproved": true,
+      "origin": "4K CC0 Poly Haven",
+      "path": "assets_src/packs/zz_wooden_bowl_01",
+      "sourceArchive": {
+        "externalOrigin": "4K CC0 Poly Haven",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/aerial_grass_rock": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 6409335,
+          "path": "assets_src/textures/aerial_grass_rock/albedo.jpg",
+          "sha256": "ee0bef7974fda0ea8509a11f34c47acffb27e65cec5d43034c7c7965930fe51c"
+        },
+        {
+          "bytes": 8866171,
+          "path": "assets_src/textures/aerial_grass_rock/normal.jpg",
+          "sha256": "b423f1d4602ff996291caf0407de15ac35a10a189df78f277deea864e2908783"
+        },
+        {
+          "bytes": 4794750,
+          "path": "assets_src/textures/aerial_grass_rock/roughness.jpg",
+          "sha256": "b49c92bb84ab70d47835135ae81db30b4ae8c60bacd3ff213b01598c057dd9a1"
+        },
+        {
+          "bytes": 2816,
+          "path": "assets_src/textures/aerial_grass_rock/swatch.jpg",
+          "sha256": "ec3597d79ca0b9994eda1a1be7a9d2c17d6191296b1c33c6785695f4f28f6823"
+        }
+      ],
+      "inputsSha256": "f4ef64f7e476b97a85539215aada92e85b66b424416fa3f991a2f90d460e4b12",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/aerial_grass_rock",
+      "path": "assets_src/textures/aerial_grass_rock",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/aerial_grass_rock",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/aged_oak": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 12841895,
+          "path": "assets_src/textures/aged_oak/albedo.jpg",
+          "sha256": "059b04f3ba671d3b7ca45d6782b6590b3eef09342298d5f0d194bfdf74f02da8"
+        },
+        {
+          "bytes": 7496725,
+          "path": "assets_src/textures/aged_oak/ao.jpg",
+          "sha256": "1173dbc600f2025147845f84f600910960e443860559648c2115bebc0d14b3eb"
+        },
+        {
+          "bytes": 2760942,
+          "path": "assets_src/textures/aged_oak/height.jpg",
+          "sha256": "53a236fcafe9d0e2b2a3c7495f2db11d7f5b88b4524e418a0ac7df5329ebfc05"
+        },
+        {
+          "bytes": 10653640,
+          "path": "assets_src/textures/aged_oak/normal.jpg",
+          "sha256": "cb0cb73e57cf1d2641c524c70270b614eb8f547daa066a48d173ed8da017b534"
+        },
+        {
+          "bytes": 10216954,
+          "path": "assets_src/textures/aged_oak/roughness.jpg",
+          "sha256": "32a25d341aad45acf69dc350e9a1988f3bc13d4343b4af51f7562542ef7dfa42"
+        },
+        {
+          "bytes": 2245,
+          "path": "assets_src/textures/aged_oak/swatch.jpg",
+          "sha256": "b5e746f0646d58f8eda223ed1fcd692647f33650ecf023312f6faea0bddefe99"
+        }
+      ],
+      "inputsSha256": "23104c1ff8eb5d6b1fb88d4711ef1f0cf4615bb979630b54be6306df5caccc44",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/old_wood_floor",
+      "path": "assets_src/textures/aged_oak",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/old_wood_floor",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/ashlar_stone": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 8666961,
+          "path": "assets_src/textures/ashlar_stone/albedo.jpg",
+          "sha256": "8bf89f73cbc496c16abc331865393824bc82110764ed4f29cbbd82668e4004ec"
+        },
+        {
+          "bytes": 6974989,
+          "path": "assets_src/textures/ashlar_stone/ao.jpg",
+          "sha256": "828630b9f4cfe7b27a9d92bbb214d02998d38c4070ce48d7b675a9ef08596a76"
+        },
+        {
+          "bytes": 1571791,
+          "path": "assets_src/textures/ashlar_stone/height.jpg",
+          "sha256": "52c02435dfa9eb8e01071d0d30d74d65d1a5012f63aa569a4e858e77688ab4c4"
+        },
+        {
+          "bytes": 15800227,
+          "path": "assets_src/textures/ashlar_stone/normal.jpg",
+          "sha256": "75e8e524a70afe06264f40a7bf5ddc492d0847287073eb377e2e969fa37478f7"
+        },
+        {
+          "bytes": 7384170,
+          "path": "assets_src/textures/ashlar_stone/roughness.jpg",
+          "sha256": "22aad3331a57cc7d069de5c3af8b6128390fdf140754123309c7fddfa2ce0423"
+        },
+        {
+          "bytes": 4848,
+          "path": "assets_src/textures/ashlar_stone/swatch.jpg",
+          "sha256": "e693ba29008d8b75f728a5112b5ab35bb937360cb90927e37998e18cffa13470"
+        }
+      ],
+      "inputsSha256": "d3b23ca5bf536f34ec3834aa8f217190e15cda10c22a2d0a58dc9681c46defd7",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/castle_wall_slates",
+      "path": "assets_src/textures/ashlar_stone",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/castle_wall_slates",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/brown_mud_03": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 6537861,
+          "path": "assets_src/textures/brown_mud_03/albedo.jpg",
+          "sha256": "0c8c8892adcb5e0994b313dbf684233e1cccca441760daae105dc47b51102498"
+        },
+        {
+          "bytes": 6417960,
+          "path": "assets_src/textures/brown_mud_03/normal.jpg",
+          "sha256": "fb885d1b8d49a6e8e8afe8d70e1921f620993579ce5b51f8d1ad8b9d037a6b2f"
+        },
+        {
+          "bytes": 3907655,
+          "path": "assets_src/textures/brown_mud_03/roughness.jpg",
+          "sha256": "ccd37ea89981944cd9c3d86bc32cbdef531b60cbc6f238df749970693f6005ab"
+        },
+        {
+          "bytes": 3516,
+          "path": "assets_src/textures/brown_mud_03/swatch.jpg",
+          "sha256": "f44af0ba1f4a63c18ab993412a5dca6e578e83e214ad720b005d03f3ec098648"
+        }
+      ],
+      "inputsSha256": "85aeae2e98678fe47d9079b6b759e8e53144a7ce33e70531505496769308c63c",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/brown_mud_03",
+      "path": "assets_src/textures/brown_mud_03",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/brown_mud_03",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/cobblestone": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 7857231,
+          "path": "assets_src/textures/cobblestone/albedo.jpg",
+          "sha256": "52f4ea8972e3737c18796a35800e09c0f7586a15bfafec06a1aab1802bb3cdf9"
+        },
+        {
+          "bytes": 4405890,
+          "path": "assets_src/textures/cobblestone/ao.jpg",
+          "sha256": "f3e71bd41ab4739d7daaabc9c1292db01f8b0b3c9e2d09e5212c16f516f5f401"
+        },
+        {
+          "bytes": 1544916,
+          "path": "assets_src/textures/cobblestone/height.jpg",
+          "sha256": "cb43d2905fce22170b99d822cc4db2966eb8a25debaa740f6ca5d557a636c555"
+        },
+        {
+          "bytes": 14731782,
+          "path": "assets_src/textures/cobblestone/normal.jpg",
+          "sha256": "f3ff2bbf2549de302a64f423d62aea7024553e0f3508aecbeef5015c0d8bb8db"
+        },
+        {
+          "bytes": 6066604,
+          "path": "assets_src/textures/cobblestone/roughness.jpg",
+          "sha256": "554b1c4b033892c9d6e41d4f6718eaaaab2de24fb6303d8840ed163d28135206"
+        },
+        {
+          "bytes": 4305,
+          "path": "assets_src/textures/cobblestone/swatch.jpg",
+          "sha256": "8ed9ffb849641adc0b1fc240329dc780bf3ea89d91fb01081d0dba7842c66d82"
+        }
+      ],
+      "inputsSha256": "29adf8581759bf9dd806911deb6ddba77a67f67cb8916b7a2831510f9db14ae5",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/cobblestone_floor_08",
+      "path": "assets_src/textures/cobblestone",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/cobblestone_floor_08",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/cobblestone_floor_04": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 6479539,
+          "path": "assets_src/textures/cobblestone_floor_04/albedo.jpg",
+          "sha256": "642f2ebccdca9fc6fcf245e8b3df39f5ffa210887d7d1eff94868744ff995534"
+        },
+        {
+          "bytes": 5602222,
+          "path": "assets_src/textures/cobblestone_floor_04/normal.jpg",
+          "sha256": "81a286cf329ae66bcd074a0ec7db8c3708bb719371bacc8bbc4e6f8438a78a86"
+        },
+        {
+          "bytes": 6007066,
+          "path": "assets_src/textures/cobblestone_floor_04/roughness.jpg",
+          "sha256": "7570751ada719e76f29c745496fd51da230d98688099e231cb5915cc4729643f"
+        },
+        {
+          "bytes": 5162,
+          "path": "assets_src/textures/cobblestone_floor_04/swatch.jpg",
+          "sha256": "8536644e86bc178eced882c5ca396f9545e29fec7c7996bb39ec4b5ecfe3ad36"
+        }
+      ],
+      "inputsSha256": "28d5709da12f3522cf2b41bdc329233130ed79d83c2f3c6c4581acf21d39fba2",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/cobblestone_floor_04",
+      "path": "assets_src/textures/cobblestone_floor_04",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/cobblestone_floor_04",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/forrest_ground_01": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 7350928,
+          "path": "assets_src/textures/forrest_ground_01/albedo.jpg",
+          "sha256": "af1f73a9e74f45b89418f17ae4471dcd521902002fcc2fd072cace151d4f2154"
+        },
+        {
+          "bytes": 10918570,
+          "path": "assets_src/textures/forrest_ground_01/normal.jpg",
+          "sha256": "e962b0798e78b6f52ff259e66009348358e390ac77cc10ef86f1c767df203585"
+        },
+        {
+          "bytes": 2661858,
+          "path": "assets_src/textures/forrest_ground_01/roughness.jpg",
+          "sha256": "efe7f12b008d2a16410ed29fc248ae9172ae5eb10964b27c92655cd02aa32fa7"
+        },
+        {
+          "bytes": 3173,
+          "path": "assets_src/textures/forrest_ground_01/swatch.jpg",
+          "sha256": "f14ef2f1c3bf60255a2d795aefab79dbd9454e957827988fd4c81e02cd77f130"
+        }
+      ],
+      "inputsSha256": "5e43021d9efe116d48a40bc4bee0e84ce3e4b5baa5f2c2e4a1bf74e69c4c78b4",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/forrest_ground_01",
+      "path": "assets_src/textures/forrest_ground_01",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/forrest_ground_01",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/mossy_cliff": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 16932614,
+          "path": "assets_src/textures/mossy_cliff/albedo.jpg",
+          "sha256": "8539134365192ee4ed0dc9973b8316fa5e78e53be643d3fda8d89e068213085b"
+        },
+        {
+          "bytes": 10006644,
+          "path": "assets_src/textures/mossy_cliff/ao.jpg",
+          "sha256": "09dba6f4e2130896d61eb48632a15b26db4edf6cef3e8b27c80c19adc690fc87"
+        },
+        {
+          "bytes": 1897650,
+          "path": "assets_src/textures/mossy_cliff/height.jpg",
+          "sha256": "5793b70e65a84f1b776fb55476c4b148173639b964a3c92fb7a62bd6da52344c"
+        },
+        {
+          "bytes": 16639355,
+          "path": "assets_src/textures/mossy_cliff/normal.jpg",
+          "sha256": "544063eaadaf5ff5f0d723b3f23753cdd1c6a7276752e81e8b90087e10fdb7a1"
+        },
+        {
+          "bytes": 12089132,
+          "path": "assets_src/textures/mossy_cliff/roughness.jpg",
+          "sha256": "d51ecd7773bbaf5cf9fad3594748ddd169d55f4ba6c75eec29494ae47f13a59d"
+        },
+        {
+          "bytes": 4309,
+          "path": "assets_src/textures/mossy_cliff/swatch.jpg",
+          "sha256": "fe001976b65c50cbee45ed2fa2dc9c3eccbad66d25344791000cbbae3675aedb"
+        }
+      ],
+      "inputsSha256": "14ee6730264829dd7e3c86704abd8eb5c4f6f1754ef5ee048bc88e9f270934b5",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/mossy_rock",
+      "path": "assets_src/textures/mossy_cliff",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/mossy_rock",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/rock_wall_06": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 6950388,
+          "path": "assets_src/textures/rock_wall_06/albedo.jpg",
+          "sha256": "0f6cad92b36adbc37728f7ff0bcbe6b9579547d73352595693e41e6c91f1f755"
+        },
+        {
+          "bytes": 7849673,
+          "path": "assets_src/textures/rock_wall_06/normal.jpg",
+          "sha256": "e097c3a37b271bcbc8deb4cdb70b476c18744a400597f4ec4592565fdb0636d3"
+        },
+        {
+          "bytes": 1541827,
+          "path": "assets_src/textures/rock_wall_06/roughness.jpg",
+          "sha256": "e6b9c1f57e53650af42443aaa5bce2c6bd925110a7f13cc0194cea9fdf828bd0"
+        },
+        {
+          "bytes": 4023,
+          "path": "assets_src/textures/rock_wall_06/swatch.jpg",
+          "sha256": "690ce7ffb32dc0a86f8ce536f35b3748d8ba909aba5666fabc49afe66b08eb95"
+        }
+      ],
+      "inputsSha256": "8632f99cbe9bb2dd19c45fbc774fdac142390d7a8985bdcaa40101e53b4a68a1",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/rock_wall_06",
+      "path": "assets_src/textures/rock_wall_06",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/rock_wall_06",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/slate_roof": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 6013502,
+          "path": "assets_src/textures/slate_roof/albedo.jpg",
+          "sha256": "34fb590275ce0e6f66cf4472577d222265957a7d56c315254df11da339555edc"
+        },
+        {
+          "bytes": 7786446,
+          "path": "assets_src/textures/slate_roof/ao.jpg",
+          "sha256": "fbbfb609ec93d50828f7fb5484e4a096522acb21d628d44595abb8491d5f4ddb"
+        },
+        {
+          "bytes": 1459525,
+          "path": "assets_src/textures/slate_roof/height.jpg",
+          "sha256": "0b40e5e7f7e7962e55c4860b1121ae051751a72cc7e42d2b00eaaccf5c87d5b7"
+        },
+        {
+          "bytes": 10639396,
+          "path": "assets_src/textures/slate_roof/normal.jpg",
+          "sha256": "a4cb7eea3c91200e4080c3682903b590133327d79b66681bb61131f3ee3c4ecd"
+        },
+        {
+          "bytes": 3659881,
+          "path": "assets_src/textures/slate_roof/roughness.jpg",
+          "sha256": "2b823c78fbb2c40fa7bb2e38eb36d32581ff14a8810c5f4849f41e115c25d543"
+        },
+        {
+          "bytes": 3775,
+          "path": "assets_src/textures/slate_roof/swatch.jpg",
+          "sha256": "60f9866ad3b10330b88197600d05c610e37913df59a8f498ecd5bc8c271d85c4"
+        }
+      ],
+      "inputsSha256": "5d0d2a379ff83500abf6f1adb48e91a8729ab53c08464331623cd56322c697ec",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/roof_slates_02",
+      "path": "assets_src/textures/slate_roof",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/roof_slates_02",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/stone_pathway": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 4551686,
+          "path": "assets_src/textures/stone_pathway/albedo.jpg",
+          "sha256": "0ea102a8b52ebb92cb60cab5d603b645f2c8c85d6057208d5545a33ab3ec777b"
+        },
+        {
+          "bytes": 3246298,
+          "path": "assets_src/textures/stone_pathway/ao.jpg",
+          "sha256": "ed468cccdd27036eff5d9cb323aaa5e712dfae6a76efccaa55c0fb1106bf843b"
+        },
+        {
+          "bytes": 6227610,
+          "path": "assets_src/textures/stone_pathway/normal.jpg",
+          "sha256": "b9b5d19af6674aece168991dec92c82b59f6ef824307162a5b8cecdf5a26598b"
+        },
+        {
+          "bytes": 2620960,
+          "path": "assets_src/textures/stone_pathway/roughness.jpg",
+          "sha256": "371d669c0cdd8d62b4f39fac8bda07a24924bd1f7316e68fbf3be962d3f0d763"
+        },
+        {
+          "bytes": 3229,
+          "path": "assets_src/textures/stone_pathway/swatch.jpg",
+          "sha256": "96f12f2954c6d36d203579dbb8afba56bdac68ab75a169df22924054709251d2"
+        }
+      ],
+      "inputsSha256": "e21a78d322b20c16ac3bda68df690f1747502dcd829b5909b36abb2072bc5fbc",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/stone_pathway",
+      "path": "assets_src/textures/stone_pathway",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/stone_pathway",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    },
+    "assets_src/textures/terrain_ground": {
+      "cook": {
+        "params": "cook_texture",
+        "tool": "tools/package_release.py",
+        "toolSha256": "5a9ae5ee465f43b43bcd47cfb59f4e8a261878d699d9445136eaa139883d71ca"
+      },
+      "inputs": [
+        {
+          "bytes": 15548852,
+          "path": "assets_src/textures/terrain_ground/albedo.jpg",
+          "sha256": "bfca3a9db391ac14750705d6903daaf09e221baa2e60e97836efb8a4d3e230a4"
+        },
+        {
+          "bytes": 12621120,
+          "path": "assets_src/textures/terrain_ground/ao.jpg",
+          "sha256": "6a4c83adff9ce66b4dd0f095ba3371e31cf161955513de5527af40a16f34bd13"
+        },
+        {
+          "bytes": 5168875,
+          "path": "assets_src/textures/terrain_ground/height.jpg",
+          "sha256": "6d7f6ecf341ffc76a2732eb010915e1235a32f8f5bca0c66150c470d8bcd11ff"
+        },
+        {
+          "bytes": 19842690,
+          "path": "assets_src/textures/terrain_ground/normal.jpg",
+          "sha256": "6404b1cc9d118a7127391a2a52274816b976a18a34bb709dc8e722fe17ccdcfd"
+        },
+        {
+          "bytes": 8153591,
+          "path": "assets_src/textures/terrain_ground/roughness.jpg",
+          "sha256": "19aa8f52643566d2f5ab7ed028a7e731da372ad3241c3590de8e2221c9db8401"
+        },
+        {
+          "bytes": 3461,
+          "path": "assets_src/textures/terrain_ground/swatch.jpg",
+          "sha256": "f4b583721d8f1cb289496c64dbe63e8d9b3378f315526b525f4dea2699cf5a08"
+        }
+      ],
+      "inputsSha256": "6aedd42d8d3299bd1fe1f360eb880b2a445bbe6e41ae7e0b727ac0d043ea9d68",
+      "kind": "textureSet",
+      "licence": "CC0-1.0",
+      "licenceApproved": true,
+      "origin": "https://polyhaven.com/a/brown_mud_leaves_01",
+      "path": "assets_src/textures/terrain_ground",
+      "sourceArchive": {
+        "externalOrigin": "https://polyhaven.com/a/brown_mud_leaves_01",
+        "externalSha256": "",
+        "note": "original download archive is not redistributed; the extracted repo source files are pinned by sha256 instead",
+        "state": "repo-files-pinned"
+      }
+    }
+  },
+  "version": 1
+}

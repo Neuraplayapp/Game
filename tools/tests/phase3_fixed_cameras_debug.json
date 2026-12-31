@@ -1,0 +1,39 @@
+{
+  "name": "phase3_fixed_cameras_debug",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 12,
+  "width": 320,
+  "height": 180,
+  "maxTexSize": 256,
+  "requireValidation": true,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "scriptHotkeys": "cameranext@3,refmode@5,cameraprev@7",
+  "extraArgs": [
+    "--scene-file", "tools/tests/wall_test.scene.json",
+    "--fixed-camera", "3",
+    "--camera-test",
+    "--reference-image", "build/tests/phase3_fixed_cameras.png",
+    "--reference-opacity", "0.85",
+    "--imgui", "on"
+  ],
+  "screenshot": "build/tests/phase3_fixed_cameras_debug.png",
+  "expect": [
+    "validation layers: ON",
+    "[camera-test] cameras=12 names=1 finite=1 distinct=1 forward=1 roundtrip=1 apply=1 -> PASS",
+    "[camera] fixed camera 3/12 'right'",
+    "[camera] fixed camera 4/12 'rear right'",
+    "[camera] fixed camera 3/12 'right' eye=",
+    "[reference] loaded build/tests/phase3_fixed_cameras.png",
+    "[reference] display texture 640x360 (source 640x360) ok=1",
+    "[reference] compare live=320x180 ref=640x360"
+  ],
+  "reject": ["failed:", "invalid fixed camera"],
+  "timeoutSeconds": 240
+}

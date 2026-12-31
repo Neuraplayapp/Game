@@ -1,0 +1,36 @@
+{
+  "name": "hc_sky",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 84,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,shot build/tests/hcsky_1_spawn.png@26,flyto -4 4.0 30 110 22@30,shot build/tests/hcsky_2_up.png@46,flyto 0 32 -60 0 35@50,shot build/tests/hcsky_3_castleup.png@66,flyto 0 26 -57.5 40 4@70,shot build/tests/hcsky_4_ne.png@82",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "[capture] wrote build/tests/hcsky_1_spawn.png",
+    "[capture] wrote build/tests/hcsky_2_up.png",
+    "[capture] wrote build/tests/hcsky_3_castleup.png",
+    "[capture] wrote build/tests/hcsky_4_ne.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 300
+}

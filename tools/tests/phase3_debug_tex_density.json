@@ -1,0 +1,31 @@
+{
+  "name": "phase3_debug_tex_density",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "1.2,2.1,1.2",
+  "look": "-2.0,1.4,-2.0",
+  "extraArgs": [
+    "--scene-file", "tools/tests/sealed_room_window.scene.json",
+    "--weather", "clear",
+    "--debug", "tex_density"
+  ],
+  "screenshot": "build/tests/phase3_debug_tex_density.png",
+  "expect": [
+    "loaded manifest tools/tests/sealed_room_window.scene.json",
+    "[debug] view=10 name=tex_density",
+    "wrote screenshot: build/tests/phase3_debug_tex_density.png"
+  ],
+  "reject": ["failed to load", "missing; skipping", "VUID"],
+  "timeoutSeconds": 300
+}

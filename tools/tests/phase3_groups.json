@@ -1,0 +1,32 @@
+{
+  "name": "phase3_groups",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 68,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,groupset@8,groupcheck@12,u@16,groupcheck@20,y@24,groupcheck@28,F6@32,F7@36,s@56,groupverify@62",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json", "--quick-save", "build/tests/phase3_groups.scene.json"],
+  "screenshot": "build/tests/phase3_groups.png",
+  "expect": [
+    "[group] 'walls' applied to 1 bodies (one undo step)",
+    "[group] selected body group='walls'",
+    "[cmd] undo kind=6",
+    "[cmd] redo kind=6",
+    "[hotkey] F6 saved manifest build/tests/phase3_groups.scene.json",
+    "[scene] loaded manifest build/tests/phase3_groups.scene.json",
+    "[group] verify group='walls' -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE"],
+  "timeoutSeconds": 180
+}

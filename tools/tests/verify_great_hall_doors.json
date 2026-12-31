@@ -1,0 +1,79 @@
+{
+  "name": "verify_great_hall_doors",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 110,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0,
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene great_hall@4,playerstatus spawn@10,playerat -12.7 0.02 -12.8 180 0@16,shot build/tests/verify_hall_doors_1_closed.png@24,walksim 0.8@30,playerstatus atdoor@32,doorstatus before@34,interact@38,doorstatus toggled@40,doorstep 1.0@42,doorstatus opened@44,walksim 1.2@48,playerstatus through@50,flyto -12.7 2.3 -9.2 0 0@56,shot build/tests/verify_hall_doors_2_open.png@66,flyto -12.7 2.5 -21.5 180 0@70,shot build/tests/verify_hall_doors_3_outside.png@80",
+  "expect": [
+    "[game] spawn great_hall",
+    "[capture] wrote build/tests/verify_hall_doors_1_closed.png",
+    "[door] count before=2",
+    "[door] body=",
+    "toggle -> opening",
+    "[door] pair body=",
+    "[capture] wrote build/tests/verify_hall_doors_2_open.png",
+    "[capture] wrote build/tests/verify_hall_doors_3_outside.png",
+    "[player] status through foot="
+  ],
+  "numeric": [
+    {
+      "label": "door_count",
+      "regex": "\\[door\\] count before=(\\d+)",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "label": "closed_open_frac",
+      "regex": "\\[door\\] status before .*open=(\\d\\.\\d\\d)",
+      "min": 0.0,
+      "max": 0.01
+    },
+    {
+      "label": "toggled_count",
+      "regex": "\\[door\\] count toggled=(\\d+)",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "label": "closed_blocked_z",
+      "regex": "\\[player\\] status atdoor foot=\\(-?\\d+\\.\\d+ -?\\d+\\.\\d+ (-?\\d+\\.\\d+)\\)",
+      "min": -16.4,
+      "max": -15.0
+    },
+    {
+      "label": "open_frac",
+      "regex": "\\[door\\] status opened .*open=(\\d\\.\\d\\d)",
+      "min": 0.98,
+      "max": 1.0
+    },
+    {
+      "label": "open_count",
+      "regex": "\\[door\\] count opened=(\\d+)",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "label": "through_z",
+      "regex": "\\[player\\] status through foot=\\(-?\\d+\\.\\d+ -?\\d+\\.\\d+ (-?\\d+\\.\\d+)\\)",
+      "min": -22.0,
+      "max": -17.3
+    }
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 360
+}

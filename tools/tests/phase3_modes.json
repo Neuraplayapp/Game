@@ -1,0 +1,36 @@
+{
+  "name": "phase3_modes",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 52,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "modebuild@4,modeterrain@8,modenature@12,modestructure@16,modelight@20,modetest@24,modebuild@28,worldregen@32,modecheck@44",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_modes.png",
+  "expect": [
+    "[command] run mode_build (Build mode) source=script",
+    "[mode] -> build tab=0 drawer=1 tool=build classFilter=0 panelMask=1 cameraKept=1 selectionKept=1 source=script",
+    "[mode] -> terrain tab=1 drawer=1 tool=terrain classFilter=0 panelMask=24 cameraKept=1 selectionKept=1 source=script",
+    "[mode] -> nature tab=0 drawer=1 tool=build classFilter=4 panelMask=24 cameraKept=1 selectionKept=1 source=script",
+    "[mode] -> structure tab=2 drawer=1 tool=build classFilter=0 panelMask=1 cameraKept=1 selectionKept=1 source=script",
+    "[mode] -> light tab=0 drawer=0 tool=build classFilter=0 panelMask=7 cameraKept=1 selectionKept=1 source=script",
+    "[mode] -> test tab=2 drawer=1 tool=pickaxe classFilter=0 panelMask=1",
+    "[mode] -> build tab=0 drawer=1 tool=build classFilter=0 panelMask=1 cameraKept=1 selectionKept=1 source=script",
+    "[command] run world_regenerate (Regenerate world) source=script",
+    "[world] regenerate (editor): map=96 m preset=valley_ridge",
+    "[mode] verify mode=build tab=0 drawer=1 tool=build classFilter=0 panelMask=1 -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 240
+}

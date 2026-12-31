@@ -1,0 +1,37 @@
+{
+  "name": "w17_world_editor_debug",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "requireValidation": true,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "imguiInventoryOpen": true
+  },
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json", "--capture-frame", "26"],
+  "scriptHotkeys": "assettabs@4,assettab 4@6,placeat zzzzzz_stairs_stone 4 0 6 90@8,placeat zzzz_ue_sm_hemlock_forest_1a 2 0 2 30@10,flycheck@12,projectsave w17 debug world@14,drawertab 3@16,projectstatus debug@18,projectdelete w17_debug_world@24,drawertab 0@26",
+  "screenshot": "build/tests/w17_world_editor_debug.png",
+  "expect": [
+    "validation layers: ON",
+    "[assets] tab -> 4 Hemlock Forest",
+    "[place] exact zzzzzz_stairs_stone at (4.000 0.000 6.000) yaw=90.00 pitch=0.00 roll=0.00 scale=1.000 -> ok source=script",
+    "[place] exact zzzz_ue_sm_hemlock_forest_1a at (2.000 0.000 2.000) yaw=30.00 pitch=0.00 roll=0.00 scale=1.000 -> ok source=script",
+    "[fly] check mode=fly camera=third tool=build hidden=1 viewmodel=0 -> PASS",
+    "[project] saved slug=w17_debug_world path=projects/worlds/w17_debug_world.scene.json",
+    "[project] deleted slug=w17_debug_world source=script"
+  ],
+  "expectRegex": [
+    "\\[assets\\] tabs=12 total=255 structures=40 buildings=12 paths=8 hemlock=55 plants=26 rocks=11 props=56 food=10 tools=6 folk=26 fx=5 keyHemlock=6 keyRoads=5 keyStairs=3 unclassified=0 sum=255 -> PASS",
+    "\\[project\\] status tag=debug active=w17_debug_world name=\"w17 debug world\" dirty=0 bodies=[0-9]+ edits=[0-9]+ hash=([0-9a-f]{16}) saved=\\1 listed=1 -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 1200
+}

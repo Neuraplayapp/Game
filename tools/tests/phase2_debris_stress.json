@@ -1,0 +1,27 @@
+{
+  "name": "phase2_debris_stress",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 20,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--debris-stress", "1000,8000", "--max-rubble", "9600", "--physics-threads", "8"],
+  "screenshot": "build/tests/phase2_debris_stress.png",
+  "expect": [
+    "JobSystemThreadPool (8 threads",
+    "[stress] debris spawned: awake=1000 asleep=8000",
+    "cap=10000"
+  ],
+  "reject": [
+    "body add failed",
+    "failed:"
+  ],
+  "timeoutSeconds": 240
+}

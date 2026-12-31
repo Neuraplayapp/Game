@@ -1,0 +1,33 @@
+{
+  "name": "showcase_scout_town",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 220,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 1024,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,shot build/tests/scout_t0_spawn.png@24,flyto 11.5 11.2 9.0 26.5 -4.5@28,shot build/tests/scout_t1_h08.png@48,flyto -8 10.8 5 -45 -5.2@52,shot build/tests/scout_t2_h03.png@72,flyto 3 13 -12 30.6 -5.8@76,shot build/tests/scout_t3_h01.png@96,flyto -6 13.2 -12.5 -35.5 -6.2@100,shot build/tests/scout_t4_h05.png@120,flyto 2 12 10 0 3@124,shot build/tests/scout_t5_street.png@144,flyto -6 4.2 27 -37 -4@148,shot build/tests/scout_t6_shelter.png@168,flyto 8 16 24 -22 -12@172,shot build/tests/scout_t7_overview.png@192",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "[capture] wrote build/tests/scout_t7_overview.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 300
+}

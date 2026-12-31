@@ -1,0 +1,39 @@
+{
+  "name": "phase3_decals",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 54,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,decalat grime 1.32 1.32 3.0 0.55 0 0.5@8,decalat scorch 2.68 1.32 3.0 0.55 30 0.8@10,decalat moss 1.45 0.70 3.0 0.55 -20 0.3@12,decalat blood 2.60 0.75 3.0 0.55 45 0@14,decalat cracks 2.00 0.70 3.0 0.50 0 0.2@16,decal puddle 0.62 15 0.6@18,decalcheck@22,F6@26,decalclear@30,F7@36,decalcheck@46",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json", "--quick-save", "build/tests/phase3_decals.scene.json"],
+  "screenshot": "build/tests/phase3_decals.png",
+  "expect": [
+    "[command] run decal_place (Place decal) source=script",
+    "[decal] placed type=grime size=0.55 yaw=0.0 wrap=0.50 owner=301 tiles=4",
+    "[decal] placed type=scorch size=0.55 yaw=30.0 wrap=0.80 owner=301 tiles=4",
+    "[decal] placed type=moss size=0.55 yaw=-20.0 wrap=0.30 owner=301 tiles=4",
+    "[decal] placed type=blood size=0.55 yaw=45.0 wrap=0.00 owner=301 tiles=4",
+    "[decal] placed type=cracks size=0.50 yaw=0.0 wrap=0.20 owner=301 tiles=4",
+    "[decal] placed type=puddle size=0.62 yaw=15.0 wrap=0.60 owner=301 tiles=4",
+    "[decal] verify mode=basic tiles=24 placements=6 completeGroups=6 attached=24 owners=1",
+    "[hotkey] F6 saved manifest build/tests/phase3_decals.scene.json",
+    "[decal] cleared 24 tile(s)",
+    "[hotkey] F7 loading manifest build/tests/phase3_decals.scene.json",
+    "[scene] loaded manifest build/tests/phase3_decals.scene.json",
+    "[decal] verify mode=basic tiles=24 placements=6 completeGroups=6 attached=24 owners=1",
+    "-> PASS"
+  ],
+  "reject": ["failed:", "ISSUE", "FAIL", "VUID-", "Validation Error"],
+  "timeoutSeconds": 300
+}

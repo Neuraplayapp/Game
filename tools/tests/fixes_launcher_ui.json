@@ -1,0 +1,26 @@
+{
+  "name": "fixes_launcher_ui",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": true,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "selectedAsset": "stone_wall",
+    "worldgenAutoPopulate": false
+  },
+  "scriptHotkeys": "menupage world@8,shot build/tests/fixes_launcher_panels.png@20",
+  "extraArgs": ["--launcher", "on"],
+  "expect": [
+    "[capture] wrote build/tests/fixes_launcher_panels.png"
+  ],
+  "reject": ["failed:", "ISSUE", "FAIL", "VUID-", "Validation Error"],
+  "timeoutSeconds": 300
+}

@@ -1,0 +1,27 @@
+{
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 768,
+  "height": 768,
+  "maxTexSize": 2048,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "name": "player_front_townsman_blacksmith",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "townsman_blacksmith",
+    "timeOfDay": 13.5
+  },
+  "eye": "-1.95,1.12,1.55",
+  "look": "-2.6,1.0,4.4",
+  "screenshot": "docs/player_models/townsman_blacksmith.png",
+  "expect": [
+    "[player] rigged avatar 'townsman_blacksmith' spawned",
+    "wrote screenshot: docs/player_models/townsman_blacksmith.png"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "tmp_idle_side",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 64,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 360,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "peasant_woman",
+    "timeOfDay": 10.0
+  },
+  "eye": "-7.2,1.35,4.4",
+  "look": "-2.6,0.95,4.4",
+  "screenshot": "build/tests/tmp_idle_side.png",
+  "expect": [
+    "wrote screenshot: build/tests/tmp_idle_side.png"
+  ]
+}

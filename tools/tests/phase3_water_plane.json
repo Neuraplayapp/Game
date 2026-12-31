@@ -1,0 +1,30 @@
+{
+  "name": "phase3_water_plane",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 56,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,4,8",
+  "look": "2,0.2,3",
+  "scriptHotkeys": "waterplane@8,F6@12,F7@16,watercheck@50",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json", "--quick-save", "build/tests/phase3_water_plane.scene.json"],
+  "screenshot": "build/tests/phase3_water_plane.png",
+  "expect": [
+    "[command] run place_water_plane (Place water plane) source=script",
+    "[water] placed plane id=",
+    "[hotkey] F6 saved manifest build/tests/phase3_water_plane.scene.json",
+    "loaded manifest build/tests/phase3_water_plane.scene.json",
+    "[water] verify planes=1 -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE"],
+  "timeoutSeconds": 180
+}

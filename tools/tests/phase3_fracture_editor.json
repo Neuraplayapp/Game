@@ -1,0 +1,41 @@
+{
+  "name": "phase3_fracture_editor",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 78,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 1
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,fracset 1 1.6 77@8,fracpreview@12,fracrecook@16,fraccell 0 1@18,fraccell 1 2@20,fraccell 2 3@22,fracboxes@24,fracboxcheck@28,fracboxclear@30,fraccheck@34,F6@38,F7@46,s@54,fraccheck@58,k@66",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json", "--quick-save", "build/tests/phase3_fracture_editor.scene.json"],
+  "screenshot": "build/tests/phase3_fracture_editor.png",
+  "expect": [
+    "[command] run fracture_preview (Preview fracture chunks) source=script",
+    "[fracture-editor] preview body 0",
+    "[command] run fracture_recook (Recook fracture) source=script",
+    "[fracture-editor] recook body 0",
+    "[fracture-editor] paint body 0 cell 0 -> strong (locked=0 strong=1 dense=0)",
+    "[fracture-editor] paint body 0 cell 1 -> locked (locked=1 strong=1 dense=0)",
+    "[fracture-editor] paint body 0 cell 2 -> dense (locked=1 strong=1 dense=1)",
+    "[fracture-editor] boxes on body 0: 61 preview chunks (grid 5x12x1, source hidden)",
+    "[fracture-editor] boxes verify ghosts=61 -> PASS",
+    "[fracture-editor] boxes off: 61 preview chunks cleared",
+    "[fracture-editor] verify profile=ashlar_block density=1.60 seed=77 grid=5x12x1 pieces=61 locked=1 strong=1 dense=1 -> PASS",
+    "-> PASS",
+    "[hotkey] F6 saved manifest build/tests/phase3_fracture_editor.scene.json",
+    "loaded manifest build/tests/phase3_fracture_editor.scene.json",
+    "[fracture] stone_wall -> 61 chunks (grid 5x12x1, inside 60, locked 1, strong 1, dense 1) profile=ashlar_block mat=4 density=1.60 seed=77"
+  ],
+  "reject": ["failed:", "ISSUE", "FAIL"],
+  "timeoutSeconds": 240
+}

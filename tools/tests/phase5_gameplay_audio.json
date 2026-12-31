@@ -1,0 +1,33 @@
+{
+  "name": "phase5_gameplay_audio",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 1
+  },
+  "eye": "-1,1.5,0",
+  "look": "-4,1.5,0",
+  "scriptHotkeys": "k@5",
+  "extraArgs": ["--scene-file", "tools/tests/phase5_gameplay_audio.scene.json"],
+  "screenshot": "build/tests/phase5_gameplay_audio.png",
+  "expect": [
+    "stone_wall -> ",
+    "profile=ashlar_block",
+    "[pickaxe] broke body",
+    "[audio] pair tool=iron target=stone weight=heavy",
+    "[audio] at material=4 bank=stone",
+    "[audio] acoustic break at (-4.00 1.50 0.00)",
+    "changes=1"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE"],
+  "timeoutSeconds": 180
+}

@@ -1,0 +1,31 @@
+{
+  "name": "tmp_doorcheck",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 70,
+  "width": 960,
+  "height": 540,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,playerat 6.2 12.05 -32.6 180 0@12,playerstatus near@20,interact@24,doorstatus after@32,shot build/tests/tmp_door_open.png@36,interact@44,doorstatus closed@52",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[capture] wrote build/tests/tmp_door_open.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 240
+}

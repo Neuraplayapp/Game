@@ -1,0 +1,43 @@
+{
+  "name": "phase7_local_destruction",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 130,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 4
+  },
+  "eye": "-13,3.2,4.5",
+  "look": "-4,2.0,0.0",
+  "scriptHotkeys": "k@8,k@14,k@20,k@26,k@32,k@38,destructiontest@55,ball@80",
+  "extraArgs": ["--scene-file", "projects/templates/gothic_cathedral.scene.json"],
+  "screenshot": "build/tests/phase7_local_destruction.png",
+  "expect": [
+    "[destruction] bond graphs:",
+    "[pickaxe] hit body",
+    "structured radius=",
+    "[impact] applyImpactDamage entity=",
+    "bonds: damaged=",
+    "[destruction-pure]",
+    "-> PASS",
+    "[destruction] detach entity=",
+    "dir=hitNormal ignoreGroup=",
+    "[destruction-test]",
+    "impulseMax=",
+    "radialMax=0.000 -> PASS",
+    "[destruction] collision ignore released",
+    "[ball] spawned",
+    "ccd=1",
+    "[ball] impact body=",
+    "-> applyImpactDamage"
+  ],
+  "reject": ["failed:", "VUID", "Validation Error", "-> FAIL"],
+  "timeoutSeconds": 240
+}

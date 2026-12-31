@@ -1,0 +1,33 @@
+{
+  "name": "panel_check",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 36,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0,
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene pier_shore@4,shot build/tests/panel_check.png@16",
+  "expect": [
+    "[capture] wrote build/tests/panel_check.png"
+  ],
+  "extraArgs": [
+    "--imgui",
+    "on",
+    "--imgui-open",
+    "on"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 240
+}

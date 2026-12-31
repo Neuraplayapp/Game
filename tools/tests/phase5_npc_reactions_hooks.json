@@ -1,0 +1,29 @@
+{
+  "name": "phase5_npc_reactions_hooks",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "npcReactions": true
+  },
+  "eye": "-3,2.5,5",
+  "look": "-5,1,2.8",
+  "scriptHotkeys": "ignite@8",
+  "screenshot": "build/tests/phase5_npc_reactions_hooks.png",
+  "expect": [
+    "[npc-react] stimulus fire at",
+    "affected=1",
+    "[npc-react] line agent=1 mood=flee \"Fire! Get out!\"",
+    "[npc-react] agent=1 mood=flee move ->"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 180
+}

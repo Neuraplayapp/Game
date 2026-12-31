@@ -1,0 +1,26 @@
+{
+  "name": "tmp_gothic_front",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0,
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene gothic_library@4,playerat -2.4 0.02 24 180 6@8,shot build/tests/tmp_gf_1_axis.png@16,playerat 7 0.02 23 225 4@20,shot build/tests/tmp_gf_2_angle.png@28,playerat -2.4 0.02 17.5 180 2@32,shot build/tests/tmp_gf_3_close.png@40",
+  "extraArgs": ["--imgui", "off"],
+  "expect": [
+    "[game] spawn gothic_library",
+    "[capture] wrote build/tests/tmp_gf_1_axis.png",
+    "[capture] wrote build/tests/tmp_gf_2_angle.png",
+    "[capture] wrote build/tests/tmp_gf_3_close.png"
+  ],
+  "reject": ["FAIL", "VUID-", "Validation Error", "unknown script token"],
+  "timeoutSeconds": 240
+}

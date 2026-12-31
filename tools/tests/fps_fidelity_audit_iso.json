@@ -1,0 +1,37 @@
+{
+  "name": "fps_fidelity_audit_iso",
+  "engine": "build/fps_audit_release/vk_triangle_iso.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--quality", "high",
+    "--bloom", "on",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6"
+  ],
+  "screenshot": "build/tests/fps_fidelity_audit_iso.png",
+  "expect": [
+    "[meshlet] GPU profile over 48 frames",
+    "reblur ",
+    "sigma ",
+    "wrote screenshot: build/tests/fps_fidelity_audit_iso.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 400
+}

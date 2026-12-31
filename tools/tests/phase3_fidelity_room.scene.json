@@ -1,0 +1,101 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [
+    4,
+    3,
+    4
+  ],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "flat",
+  "csgOps": [],
+  "instances": [
+    {
+      "id": "7201",
+      "assetId": 3002,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0.0,
+        1.5,
+        -1.2,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1
+    },
+    {
+      "id": "7202",
+      "assetId": 3101,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1.5,
+        3.0,
+        2.0,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "lightType": 0,
+      "lightLumens": 800.0,
+      "lightKelvin": 5500.0,
+      "lightRadius": 12.0,
+      "lightConeDeg": 45.0,
+      "lightFlicker": 0.0,
+      "lightCastShadow": false
+    },
+    {
+      "id": "7203",
+      "assetId": 3101,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1.5,
+        3.0,
+        2.0,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "lightType": 0,
+      "lightLumens": 800.0,
+      "lightKelvin": 5500.0,
+      "lightRadius": 12.0,
+      "lightConeDeg": 45.0,
+      "lightFlicker": 0.0,
+      "lightCastShadow": false
+    }
+  ]
+}

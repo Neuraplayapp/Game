@@ -1,0 +1,29 @@
+{
+  "name": "w17_hemlock_tab",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "imguiInventoryOpen": true
+  },
+  "scriptHotkeys": "assettab 4@4,assettabs@14",
+  "screenshot": "build/tests/w17_hemlock_tab.png",
+  "expect": [
+    "[assets] tab -> 4 Hemlock Forest",
+    "hemlock_forest_1a"
+  ],
+  "expectRegex": [
+    "\\[assets\\] tabs=12 total=225 .* hemlock=55 .* keyHemlock=6 keyRoads=5 keyStairs=3 unclassified=0 sum=225 -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 300
+}

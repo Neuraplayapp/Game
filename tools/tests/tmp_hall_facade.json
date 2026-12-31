@@ -1,0 +1,31 @@
+{
+  "name": "tmp_hall_facade",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene great_hall@4,flyto -12.7 6.0 -34.0 180 -4@12,shot build/tests/tmp_hall_facade.png@24",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[capture] wrote build/tests/tmp_hall_facade.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 240
+}

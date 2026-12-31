@@ -1,0 +1,38 @@
+{
+  "name": "hc_hall_door",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 110,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,playerat 0 21.6 -66.9 180 0@10,playerstatus approach@18,shot build/tests/hc_hall_door_approach.png@28,doorstatus before@32,interact@36,doorstep 1.0@40,doorstatus hall_open@44,shot build/tests/hc_hall_door_open.png@52,walksim 1.2@56,playerstatus inside@64,shot build/tests/hc_hall_inside.png@78",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "asset=zzzz_mh_door_l",
+    "[player] at (0.00 21.60 -66.90) yaw=180.0 pitch=0.0",
+    "[capture] wrote build/tests/hc_hall_door_approach.png",
+    "[capture] wrote build/tests/hc_hall_door_open.png",
+    "[capture] wrote build/tests/hc_hall_inside.png"
+  ],
+  "reject": [
+    "FAIL",
+    "ISSUE",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 300
+}

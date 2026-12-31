@@ -1,0 +1,33 @@
+{
+  "name": "phase3_lights",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "selectedAsset": "editor_light_spot",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,2.5,8",
+  "look": "2,0,4",
+  "scriptHotkeys": "b@6,selectlastlight@10,lightfire@14,lightcheck@20,lightspot@24,lightcheck@30,lightcandle@34,lightcheck@40",
+  "screenshot": "build/tests/phase3_lights.png",
+  "expect": [
+    "[editor] light assets: editor_light_warm=3101 editor_light_cool=3102 editor_light_spot=3104 editor_light_fire=3105",
+    "placed editor_light_spot at (2.00 0.21 4.00)",
+    "[lights] set body=",
+    "type=fire lumens=250 candela=19.89 kelvin=1900 radius=9.0 cone=45 flicker=0.35 shadow=1",
+    "type=fire lumens=250 candela=19.89 kelvin=1900 radius=9.0 cone=45 flicker=0.35 shadow=1 active=",
+    "-> PASS",
+    "type=spot lumens=600 candela=47.75 kelvin=4200 radius=12.0 cone=32 flicker=0.00 shadow=1",
+    "type=point lumens=12 candela=0.95 kelvin=1850 radius=7.0 cone=35 flicker=0.05 shadow=1"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 240
+}

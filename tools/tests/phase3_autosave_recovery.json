@@ -1,0 +1,25 @@
+{
+  "name": "phase3_autosave_recovery",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 8,
+  "width": 320,
+  "height": 180,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--autosave-auto-recover", "on"],
+  "screenshot": "build/tests/phase3_autosave_recovery.png",
+  "expect": [
+    "[autosave] recovery candidate build/autosave/autosave_0.scene.json",
+    "[autosave] auto-recover: loading build/autosave/autosave_0.scene.json",
+    "[scene] loaded manifest build/autosave/autosave_0.scene.json",
+    "hash=fa51ad04f139787d"
+  ],
+  "reject": ["failed:"],
+  "timeoutSeconds": 120
+}

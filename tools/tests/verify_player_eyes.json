@@ -1,0 +1,35 @@
+{
+  "name": "verify_player_eyes",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 640,
+  "maxTexSize": 1024,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "viking_warrior",
+    "timeOfDay": 13.5
+  },
+  "eye": "-2.6,1.84,4.18",
+  "look": "-2.6,1.84,4.4",
+  "screenshot": "build/tests/verify_player_eyes.png",
+  "expect": [
+    "[player] rigged avatar 'viking_warrior' spawned",
+    "[scene] material 4 'Human.eyes':",
+    "[model] loaded assets_src/rigged\\viking_warrior\\viking_warrior.glb",
+    "wrote screenshot: build/tests/verify_player_eyes.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 360
+}

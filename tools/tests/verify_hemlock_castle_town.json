@@ -1,0 +1,84 @@
+{
+  "name": "verify_hemlock_castle_town",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 270,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,playerstatus spawn@10,shot build/tests/verify_hemlock_castle_town_1_reference.png@20,walksim 2.0@26,playerstatus shore@30,walksim 3.0@34,shot build/tests/verify_hemlock_castle_town_2_river.png@46,playerat -4 2.9 -8 180 0@50,playerstatus street@58,shot build/tests/verify_hemlock_castle_town_4_street.png@66,playerat 4.5 12.5 -47 180 20@70,playerstatus hilltop@74,flyto 0 31 -42 0 -5@78,shot build/tests/verify_hemlock_castle_town_3_forecourt.png@94,flyto 18 40 -10 -23 -24@98,shot build/tests/verify_hemlock_castle_town_5_aerial.png@116,flyto -22 40 -6 24 -24@120,shot build/tests/verify_hemlock_castle_town_6_left.png@138,flyto 0 25 -47 0 -10@142,shot build/tests/verify_hemlock_castle_town_7_castle_gate.png@158,flyto -8 29.5 -43 -34 -9@162,shot build/tests/verify_hemlock_castle_town_8_castle_tower_left.png@178,flyto 0 36 -43 0 -14@182,shot build/tests/verify_hemlock_castle_town_9_castle_keep.png@198,flyto 10 29.5 -43 29 -9@202,shot build/tests/verify_hemlock_castle_town_10_castle_tower_right.png@218,flyto 22 36 -42 -18 -11@222,shot build/tests/verify_hemlock_castle_town_11_castle_34.png@238,flyto 0 34 -51 0 -16@242,shot build/tests/verify_hemlock_castle_town_12_castle_courtyard.png@258",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town: source=projects/templates/hemlock_castle_town.scene.json foot=(-4.00 1.25 35.50) yaw=180.0",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_1_reference.png",
+    "[player] status spawn foot=",
+    "[player] status shore foot=",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_2_river.png",
+    "[player] status hilltop foot=",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_3_forecourt.png",
+    "[player] status street foot=",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_4_street.png",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_5_aerial.png",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_6_left.png",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_7_castle_gate.png",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_8_castle_tower_left.png",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_9_castle_keep.png",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_10_castle_tower_right.png",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_11_castle_34.png",
+    "[capture] wrote build/tests/verify_hemlock_castle_town_12_castle_courtyard.png",
+    "[asset] model zzzz_castle_keep",
+    "[asset] model zzzz_mh_house_03",
+    "[asset] model zzzz_mh_shelter_02"
+  ],
+  "numeric": [
+    {
+      "label": "spawn_grounded",
+      "regex": "\\[player\\] status spawn .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "label": "shore_grounded",
+      "regex": "\\[player\\] status shore .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "label": "shore_z",
+      "regex": "\\[player\\] status shore foot=\\(-?\\d+\\.\\d+ -?\\d+\\.\\d+ (-?\\d+\\.\\d+)\\)",
+      "min": 26.0,
+      "max": 35.2
+    },
+    {
+      "label": "hilltop_terrain_y",
+      "regex": "\\[player\\] status hilltop .*terrain_y=(-?\\d+\\.\\d+)",
+      "min": 10.0,
+      "max": 19.0
+    },
+    {
+      "label": "street_grounded",
+      "regex": "\\[player\\] status street .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token",
+    "failed to load"
+  ],
+  "timeoutSeconds": 480
+}

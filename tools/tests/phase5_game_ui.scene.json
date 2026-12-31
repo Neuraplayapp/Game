@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [4, 3, 4],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "flat",
+  "csgOps": [],
+  "instances": [
+    {
+      "id": "7401",
+      "assetId": 3013,
+      "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.0, 1.05, 2.2, 1],
+      "anchored": false,
+      "materialOverrideId": -1
+    }
+  ]
+}

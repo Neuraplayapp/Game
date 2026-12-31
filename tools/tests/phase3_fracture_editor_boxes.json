@@ -1,0 +1,29 @@
+{
+  "name": "phase3_fracture_editor_boxes",
+  "scene": "sandbox",
+  "frames": 44,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 1
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,fracset 1 1.6 77@8,fraccell 0 1@12,fraccell 1 2@14,fraccell 2 3@16,fracpreview@20,fracboxes@24,fracboxcheck@28",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_fracture_editor_boxes.png",
+  "expect": [
+    "[command] run fracture_preview (Preview fracture chunks) source=script",
+    "[fracture-editor] preview body 0 profile=ashlar_block grid=5x12x1 pieces=61 inside=60 locked=1 strong=1 dense=1",
+    "[fracture-editor] boxes on body 0: 61 preview chunks (grid 5x12x1, source hidden)",
+    "[fracture-editor] boxes verify ghosts=61 -> PASS"
+  ],
+  "reject": ["failed:", "ISSUE", "FAIL"],
+  "timeoutSeconds": 240
+}

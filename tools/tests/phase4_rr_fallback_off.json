@@ -1,0 +1,41 @@
+{
+  "name": "phase4_rr_fallback_off",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "quality"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "env": {
+    "VK_TRIANGLE_DISABLE_RR": "1"
+  },
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--dlss-rr", "on",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6"
+  ],
+  "screenshot": "build/tests/phase4_rr_fallback_off.png",
+  "expect": [
+    "[dlss] fault injection: Ray Reconstruction disabled",
+    "sl.dlss_d.dll not shipped - NRD + DLSS SR fallback",
+    "[dlss] exit: evaluate ok=24 errors=0 last=ok",
+    "[meshlet] GPU profile over 24 frames",
+    "wrote screenshot: build/tests/phase4_rr_fallback_off.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID",
+    "Ray Reconstruction active, NRD and TAA bypassed"
+  ],
+  "timeoutSeconds": 300
+}

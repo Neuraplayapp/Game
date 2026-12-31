@@ -1,0 +1,34 @@
+{
+  "name": "phase3_one_home",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 14,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "toggle_menu@8",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_one_home.png",
+  "expect": [
+    "[ui] one-home audit:",
+    "world+snap+grid+player=World & Builder=wired",
+    "weather+sky+cycle=Weather & Lens Drops=wired",
+    "optics+lights=Graphics & Optics=wired",
+    "stats=Terrain & Perf Stats=wired",
+    "Esc menu=actions+Content+Controls=wired",
+    "topbar=scene+undo/redo+save/settings/launcher=wired",
+    "esc=wired -> PASS",
+    "[command] run toggle_menu (Pause and settings menu) source=script"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "=missing"],
+  "timeoutSeconds": 180
+}

@@ -1,0 +1,33 @@
+{
+  "name": "showcase_scout_forest",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 200,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 1024,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_forest@4,shot build/tests/scout_f0_spawn.png@24,flyto 27 4.04 64.5 -41 -4.1@28,shot build/tests/scout_f1_river.png@48,flyto 51 3.44 14 12.5 6.8@52,shot build/tests/scout_f2_rock.png@72,flyto -52.5 3.47 33 7.3 2.4@76,shot build/tests/scout_f3_bridge.png@96,flyto -9 0.97 17.5 12.4 0@100,shot build/tests/scout_f4_falls.png@120,flyto 72 3.6 36 45 -5@124,shot build/tests/scout_f5_village.png@144,flyto 90 5 44 -38 -8@148,shot build/tests/scout_f6_pier.png@168",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_forest",
+    "[capture] wrote build/tests/scout_f6_pier.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 300
+}

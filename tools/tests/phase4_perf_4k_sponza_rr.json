@@ -1,0 +1,28 @@
+{
+  "name": "phase4_perf_4k_sponza_rr",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sponza",
+  "frames": 180,
+  "width": 3840,
+  "height": 2160,
+  "maxTexSize": 2048,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "quality", "dlssRayReconstruction": true
+  },
+  "eye": "8.5,1.65,0",
+  "look": "-8.5,1.65,0",
+  "screenshot": "build/tests/phase4_perf_4k_sponza_rr.png",
+  "expect": [
+    "[meshlet] GPU profile over 180 frames",
+    "wrote screenshot: build/tests/phase4_perf_4k_sponza_rr.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 600
+}

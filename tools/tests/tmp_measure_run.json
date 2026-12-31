@@ -1,0 +1,37 @@
+{
+  "name": "tmp_measure_run",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 60,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 64,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 360,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "knight_templar",
+    "playerMode": "walk",
+    "cameraMode": "first",
+    "timeOfDay": 10.0
+  },
+  "eye": "-9.6,1.45,3.3",
+  "look": "-2.5,0.85,3.3",
+  "screenshot": "build/tests/tmp_measure_run.png",
+  "scriptHotkeys": "animwalk 5.0 1.0@14",
+  "expect": [
+    "[player] anim -> run",
+    "wrote screenshot: build/tests/tmp_measure_run.png"
+  ],
+  "numeric": []
+}

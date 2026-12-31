@@ -1,0 +1,41 @@
+{
+  "name": "hc_wall_parallax_debug",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 320,
+  "height": 180,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "flyto 1.8 22.6 -64.6 -26.6 2.8@6,shot build/tests/hc_hall_facade_debug.png@22,flyto 8.5 22.6 -65.5 -76 4.8@26,shot build/tests/hc_hall_wall_grazing_debug.png@42",
+  "extraArgs": [
+    "--scene-file",
+    "tools/tests/castle_keep_min.scene.json",
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "validation layers: ON",
+    "[castle] height map bound for material 'Castle Wall': /castle_wall/stone_wall_small_height.jpg",
+    "[castle] height map bound for material 'Castle Wall No Rocks': /castle_wall/castle_wall_no_rocks_height.jpg",
+    "pom=1",
+    "[capture] wrote build/tests/hc_hall_facade_debug.png",
+    "[capture] wrote build/tests/hc_hall_wall_grazing_debug.png"
+  ],
+  "reject": [
+    "FAIL",
+    "ISSUE",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 1800,
+  "requireValidation": true
+}

@@ -1,0 +1,36 @@
+{
+  "name": "phase3_property_undo",
+  "scene": "sandbox",
+  "frames": 64,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,renamelock@8,propcheck@12,u@16,propcheck@20,u@24,propcheck@28,y@32,propcheck@36,y@40,propcheck@44",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_property_undo.png",
+  "expect": [
+    "[editor] body ",
+    "renamed to 'RenamedWall'",
+    "locked",
+    "[cmd] undo kind=7",
+    "[cmd] redo kind=7"
+  ],
+  "expectRegex": [
+    "\\[prop\\] check=1 body=\\d+ name='RenamedWall' locked=1",
+    "\\[prop\\] check=2 body=\\d+ name='RenamedWall' locked=0",
+    "\\[prop\\] check=3 body=\\d+ name='' locked=0",
+    "\\[prop\\] check=4 body=\\d+ name='RenamedWall' locked=0",
+    "\\[prop\\] check=5 body=\\d+ name='RenamedWall' locked=1"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE"],
+  "timeoutSeconds": 180
+}

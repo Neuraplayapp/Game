@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [6, 3, 6],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "valley_ridge",
+  "csgOps": [],
+  "instances": [
+    {"id": "301", "assetId": 3002, "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4, 1.5, 0, 1], "anchored": true, "materialOverrideId": -1, "damage": 0, "health": -1, "lightExtinguished": false, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}}
+  ]
+}

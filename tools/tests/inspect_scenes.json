@@ -1,0 +1,34 @@
+{
+  "name": "inspect_scenes",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 76,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0,
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene dungeon@4,shot build/tests/verify_dungeon_1_spawn.png@16,flyto 0 10 14 0 -30@20,shot build/tests/inspect_dungeon_iso.png@28,demoscene palace@34,flyto 0 6 28 0 -6@38,shot build/tests/inspect_palace_iso.png@46,flyto 10 5 14 -36 -10@50,shot build/tests/inspect_palace_side.png@58,flyto 0 3 -14 180 -5@62,shot build/tests/inspect_palace_back.png@70",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[capture] wrote build/tests/inspect_dungeon_iso.png",
+    "[capture] wrote build/tests/inspect_palace_iso.png",
+    "[capture] wrote build/tests/inspect_palace_side.png",
+    "[capture] wrote build/tests/inspect_palace_back.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 360
+}

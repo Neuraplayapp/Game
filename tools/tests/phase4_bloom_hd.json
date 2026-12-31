@@ -1,0 +1,32 @@
+{
+  "name": "phase4_bloom_hd",
+  "scene": "sandbox",
+  "frames": 36,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--bloom", "on",
+    "--bloom-strength", "0.04",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6"
+  ],
+  "screenshot": "build/tests/phase4_bloom_hd.png",
+  "expect": [
+    "[post] loaded: quality=high bloom=1 strength=0.040 grade=neutral",
+    "[meshlet] GPU profile over 36 frames",
+    "tonemap ",
+    "wrote screenshot: build/tests/phase4_bloom_hd.png"
+  ],
+  "reject": ["failed to load", "missing; skipping"],
+  "timeoutSeconds": 300
+}

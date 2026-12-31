@@ -1,0 +1,33 @@
+{
+  "name": "phase4_quality_low_grounding",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 36,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 1024,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "-30,14,14",
+  "look": "-6,2,-2",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_courtyard_closed.scene.json",
+    "--quality", "low"
+  ],
+  "screenshot": "build/tests/phase4_quality_low_grounding.png",
+  "expect": [
+    "[post] loaded: quality=low",
+    "[meshlet] GPU profile over 36 frames",
+    "wrote screenshot: build/tests/phase4_quality_low_grounding.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

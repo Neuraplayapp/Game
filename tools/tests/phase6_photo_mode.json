@@ -1,0 +1,16 @@
+{
+  "name": "phase6_photo_mode",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": "photoMode=on,photoDof=on,photoFocusDistance=10,photoFstop=1.6,photoGrade=film,photoSlowMotion=0.25,dlssPreset=off,launcherEnabled=false,showViewmodel=false",
+  "screenshot": "build/tests/phase6_photo_mode.png",
+  "extraArgs": ["--eye", "0,2.5,10", "--look", "0,2.2,0"],
+  "expect": [
+    "[photo] loaded: mode=1 dof=1 focus=10.00 fstop=1.60 grade=film slowmo=0.25",
+    "[vk_triangle] rendered 24 frame(s), exiting"
+  ],
+  "reject": ["VUID", "tamper check failed", "decode failed"]
+}

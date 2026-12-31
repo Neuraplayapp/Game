@@ -1,0 +1,36 @@
+{
+  "name": "l7_nav_debug",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 28,
+  "width": 320,
+  "height": 180,
+  "maxTexSize": 128,
+  "requireValidation": true,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "0.2,2.0,2.7",
+  "look": "2.0,2.0,2.7",
+  "extraArgs": ["--scene-file", "tools/tests/l7_nav_large.scene.json"],
+  "scriptHotkeys": "navspan 256@4,navroute 80 0 detour 1.0@6,navcarve 60 0 14 14@10,navpartial@14,navroutecmp 80 0 shrink 0.96@18,navpartial@22",
+  "screenshot": "build/tests/l7_nav_debug.png",
+  "expect": [
+    "validation layers: ON",
+    "[nav] grid rebuilt: 520 x 520 cells (260.0 m span, 1089 tiles)",
+    "[nav] carve hole at (60.00 0.00) half=14.00 top=14.00 -> ok",
+    "[nav] verify span=260.0 m need>=256.0 cells=520 tiles=1089 -> PASS",
+    "[nav] verify detour path="
+  ],
+  "expectRegex": [
+    "\\[nav\\] verify detour path=[0-9.]+ straight=85\\.05 min=1\\.00 -> PASS",
+    "\\[nav\\] verify reroute mode=shrink before=92\\.20 after=[0-9.]+ -> PASS",
+    "\\[nav\\] verify partial rebuild last=[0-9]+ of 1089 tiles .* -> PASS"
+  ],
+  "reject": ["failed:", "ISSUE", "FAIL", "VUID-", "Validation Error"],
+  "timeoutSeconds": 600
+}

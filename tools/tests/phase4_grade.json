@@ -1,0 +1,37 @@
+{
+  "name": "phase4_grade",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 36,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--bloom", "on",
+    "--grade", "inn",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6"
+  ],
+  "screenshot": "build/tests/phase4_grade.png",
+  "expect": [
+    "[post] loaded: quality=high bloom=1 strength=0.040 grade=inn",
+    "[post] bloom=on strength=0.040 grade=inn gain=(1.12,0.96,0.80) sat=1.05 contrast=1.05 lift=0.04",
+    "[meshlet] GPU profile over 36 frames",
+    "wrote screenshot: build/tests/phase4_grade.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

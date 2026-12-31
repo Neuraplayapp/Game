@@ -1,0 +1,30 @@
+{
+  "name": "w17_projects_ui",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 36,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "imguiInventoryOpen": true
+  },
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json", "--capture-frame", "24"],
+  "scriptHotkeys": "placeat wine_barrel_01 3 0 3 0@4,placeat zzzzzz_stairs_stone 5 0 3 0@6,projectsave w17 gallery|Showcase world with barrels and stairs@8,drawertab 3@12,projectstatus ui@14,projectdelete w17_gallery@30",
+  "screenshot": "build/tests/w17_projects_ui.png",
+  "expect": [
+    "[project] saved slug=w17_gallery path=projects/worlds/w17_gallery.scene.json bodies=3",
+    "[ui] workspace tab -> 3",
+    "[project] deleted slug=w17_gallery source=script"
+  ],
+  "expectRegex": [
+    "\\[project\\] status tag=ui active=w17_gallery name=\"w17 gallery\" dirty=0 bodies=[0-9]+ edits=[0-9]+ hash=([0-9a-f]{16}) saved=\\1 listed=1 -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 360
+}

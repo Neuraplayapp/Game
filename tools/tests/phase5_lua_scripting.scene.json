@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [4, 3, 4],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "flat",
+  "csgOps": [],
+  "instances": [
+    {
+      "id": "7301",
+      "assetId": 3002,
+      "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.0, 1.5, 0.0, 1],
+      "anchored": true,
+      "materialOverrideId": -1
+    },
+    {
+      "id": "7302",
+      "assetId": 3013,
+      "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.4, 1.1, 3.2, 1],
+      "anchored": true,
+      "materialOverrideId": -1
+    }
+  ]
+}

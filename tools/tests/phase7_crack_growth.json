@@ -1,0 +1,38 @@
+{
+  "name": "phase7_crack_growth",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 130,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 4
+  },
+  "eye": "-8.2,2.0,0.9",
+  "look": "-4.2,2.0,0.05",
+  "scriptHotkeys": "k@8,k@18,k@28,k@38",
+  "extraArgs": ["--scene-file", "projects/templates/gothic_cathedral.scene.json"],
+  "screenshot": "build/tests/phase7_crack_growth.png",
+  "expect": [
+    "[destruction] bond graphs:",
+    "[pickaxe] hit body",
+    "structured radius=",
+    "merged=0 stampDmg=0.25",
+    "merged=1 stampDmg=0.50",
+    "merged=1 stampDmg=0.75",
+    "merged=1 stampDmg=1.00",
+    "stamps=1 merged=1 stampDmg=1.00",
+    "bonds: damaged="
+  ],
+  "expectRegex": [
+    "\\[impact\\] applyImpactDamage entity=0 .*stamps=1 merged=1 stampDmg=1\\.00"
+  ],
+  "reject": ["failed:", "VUID", "Validation Error", "-> FAIL"],
+  "timeoutSeconds": 240
+}

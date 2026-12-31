@@ -1,0 +1,32 @@
+{
+  "name": "singleplayer_pause_menu",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 72,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": true,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "worldgenAutoPopulate": false
+  },
+  "extraArgs": ["--launcher", "on"],
+  "scriptHotkeys": "demoscene keep_courtyard@4,toggle_menu@14,shot build/tests/singleplayer_pause_game.png@22,pausetab 1@26,shot build/tests/singleplayer_pause_graphics.png@34,pausetab 2@38,shot build/tests/singleplayer_pause_light.png@46,singleplayersave@50,backtomainmenu@58,shot build/tests/singleplayer_mainmenu_after.png@66",
+  "expect": [
+    "[game] spawn keep_courtyard",
+    "[singleplayer] pause menu open source=script",
+    "[capture] wrote build/tests/singleplayer_pause_game.png",
+    "[singleplayer] pause tab -> 1",
+    "[capture] wrote build/tests/singleplayer_pause_graphics.png",
+    "[singleplayer] pause tab -> 2",
+    "[capture] wrote build/tests/singleplayer_pause_light.png",
+    "[singleplayer] save requested -> projects/worlds/singleplayer_keep_courtyard.scene.json",
+    "[hotkey] F6 saved manifest projects/worlds/singleplayer_keep_courtyard.scene.json",
+    "[singleplayer] back to main menu page=main-menu",
+    "[capture] wrote build/tests/singleplayer_mainmenu_after.png"
+  ],
+  "reject": ["failed:", "ISSUE", "FAIL", "VUID-", "Validation Error"],
+  "timeoutSeconds": 300
+}

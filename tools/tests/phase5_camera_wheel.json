@@ -1,0 +1,24 @@
+{
+  "name": "phase5_camera_wheel",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "walk",
+    "cameraMode": "first",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "scriptHotkeys": "wheeldown@8,wheelup@16,wheeldown@24",
+  "screenshot": "build/tests/phase5_camera_wheel.png",
+  "expect": [
+    "[camera] wheel -> third",
+    "[camera] wheel -> first",
+    "[vk_triangle] rendered 40 frame(s), exiting"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE"],
+  "timeoutSeconds": 180
+}

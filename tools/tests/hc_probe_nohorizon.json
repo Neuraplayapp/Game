@@ -1,0 +1,36 @@
+{
+ "name": "hc_probe_nohorizon",
+ "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+ "scene": "sandbox",
+ "frames": 70,
+ "width": 960,
+ "height": 540,
+ "maxTexSize": 512,
+ "optics": {
+  "launcherEnabled": false,
+  "dlssPreset": "off",
+  "showViewmodel": false,
+  "timeOfDay": 11.0,
+  "playerMode": "walk",
+  "playerCam": true,
+  "horizonRing": "false"
+ },
+ "scriptHotkeys": "demoscene hemlock_castle_town@4,flyto 0 14 12 0 14@10,shot build/tests/hc30_nohor_a.png@24,flyto 10 24 5 0 10@28,shot build/tests/hc30_nohor_b.png@42,flyto -2 20 -15 0 0@46,shot build/tests/hc30_nohor_c.png@60",
+ "extraArgs": [
+  "--imgui",
+  "off"
+ ],
+ "expect": [
+  "[game] spawn hemlock_castle_town",
+  "[capture] wrote build/tests/hc18_wing_a.png",
+  "[capture] wrote build/tests/hc18_wing_b.png",
+  "[capture] wrote build/tests/hc18_wing_c.png"
+ ],
+ "reject": [
+  "FAIL",
+  "VUID-",
+  "Validation Error",
+  "failed to load"
+ ],
+ "timeoutSeconds": 240
+}

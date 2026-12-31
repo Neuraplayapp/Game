@@ -1,0 +1,39 @@
+{
+  "name": "hc_yard",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 160,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,flyto 0 24.2 -48 0 -6@8,shot build/tests/hcnew_1_gate.png@24,flyto 20 44 -50 -28 -33@28,shot build/tests/hcnew_4_aerial.png@46,flyto -16 23.3 -63.5 78 -4@50,shot build/tests/hcnew_2_yard.png@66,flyto 0 23.2 -77 0 -3@70,shot build/tests/hcnew_5_back.png@86,flyto 10.4 22.9 -71.5 -90 -22@90,shot build/tests/hcnew_3_keep.png@106,flyto 0 26 -57.5 90 -2@110,shot build/tests/hcnew_6_east.png@126,flyto 0 26 -57.5 -90 -2@130,shot build/tests/hcnew_7_west.png@146",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "[capture] wrote build/tests/hcnew_1_gate.png",
+    "[capture] wrote build/tests/hcnew_4_aerial.png",
+    "[capture] wrote build/tests/hcnew_2_yard.png",
+    "[capture] wrote build/tests/hcnew_5_back.png",
+    "[capture] wrote build/tests/hcnew_3_keep.png",
+    "[capture] wrote build/tests/hcnew_6_east.png",
+    "[capture] wrote build/tests/hcnew_7_west.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 300
+}

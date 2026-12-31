@@ -1,0 +1,54 @@
+{
+  "name": "verify_walk_stride",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 76,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 64,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 360,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "knight_templar",
+    "playerMode": "walk",
+    "cameraMode": "first",
+    "timeOfDay": 10.0
+  },
+  "eye": "-9.6,1.45,3.3",
+  "look": "-2.5,0.85,3.3",
+  "screenshot": "build/tests/verify_walk_stride.png",
+  "scriptHotkeys": "animwalk 1.9 1.6@14,shot build/tests/verify_walk_stride_a.png@30,playerstatus anim@40,shot build/tests/verify_walk_stride_b.png@52",
+  "expect": [
+    "[script] animwalk speed=1.90 seconds=1.60",
+    "[player] anim -> walk",
+    "[capture] wrote build/tests/verify_walk_stride_a.png",
+    "[capture] wrote build/tests/verify_walk_stride_b.png",
+    "[player] status anim foot=",
+    "wrote screenshot: build/tests/verify_walk_stride.png"
+  ],
+  "numeric": [
+    {
+      "label": "walked_z",
+      "regex": "\\[player\\] status anim foot=\\(-?[\\d.]+ [\\d.-]+ (-?[\\d.]+)",
+      "min": 2.2,
+      "max": 3.9
+    },
+    {
+      "label": "walked_grounded",
+      "regex": "\\[player\\] status anim .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    }
+  ]
+}

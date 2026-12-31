@@ -1,0 +1,33 @@
+{
+  "name": "phase5_l8",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "walk",
+    "cameraMode": "first",
+    "showViewmodel": true,
+    "dlssPreset": "off",
+    "sandboxBodyCount": 6
+  },
+  "extraArgs": ["--l8-test", "1"],
+  "screenshot": "build/tests/phase5_l8.png",
+  "expect": [
+    "[l8-anim] skeleton=1",
+    "[l8-hands]",
+    "tonemap=1 -> PASS",
+    "[l8-door]",
+    "-> PASS",
+    "[l8-ladder]",
+    "[mount-pure] fwd_dot=1.000000",
+    "[mount-dir] rider_dot=1.000000 cam_fp_dot=1.000000 cam_tp_dot=1.000000 -> PASS",
+    "[l8-horse]",
+    "[l8-test] hands=1 doors=1 ladders=1 horse=1 anim=1 skeleton=1 mask=1 -> PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 300
+}

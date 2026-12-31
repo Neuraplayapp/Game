@@ -1,0 +1,24 @@
+{
+  "name": "phase5_carry_pin",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "walk",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "sandboxBodyCount": 6
+  },
+  "extraArgs": ["--carry-test", "1"],
+  "screenshot": "build/tests/phase5_carry_pin.png",
+  "expect": [
+    "[carry-pin] weight=1 slow=1 drain=1 throw=1 pin=1 escape=1 timeout=1 engine=1",
+    "-> PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 240
+}

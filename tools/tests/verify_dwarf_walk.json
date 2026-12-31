@@ -1,0 +1,55 @@
+{
+  "name": "verify_dwarf_walk",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 76,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 64,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 360,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "dwarf",
+    "playerMode": "walk",
+    "cameraMode": "first",
+    "timeOfDay": 10.0
+  },
+  "eye": "-9.6,1.45,3.3",
+  "look": "-2.5,0.85,3.3",
+  "screenshot": "build/tests/verify_dwarf_walk.png",
+  "scriptHotkeys": "animwalk 1.9 1.4@14,shot build/tests/verify_dwarf_walk_a.png@30,playerstatus anim@40,shot build/tests/verify_dwarf_walk_b.png@52",
+  "expect": [
+    "[rig] model dwarf: joints=71",
+    "[player] rigged avatar 'dwarf' spawned",
+    "[script] animwalk speed=1.90 seconds=1.40",
+    "[capture] wrote build/tests/verify_dwarf_walk_a.png",
+    "[capture] wrote build/tests/verify_dwarf_walk_b.png",
+    "[player] status anim foot=",
+    "wrote screenshot: build/tests/verify_dwarf_walk.png"
+  ],
+  "numeric": [
+    {
+      "label": "walked_z",
+      "regex": "\\[player\\] status anim foot=\\(-?[\\d.]+ [\\d.-]+ (-?[\\d.]+)",
+      "min": 2.6,
+      "max": 3.9
+    },
+    {
+      "label": "walked_grounded",
+      "regex": "\\[player\\] status anim .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    }
+  ]
+}

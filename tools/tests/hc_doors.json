@@ -1,0 +1,35 @@
+{
+  "name": "hc_doors",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 168,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 1024,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,playerat -17.27 2.69 6.94 -170.0 0@8,shot build/tests/door_closed.png@18,playerat -17.79 2.69 3.99 -170.0 0@22,interact@26,doorstep 1.5@28,playerat -17.27 2.69 6.94 -170.0 0@32,shot build/tests/door_open.png@44,playerat -17.80 2.69 3.89 -170.0 0@48,interact@51,doorstep 1.2@53,doorstatus e0@55,playerat 14.33 2.99 4.74 172.0 0@58,interact@61,doorstep 1.2@63,doorstatus e1@65,playerat 19.74 2.99 -9.35 -8.0 0@68,interact@71,doorstep 1.2@73,doorstatus e2@75,playerat -12.70 6.50 -17.26 -172.0 0@78,interact@81,doorstep 1.2@83,doorstatus e3@85,playerat 6.78 6.13 -17.06 170.0 0@88,interact@91,doorstep 1.2@93,doorstatus e4@95,playerat -31.25 7.86 -7.59 -162.0 0@98,interact@101,doorstep 1.2@103,doorstatus e5@105,playerat 28.39 3.85 -10.19 164.0 0@108,interact@111,doorstep 1.2@113,doorstatus e6@115,playerat -29.82 5.83 -23.98 -164.0 0@118,interact@121,doorstep 1.2@123,doorstatus e7@125,playerat 29.70 6.73 -24.79 166.0 0@128,interact@131,doorstep 1.2@133,doorstatus e8@135,playerat 0.00 21.22 -66.87 180.0 0@138,interact@141,doorstep 1.2@143,doorstatus e9@145,shot build/tests/door_h08_back.png@154",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "[capture] wrote build/tests/door_closed.png",
+    "[capture] wrote build/tests/door_open.png",
+    "[capture] wrote build/tests/door_h08_back.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 300
+}

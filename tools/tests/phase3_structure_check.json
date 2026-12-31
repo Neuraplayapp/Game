@@ -1,0 +1,30 @@
+{
+  "name": "phase3_structure_check",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 12,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "F12@5",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_structure_check.png",
+  "expect": [
+    "[structure] anchored=1 supported=1 pending=0 unsupported=0",
+    "[script] F12 structure check"
+  ],
+  "reject": [
+    "WARNING unsupported",
+    "failed:"
+  ],
+  "timeoutSeconds": 180
+}

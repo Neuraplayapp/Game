@@ -1,0 +1,29 @@
+{
+  "name": "phase3_horse_skin",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 60,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 1024,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "1.6,1.2,7.8",
+  "look": "1.6,0.8,5.2",
+  "scriptHotkeys": "horsecheck@55",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_horse_skin.png",
+  "expect": [
+    "[horse] showcase horse_realistic spawned at",
+    "[rig] model horse_realistic: joints=454",
+    "[horse] verify joints=454 maxInfluenceJoint=",
+    "-> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 240
+}

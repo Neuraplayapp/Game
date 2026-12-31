@@ -1,0 +1,27 @@
+{
+  "name": "phase2_barrel_shards",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 22,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 1
+  },
+  "eye": "0,1.5,5",
+  "look": "-1.3,0.5,1.9",
+  "scriptHotkeys": "k@5",
+  "screenshot": "build/tests/phase2_barrel_shards.png",
+  "expect": [
+    "[pickaxe] broke body",
+    "wine_barrel_01) -> 8 fracture shards"
+  ],
+  "reject": [],
+  "timeoutSeconds": 180
+}

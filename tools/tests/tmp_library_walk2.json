@@ -1,0 +1,37 @@
+{
+  "name": "tmp_library_walk2",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 90,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerCam": true,
+    "playerMode": "walk"
+  },
+  "scriptHotkeys": "playerat -1.5 0.02 20 180 0@10,shot build/tests/tmp_lib_1_outside.png@16,walksim 2.25@20,shot build/tests/tmp_lib_2_entrance.png@28,walksim 2.5@32,playerstatus b@34,shot build/tests/tmp_lib_3_crossing.png@40,walksim 2.0@44,playerstatus c@46,shot build/tests/tmp_lib_4_nave.png@54,walksim 1.5@58,playerstatus d@60,shot build/tests/tmp_lib_5_north.png@68",
+  "extraArgs": [
+    "--imgui",
+    "off",
+    "--scene-file",
+    "build/tests/tmp_library_probe.scene.json"
+  ],
+  "expect": [
+    "[capture] wrote build/tests/tmp_lib_1_outside.png",
+    "[capture] wrote build/tests/tmp_lib_3_crossing.png",
+    "[capture] wrote build/tests/tmp_lib_4_nave.png",
+    "[capture] wrote build/tests/tmp_lib_5_north.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 300
+}

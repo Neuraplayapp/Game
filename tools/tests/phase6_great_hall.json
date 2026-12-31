@@ -1,0 +1,21 @@
+{
+  "name": "phase6_great_hall",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": "dlssPreset=off,launcherEnabled=false,showViewmodel=false",
+  "screenshot": "build/tests/phase6_great_hall.png",
+  "extraArgs": [
+    "--scene-file", "projects/templates/great_hall.scene.json",
+    "--eye", "-12,5.2,-15.3",
+    "--look", "-12,4.8,-7.0"
+  ],
+  "expect": [
+    "[scene] loaded manifest projects/templates/great_hall.scene.json: ops=0 instances=1",
+    "[asset] model zzzz_classic_great_hall: assetId=8120 tris=400000",
+    "[vk_triangle] rendered 30 frame(s), exiting"
+  ],
+  "reject": ["VUID", "failed to load", "tamper check failed"]
+}

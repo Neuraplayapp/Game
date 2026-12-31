@@ -1,0 +1,33 @@
+{
+  "name": "phase3_multiselect",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,F9@6,Shift+S@10,F9@14",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_multiselect.png",
+  "expect": [
+    "[select] body index=0",
+    "[editor] duplicated body 0 (stone_wall)",
+    "-> 2 selected",
+    "[script] Shift+S add-select",
+    "[editor] duplicated 2 selected bodies"
+  ],
+  "reject": [
+    "duplicate rejected",
+    "failed:"
+  ],
+  "timeoutSeconds": 180
+}

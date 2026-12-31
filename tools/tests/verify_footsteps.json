@@ -1,0 +1,48 @@
+{
+  "name": "verify_footsteps",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 452,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 64,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 360,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "dwarf",
+    "playerMode": "walk",
+    "cameraMode": "first",
+    "timeOfDay": 10.0
+  },
+  "eye": "-9.6,1.45,3.3",
+  "look": "-2.5,0.85,3.3",
+  "screenshot": "build/tests/verify_footsteps.png",
+  "scriptHotkeys": "invtoggle@8,invtoggle@10,footstatus@14,animwalk 1.9 2.0@18,footstatus@148,invequip dwarf_boots@152,footstatus@158,animwalk 1.9 2.0@162,footstatus@292,invequip steel_cuirass@296,footstatus@302,animwalk 1.9 2.0@306,footstatus@436",
+  "expect": [
+    "[inventory] equip 'dwarf_boots' handled=1",
+    "[inventory] equip 'steel_cuirass' handled=1",
+    "[foley] footstep gear=barefoot protective=0 boots=0",
+    "[foley] footstep gear=boots protective=1 boots=1",
+    "[foley] footstep gear=armored protective=2 boots=1",
+    "wrote screenshot: build/tests/verify_footsteps.png"
+  ],
+  "expectRegex": [
+    "\\[foley\\] footstep status gear=barefoot protective=0 boots=0 steps_bare=0 steps_boot=0 steps_armored=0 last=-",
+    "\\[foley\\] footstep status gear=barefoot protective=0 boots=0 steps_bare=[3-5] steps_boot=0 steps_armored=0 last=footstep_soil",
+    "\\[foley\\] footstep status gear=boots protective=1 boots=1 steps_bare=[3-5] steps_boot=0 steps_armored=0 last=footstep_soil",
+    "\\[foley\\] footstep status gear=boots protective=1 boots=1 steps_bare=[3-5] steps_boot=[3-5] steps_armored=0 last=footstep_soil",
+    "\\[foley\\] footstep status gear=armored protective=2 boots=1 steps_bare=[3-5] steps_boot=[3-5] steps_armored=0 last=footstep_soil",
+    "\\[foley\\] footstep status gear=armored protective=2 boots=1 steps_bare=[3-5] steps_boot=[3-5] steps_armored=[3-5] last=footstep_armor"
+  ]
+}

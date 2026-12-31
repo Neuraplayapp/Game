@@ -1,0 +1,37 @@
+{
+  "name": "showcase_dwarf_scout",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 100,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 1024,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerMode": "walk",
+    "cameraMode": "third",
+    "playerModel": "dwarf",
+    "toolMode": "build",
+    "timeOfDay": 11.0
+  },
+  "scriptHotkeys": "charcreate dwarf@4,charoption dwarf_hair@6,charoption dwarf_belt@8,charoption dwarf_boots@10,charoption dwarf_bracelet_1@12,charoption dwarf_bracelet_2@14,charoption dwarf_bag@16,charoption dwarf_fabric@18,charoption none_tattoo@20,charstatus@22,demoscene hemlock_castle_town@26,playerstatus pre@60,toggle_camera@70,playerstatus post@80,flycheck@82,shot build/tests/scout_dwarf1.png@92",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[charcreate] character -> Dwarf (dwarf)",
+    "[charcreate] paint -> none",
+    "[game] spawn hemlock_castle_town",
+    "[capture] wrote build/tests/scout_dwarf1.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 300
+}

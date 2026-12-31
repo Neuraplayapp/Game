@@ -1,0 +1,36 @@
+{
+  "name": "hc_plank_pom",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 64,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 1024,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,playerat -16.5 3.0 9.5 180.0 24.0@8,shot build/tests/hc_plank_pom.png@32",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "[scene] height map bound for material 'wooden planks'",
+    "[scene] pom depth 'wooden_planks': 0.15x global",
+    "[scene] pom depth 'door': 0.15x global",
+    "[capture] wrote build/tests/hc_plank_pom.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 300
+}

@@ -1,0 +1,28 @@
+{
+  "name": "phase4_banner_rope_calm",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "l6bTestMode": 1,
+    "imguiEnabled": "False"
+  },
+  "eye": "8.3,15.6,12.6",
+  "look": "13.6,12.6,6.2",
+  "extraArgs": ["--weather", "clear", "--weather-blend", "0.01", "--lighting", "windSpeed=0.0"],
+  "screenshot": "build/tests/phase4_banner_rope_calm.png",
+  "expect": [
+    "[l6b-banner] body=",
+    "anchors=1 -> PASS",
+    "[l6b-test] banner=1 rope=1 cut=1 burn=1 -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-", "-> ISSUE"],
+  "timeoutSeconds": 300
+}

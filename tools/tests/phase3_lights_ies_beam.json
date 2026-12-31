@@ -1,0 +1,42 @@
+{
+  "name": "phase3_lights_ies_beam",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "selectedAsset": "editor_light_spot",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "autoExposure": "False",
+    "imguiEnabled": "False"
+  },
+  "eye": "4.6,1.3,5.4",
+  "look": "2,0,4",
+  "scriptHotkeys": "b@6,selectlastlight@10,lightspot@14,lighties wallwash@18,iescheck@22",
+  "extraArgs": [
+    "--scene-file", "tools/tests/wall_test.scene.json",
+    "--weather", "clear",
+    "--weather-blend", "0.01",
+    "--lighting", "sunElevation=0.60",
+    "--lighting", "sunIntensity=0.0",
+    "--lighting", "skyAutoSun=false",
+    "--sky", "physical"
+  ],
+  "screenshot": "build/tests/phase3_lights_ies_beam.png",
+  "expect": [
+    "placed editor_light_spot at (2.00 0.08 4.00)",
+    "[lights] set body=",
+    "[ies] set body=",
+    "profile=2 name=wallwash",
+    "profile=2 expected=2 name=wallwash active=",
+    "-> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 240
+}

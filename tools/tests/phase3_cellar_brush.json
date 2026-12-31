@@ -1,0 +1,29 @@
+{
+  "name": "phase3_cellar_brush",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 16,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "20,4,26",
+  "look": "20,0,20",
+  "scriptHotkeys": "Ctrl+E@5",
+  "screenshot": "build/tests/phase3_cellar_brush.png",
+  "expect": [
+    "[terrain] carved box",
+    "[terrain] cellar carved at",
+    "[script] Ctrl+E carve cellar"
+  ],
+  "reject": [
+    "no terrain hit",
+    "failed:"
+  ],
+  "timeoutSeconds": 180
+}

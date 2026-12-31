@@ -1,0 +1,27 @@
+{
+  "name": "phase5_npc_routine",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 420,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--routine-test", "1"],
+  "screenshot": "build/tests/phase5_npc_routine.png",
+  "expect": [
+    "[routine-pure] hour10=1 hour18=1 hour23=1 hour7=1 wrap=1 next=1 start=1 arrived=1 dusk=1 night=1 advance=1 -> PASS",
+    "[routine] move -> banquet (-3.55 0.06 -0.50) ok=1",
+    "[routine] arrived location=banquet action=eat",
+    "[routine] entry 3 location=keep_door action=sleep hour=23.00",
+    "[routine-test] schedule=1 move=1 arrived=1 transition=1",
+    "-> PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 300
+}

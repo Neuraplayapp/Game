@@ -1,0 +1,28 @@
+{
+  "name": "phase3_curved_array",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 28,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,8",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,arraycurve@8,u@14,arraycurve@20",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_curved_array.png",
+  "expect": [
+    "[editor] curved array created: 3 copies arc=90.0 radius=4.0 (one undo step)",
+    "[command] run create_array (Create array) source=script",
+    "[cmd] undo kind=5"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE"],
+  "timeoutSeconds": 180
+}

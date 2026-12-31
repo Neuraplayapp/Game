@@ -1,0 +1,594 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [
+    6,
+    3,
+    6
+  ],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "flat",
+  "csgOps": [],
+  "instances": [
+    {
+      "id": "7001",
+      "assetId": 8300,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -5.583261489868164,
+        3.613958954811096,
+        8.205679178237915,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "7002",
+      "assetId": 8301,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -12.648475170135498,
+        7.461156487464905,
+        8.313599646091461,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "7003",
+      "assetId": 8302,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -5.943931579589844,
+        3.6821486353874207,
+        -4.564710855484009,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "7004",
+      "assetId": 8303,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -13.281423568725586,
+        7.3830437660217285,
+        -8.565555214881897,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "7005",
+      "assetId": 8304,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2.247565746307373,
+        4.040144920349121,
+        8.02180016040802,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "7006",
+      "assetId": 8305,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -0.11876463890075684,
+        7.615090608596802,
+        7.7758137583732605,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "7007",
+      "assetId": 8306,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1.5857219696044922,
+        4.075874257832766,
+        -4.796989679336548,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "7008",
+      "assetId": 8307,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0.02261042594909668,
+        7.3486374616622925,
+        -7.023571789264679,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "7009",
+      "assetId": 8308,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        12.830683708190918,
+        4.429023310542107,
+        7.320831656455994,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "7010",
+      "assetId": 8309,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        12.89302110671997,
+        8.019038558006287,
+        8.65967333316803,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "7011",
+      "assetId": 8310,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        11.104386448860168,
+        3.878677435219288,
+        -4.898728609085083,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    },
+    {
+      "id": "7012",
+      "assetId": 8311,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        9.40013313293457,
+        6.3883819580078125,
+        -11.893709182739258,
+        1
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "damage": 0,
+      "health": -1,
+      "lightExtinguished": false,
+      "physicsState": {
+        "linearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "sleeping": true,
+        "awake": false
+      }
+    }
+  ],
+  "customAssets": [
+    {
+      "assetId": 8300,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c00/sliced_eastnor_castle_c00.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c00/sliced_eastnor_castle_c00.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8301,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c01/sliced_eastnor_castle_c01.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c01/sliced_eastnor_castle_c01.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8302,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c02/sliced_eastnor_castle_c02.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c02/sliced_eastnor_castle_c02.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8303,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c03/sliced_eastnor_castle_c03.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c03/sliced_eastnor_castle_c03.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8304,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c04/sliced_eastnor_castle_c04.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c04/sliced_eastnor_castle_c04.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8305,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c05/sliced_eastnor_castle_c05.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c05/sliced_eastnor_castle_c05.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8306,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c06/sliced_eastnor_castle_c06.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c06/sliced_eastnor_castle_c06.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8307,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c07/sliced_eastnor_castle_c07.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c07/sliced_eastnor_castle_c07.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8308,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c08/sliced_eastnor_castle_c08.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c08/sliced_eastnor_castle_c08.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8309,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c09/sliced_eastnor_castle_c09.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c09/sliced_eastnor_castle_c09.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8310,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c10/sliced_eastnor_castle_c10.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c10/sliced_eastnor_castle_c10.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8311,
+      "sourcePath": "assets_src/imported_scans/sliced_eastnor_castle_c11/sliced_eastnor_castle_c11.glb",
+      "metaPath": "assets_src/imported_scans/sliced_eastnor_castle_c11/sliced_eastnor_castle_c11.meta.json",
+      "unitScale": 1.0
+    }
+  ],
+  "customTextures": [],
+  "materialOverrides": [],
+  "playerPose": {
+    "present": false,
+    "position": [
+      0,
+      30,
+      45
+    ],
+    "yaw": 0,
+    "pitch": 0,
+    "mode": "fly"
+  }
+}

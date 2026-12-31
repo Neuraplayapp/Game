@@ -1,0 +1,22 @@
+{
+  "name": "phase6_palace",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": "dlssPreset=off,launcherEnabled=false,showViewmodel=false",
+  "screenshot": "build/tests/phase6_palace.png",
+  "extraArgs": [
+    "--imgui", "off",
+    "--scene-file", "projects/templates/palace.scene.json",
+    "--eye", "-1.0,2.0,3.5",
+    "--look", "0.8,2.4,-6"
+  ],
+  "expect": [
+    "[scene] loaded manifest projects/templates/palace.scene.json: ops=0 instances=1",
+    "[asset] model zzzz_palace: assetId=8123 tris=85452",
+    "[vk_triangle] rendered 24 frame(s), exiting"
+  ],
+  "reject": ["VUID", "failed to load", "tamper check failed"]
+}

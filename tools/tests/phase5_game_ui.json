@@ -1,0 +1,71 @@
+{
+  "name": "phase5_game_ui",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 60,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "walk",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "rainIntensity": 0.0,
+    "windSpeed": 0.0,
+    "timeOfDay": 10.0
+  },
+  "eye": "0,1.35,0.2",
+  "look": "0,1.05,2.2",
+  "scriptHotkeys": "uistatus@4,uiprompt none x@6,uiprompt pickup wine_barrel_01 12@8,uiprompt pickup wine_barrel_01 60@10,uiprompt break stone_wall 200@12,uiprompt open chest_01@14,uiprompt repair bridge_01@16,uiprompt climb ladder_01@18,uiprompt mount horse_01@20,uiprompt talk steward@22,uilang sv@26,uiprompt pickup wine_barrel_01 12@30,uiprompt talk steward@32,uistatus@36",
+  "extraArgs": [
+    "--scene-file",
+    "tools/tests/phase5_game_ui.scene.json"
+  ],
+  "screenshot": "build/tests/phase5_game_ui.png",
+  "expect": [
+    "[ui] language file projects/the_medieval_experience/lang/en.txt (36 entries)",
+    "[ui] language=en (English) strings=36 display=windowed frameLimit=0 dlss=off",
+    "[ui] prompt visible=1 action=pickup text=\"Pick up wooden_door [E]\"",
+    "[ui] status language=en strings=36 display=windowed frameLimit=0 dlss=off cost_scale=1.00",
+    "[ui] prompt case=none target=x action=none visible=0 text=\"\" localised=\"\"",
+    "[ui] prompt case=pickup target=wine_barrel_01 action=pickup visible=1 text=\"Pick up wine_barrel_01 [E]\" localised=\"Pick up wine_barrel_01 [E]\"",
+    "[ui] prompt case=pickup target=wine_barrel_01 action=break visible=1 text=\"Break wine_barrel_01 [LMB]\" localised=\"Break wine_barrel_01 [LMB]\"",
+    "[ui] prompt case=break target=stone_wall action=break visible=1 text=\"Break stone_wall [LMB]\" localised=\"Break stone_wall [LMB]\"",
+    "[ui] prompt case=open target=chest_01 action=open visible=1 text=\"Open chest_01 [E]\" localised=\"Open chest_01 [E]\"",
+    "[ui] prompt case=repair target=bridge_01 action=repair visible=1 text=\"Repair bridge_01 [F10]\" localised=\"Repair bridge_01 [F10]\"",
+    "[ui] prompt case=climb target=ladder_01 action=climb visible=1 text=\"Climb ladder_01 [E]\" localised=\"Climb ladder_01 [E]\"",
+    "[ui] prompt case=mount target=horse_01 action=mount visible=1 text=\"Mount horse_01 [E]\" localised=\"Mount horse_01 [E]\"",
+    "[ui] prompt case=talk target=steward action=talk visible=1 text=\"Talk to steward [Y]\" localised=\"Talk to steward [Y]\"",
+    "[ui] language file projects/the_medieval_experience/lang/sv.txt (36 entries)",
+    "[ui] language=sv (Svenska) strings=36",
+    "[ui] language -> sv (Svenska)",
+    "[ui] prompt visible=1 action=pickup text=\"Plocka upp wooden_door [E]\"",
+    "[ui] prompt case=pickup target=wine_barrel_01 action=pickup visible=1 text=\"Pick up wine_barrel_01 [E]\" localised=\"Plocka upp wine_barrel_01 [E]\"",
+    "[ui] prompt case=talk target=steward action=talk visible=1 text=\"Talk to steward [Y]\" localised=\"Prata med steward [Y]\"",
+    "[ui] status language=sv strings=36 display=windowed frameLimit=0 dlss=off cost_scale=1.00",
+    "wrote screenshot: build/tests/phase5_game_ui.png"
+  ],
+  "numeric": [
+    {
+      "label": "strings_en",
+      "regex": "\\[ui\\] status language=en strings=(\\d+)",
+      "min": 36,
+      "max": 36
+    },
+    {
+      "label": "prompt_visible_sv",
+      "regex": "\\[ui\\] status language=sv strings=36 .*prompt_visible=(\\d+)",
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "reject": [
+    "failed:",
+    "FAIL",
+    "ISSUE",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 300
+}

@@ -1,0 +1,31 @@
+{
+  "name": "phase2_gate_wall_save",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 45,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 1
+  },
+  "eye": "-0.5,1.5,-1.5",
+  "look": "-3.0,1.5,-1.5",
+  "scriptHotkeys": "k@5,F6@30",
+  "extraArgs": ["--quick-save", "build/tests/gate_wall.scene.json"],
+  "screenshot": "build/tests/phase2_gate_wall_save.png",
+  "expect": [
+    "stone_wall_window -> 34 chunks",
+    "saved manifest build/tests/gate_wall.scene.json"
+  ],
+  "reject": [
+    "failed:",
+    "static merge failed"
+  ],
+  "timeoutSeconds": 180
+}

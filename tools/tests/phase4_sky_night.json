@@ -1,0 +1,40 @@
+{
+  "name": "phase4_sky_night",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 20,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "autoExposure": "False"
+  },
+  "eye": "30.6,1.2,36.2",
+  "look": "30.6,14,33",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--weather", "clear",
+    "--weather-blend", "0.01",
+    "--lighting", "sunElevation=-0.30",
+    "--lighting", "skyAutoSun=false",
+    "--sky", "physical"
+  ],
+  "screenshot": "build/tests/phase4_sky_night.png",
+  "expect": [
+    "sky=physical haze=1",
+    "sunEl=-0.3000",
+    "[weather] loaded: rain=0.00 wetness=0.00 puddles=0.00 wind=0.0 sky=physical splashes=off",
+    "[meshlet] GPU profile over 20 frames",
+    "wrote screenshot: build/tests/phase4_sky_night.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

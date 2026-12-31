@@ -1,0 +1,43 @@
+{
+  "name": "phase4_rr",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 36,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "quality"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--dlss-rr", "on",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6"
+  ],
+  "screenshot": "build/tests/phase4_rr.png",
+  "expect": [
+    "[dlss] DLSS Ray Reconstruction supported on this GPU (sl.dlss_d)",
+    "[dlss] DLSS Ray Reconstruction ready (sl.dlss_d)",
+    "Ray Reconstruction requested -> DLSS Ray Reconstruction ACTIVE (NRD bypassed, noisy GI + guides)",
+    "[dlss] DLSS Ray Reconstruction first evaluate ok: 427x240 -> 640x360 quality",
+    "[dlss] renderer: Ray Reconstruction active, NRD and TAA bypassed, noisy GI + guides fed at 427x240 -> 640x360",
+    "[dlss] exit: RR plugin=present feature=loaded adapter=supported evaluate ok=36 errors=0 last=ok",
+    "reblur 0.000, sigma 0.000",
+    "[meshlet] GPU profile over 36 frames",
+    "wrote screenshot: build/tests/phase4_rr.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID",
+    "[dlss] RR ",
+    "slFreeResources"
+  ],
+  "timeoutSeconds": 300
+}

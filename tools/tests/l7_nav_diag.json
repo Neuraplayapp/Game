@@ -1,0 +1,21 @@
+{
+  "name": "l7_nav_diag",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "0.2,2.0,2.7",
+  "look": "2.0,2.0,2.7",
+  "extraArgs": ["--scene-file", "tools/tests/l7_nav_large.scene.json"],
+  "scriptHotkeys": "navspan 256@8,navroute 6 2.8 detour 1.2@12,navinfo@20",
+  "timeoutSeconds": 240
+}

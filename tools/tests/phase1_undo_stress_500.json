@@ -1,0 +1,22 @@
+{
+  "name": "phase1_undo_stress_500",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 3,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--undo-stress", "500"],
+  "expect": [
+    "[undo-stress] edits=500",
+    "[undo-stress] result=PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 240
+}

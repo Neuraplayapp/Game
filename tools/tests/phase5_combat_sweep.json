@@ -1,0 +1,29 @@
+{
+  "name": "phase5_combat_sweep",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "walk",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--combat-test", "2"],
+  "screenshot": "build/tests/phase5_combat_sweep.png",
+  "expect": [
+    "[combat] sweep npc dist=2.00 angle=0.0 range=1 cone=1 hit=0 blocked=0 parried=0 dodge=0 guardbreak=0 dmg=0.0",
+    "[combat] sweep npc occluded by world geometry -> no hit",
+    "[combat-sweep-engine] occlusion wall=",
+    "ok=1",
+    "[combat-sweep-engine] multi bodies=",
+    "adjacent=1 ok=1",
+    "[combat] sweep npc dist=2.00 angle=0.0 range=1 cone=1 hit=1 blocked=1 parried=0 dodge=0 guardbreak=0 dmg=4.2",
+    "[combat-sweep-engine] occlusion=1 multi=1 adjacent=1 block_front=1 block_back=1 -> PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 300
+}

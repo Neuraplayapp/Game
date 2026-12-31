@@ -1,0 +1,67 @@
+{
+  "name": "phase5_lua_scripting_debug",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "rainIntensity": 0.0,
+    "windSpeed": 0.0,
+    "timeOfDay": 10.0
+  },
+  "eye": "0,1.0,5.0",
+  "look": "0,1.5,0",
+  "scriptHotkeys": "luarun tools/tests/phase5_lua_demo.lua@4,luastatus@8,luaevent noise 0 1.5 0 hammer@10,luaevent break 0 1.5 0 stone_wall@12,ignite@16,luareload@20,luastatus final@46",
+  "extraArgs": [
+    "--scene-file",
+    "tools/tests/phase5_lua_scripting.scene.json"
+  ],
+  "screenshot": "build/tests/phase5_lua_scripting_debug.png",
+  "expect": [
+    "[lua] runtime ready (sandbox: base/string/table/math, editor command bridge, object lookup)",
+    "[lua] run tools/tests/phase5_lua_demo.lua -> ok",
+    "[lua] run loaded=1 triggers=4 errors=0 fired=0",
+    "[script] boot",
+    "[script] wall id=",
+    "[script] enter:player@gate",
+    "[script] noise:hammer@noise_zone",
+    "[script] break:stone_wall@wall",
+    "[script] command:ok",
+    "[command] run toggle_snap (Toggle snapping) source=lua",
+    "[fire] ignited body 1 'wooden_door'",
+    "[script] burn:fire@burn_zone",
+    "[lua] reload -> ok errors=0",
+    "[lua] final loaded=1 triggers=4 errors=0 fired=",
+    "wrote screenshot: build/tests/phase5_lua_scripting_debug.png",
+    "validation layers: ON"
+  ],
+  "numeric": [
+    {
+      "label": "triggers_ready",
+      "regex": "\\[lua\\] run loaded=1 triggers=4 errors=0 fired=(\\d+)",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "label": "triggers_final",
+      "regex": "\\[lua\\] final loaded=1 triggers=4 errors=0 fired=(\\d+)",
+      "min": 5,
+      "max": 20
+    }
+  ],
+  "reject": [
+    "failed:",
+    "FAIL",
+    "ISSUE",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 1200,
+  "requireValidation": true
+}

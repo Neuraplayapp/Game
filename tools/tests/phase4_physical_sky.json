@@ -1,0 +1,36 @@
+{
+  "name": "phase4_physical_sky",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "28,1.5,28",
+  "look": "37.8,3.3,30.2",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--weather", "dusk",
+    "--sky", "physical"
+  ],
+  "screenshot": "build/tests/phase4_physical_sky.png",
+  "expect": [
+    "sky=physical haze=1",
+    "weather[clock->el=0.080 az=1.350 color=(1.00 0.48 0.24) turb=2.20 cloud=0.35/0.80 speed=0.20 wind=(0.60 0.80)@1.5",
+    "[weather] loaded: rain=0.00 wetness=0.15 puddles=0.00 wind=1.5 sky=physical splashes=off",
+    "[meshlet] GPU profile over 40 frames",
+    "wrote screenshot: build/tests/phase4_physical_sky.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

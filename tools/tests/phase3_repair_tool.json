@@ -1,0 +1,32 @@
+{
+  "name": "phase3_repair_tool",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 18,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 2
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,k@6,F10@10",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_repair_tool.png",
+  "expect": [
+    "[select] body index=0",
+    "[pickaxe] hit body 0 (stone_wall)",
+    "[repair] restored body 0 (stone_wall) transform+health",
+    "[script] F10 repair"
+  ],
+  "reject": [
+    "failed:"
+  ],
+  "timeoutSeconds": 180
+}

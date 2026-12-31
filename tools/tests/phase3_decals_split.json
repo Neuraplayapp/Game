@@ -1,0 +1,35 @@
+{
+  "name": "phase3_decals_split",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 46,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 1
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,decal grime 1.6 0 0.3@8,decal moss 1.2 0 0.3@12,decalcheck@16,k@20,decalcheck split@40",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_decals_split.png",
+  "expect": [
+    "[decal] placed type=grime size=1.60 yaw=0.0 wrap=0.30 owner=301 tiles=4",
+    "[decal] placed type=moss size=1.20 yaw=0.0 wrap=0.30 owner=301 tiles=4",
+    "[decal] verify mode=basic tiles=8 placements=2 completeGroups=2 attached=8 owners=1",
+    "[fracture] stone_wall -> ",
+    "[decal] split 8 tile(s) from owner 301 onto",
+    "[decal] verify mode=split tiles=8 placements=2 completeGroups=2 attached=8"
+  ],
+  "expectRegex": [
+    "\\[decal\\] verify mode=split tiles=8 placements=2 completeGroups=2 attached=8 owners=\\d+ chunkOwners=[1-9]\\d* moved=[1-9]\\d* -> PASS"
+  ],
+  "reject": ["failed:", "ISSUE", "FAIL", "VUID-", "Validation Error"],
+  "timeoutSeconds": 300
+}

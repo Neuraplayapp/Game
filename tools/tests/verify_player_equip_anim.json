@@ -1,0 +1,40 @@
+{
+  "name": "verify_player_equip_anim",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 100,
+  "width": 640,
+  "height": 640,
+  "maxTexSize": 1024,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "viking_warrior",
+    "playerMode": "walk",
+    "timeOfDay": 13.5
+  },
+  "eye": "-1.95,1.12,1.55",
+  "look": "-2.6,1.0,4.4",
+  "scriptHotkeys": "shot build/tests/player_equip_idle.png@14,togglesword@18,shot build/tests/player_equip_a.png@30,togglesword@70,shot build/tests/player_equip_b.png@82",
+  "screenshot": "build/tests/verify_player_equip_anim.png",
+  "expect": [
+    "[player] rigged avatar 'viking_warrior' spawned",
+    "[player] sword equipped anim=equip handled=1",
+    "[player] sword sheathed anim=unequip handled=1",
+    "[capture] wrote build/tests/player_equip_a.png",
+    "[capture] wrote build/tests/player_equip_b.png",
+    "wrote screenshot: build/tests/verify_player_equip_anim.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 360
+}

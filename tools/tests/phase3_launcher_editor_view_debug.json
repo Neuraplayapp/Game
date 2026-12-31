@@ -1,0 +1,36 @@
+{
+  "name": "phase3_launcher_editor_view_debug",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "requireValidation": true,
+  "optics": {
+    "launcherEnabled": true,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "selectedAsset": "stone_wall",
+    "worldgenAutoPopulate": false
+  },
+  "scriptHotkeys": "s@6,launcherverify@10,s@12,launcherregend@16,launcherfresh@22,launcherstate@26,launcherroundtrip@32,launcherstate@36",
+  "extraArgs": ["--launcher", "on"],
+  "screenshot": "build/tests/phase3_launcher_editor_view_debug.png",
+  "expect": [
+    "validation layers: ON",
+    "[launcher] pre-launch hub open",
+    "editor_camera=(0.00 7.00 28.00)",
+    "[launcher-view] verify hub=1 commands=1 shortcuts=1 orbit=1 keptDist=1 dolly=1 pan=1 place=1 undo=1 redo=1 edits=1",
+    "-> PASS",
+    "[launcher-view] regenerate pending (command): 1 hand edit(s) will be lost",
+    "[launcher-view] start fresh: discarded 1 hand edit(s) undoClear=1 remaining=0 redo=0",
+    "[launcher-view] roundtrip editor=1 hub=1",
+    "-> PASS"
+  ],
+  "reject": ["-> ISSUE", "unavailable="],
+  "timeoutSeconds": 600
+}

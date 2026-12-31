@@ -1,0 +1,39 @@
+{
+  "name": "phase4_validation",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 12,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "env": {
+    "VK_TRIANGLE_VALIDATION": "1"
+  },
+  "requireValidation": true,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "quality"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--weather", "rain",
+    "--bloom", "on",
+    "--grade", "courtyard",
+    "--quality", "high",
+    "--dlss-rr", "on"
+  ],
+  "screenshot": "build/tests/phase4_validation.png",
+  "expect": [
+    "validation layers: ON",
+    "[dlss] DLSS Ray Reconstruction first evaluate ok:",
+    "[dlss] renderer: Ray Reconstruction active, NRD and TAA bypassed",
+    "[weather] loaded: rain=1.00 wetness=1.00 puddles=0.60 wind=6.0 sky=hdr splashes=wet-surface-rings",
+    "[post] bloom=on strength=0.040 grade=courtyard",
+    "wrote screenshot: build/tests/phase4_validation.png"
+  ],
+  "timeoutSeconds": 300
+}

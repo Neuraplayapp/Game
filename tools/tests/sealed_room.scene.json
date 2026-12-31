@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [6, 3, 6],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "flat",
+  "csgOps": [],
+  "instances": [
+    {"id": "401", "assetId": 3006, "transform": [2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, -0.25, 0, 1], "anchored": true, "materialOverrideId": -1, "damage": 0, "health": -1, "lightExtinguished": false, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "402", "assetId": 3006, "transform": [2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 4.65, 0, 1], "anchored": true, "materialOverrideId": -1, "damage": 0, "health": -1, "lightExtinguished": false, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "403", "assetId": 3002, "transform": [1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 2.25, -1.5, 1], "anchored": true, "materialOverrideId": -1, "damage": 0, "health": -1, "lightExtinguished": false, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "404", "assetId": 3002, "transform": [1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 2.25, 1.5, 1], "anchored": true, "materialOverrideId": -1, "damage": 0, "health": -1, "lightExtinguished": false, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "405", "assetId": 3002, "transform": [0, 0, -1.5, 0, 0, 1.5, 0, 0, 1.5, 0, 0, 0, -1.5, 2.25, 0, 1], "anchored": true, "materialOverrideId": -1, "damage": 0, "health": -1, "lightExtinguished": false, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "406", "assetId": 3002, "transform": [0, 0, -1.5, 0, 0, 1.5, 0, 0, 1.5, 0, 0, 0, 1.5, 2.25, 0, 1], "anchored": true, "materialOverrideId": -1, "damage": 0, "health": -1, "lightExtinguished": false, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}}
+  ]
+}

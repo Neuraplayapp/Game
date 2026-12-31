@@ -1,0 +1,24 @@
+{
+  "name": "w17_fly_no_avatar",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 16,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "cameraMode": "third",
+    "toolMode": "pickaxe",
+    "showViewmodel": true,
+    "dlssPreset": "off"
+  },
+  "scriptHotkeys": "flycheck@8",
+  "screenshot": "build/tests/w17_fly_no_avatar.png",
+  "expect": [
+    "[fly] check mode=fly camera=third tool=pickaxe hidden=1 viewmodel=0 -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 240
+}

@@ -1,0 +1,17 @@
+item axe 1
+item bucket 1
+item hoe 1
+item longsword 1
+item pickaxe 1
+item round_shield 1
+item spade 1
+item wheat_seed 6
+worn 0 dwarf_hair
+worn 1 dwarf_bracelet_1
+worn 2 dwarf_fabric
+worn 3 dwarf_bracelet_2
+worn 4 dwarf_pants
+worn 5 dwarf_boots
+worn 6 dwarf_belt
+worn 7 dwarf_bag
+held pickaxe

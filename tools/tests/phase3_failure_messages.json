@@ -1,0 +1,27 @@
+{
+  "name": "phase3_failure_messages",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 14,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,1.2",
+  "look": "2,0.0,3",
+  "scriptHotkeys": "ctrl+v@4,F6@8",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json", "--quick-save", "build/no_such_dir_xyz/out.scene.json"],
+  "screenshot": "build/tests/phase3_failure_messages.png",
+  "expect": [
+    "[message] error: Paste failed: clipboard empty",
+    "[message] error: Save failed (F6): build/no_such_dir_xyz/out.scene.json"
+  ],
+  "reject": ["failed: static"],
+  "timeoutSeconds": 120
+}

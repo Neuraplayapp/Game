@@ -1,0 +1,31 @@
+{
+  "name": "phase3_docking",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "f1@4,resetlayout@8,modeterrain@12,modestructure@20,modebuild@28,resetlayout@36",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_docking.png",
+  "expect": [
+    "[layout] default mode=build left=0.34 right=0.36",
+    "[command] run reset_layout (Reset panel layout) source=script",
+    "[layout] reset to default mode=build",
+    "[layout] default mode=terrain left=0.40 right=0.36",
+    "[layout] default mode=structure left=0.34 right=0.36",
+    "[layout] restored saved layout mode=build"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 240
+}

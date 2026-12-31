@@ -1,0 +1,34 @@
+{
+  "name": "phase1_place_delete_undo",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 86,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "selectedAsset": "stone_wall"
+  },
+  "eye": "20,4,26",
+  "look": "20,0,20",
+  "scriptHotkeys": "b@8,s@18,d@28,u@38,u@48,y@58,u@62,u@66,y@70",
+  "screenshot": "build/tests/phase1_place_delete_undo.png",
+  "expect": [
+    "placed stone_wall",
+    "deleted body",
+    "[cmd] undo kind=2",
+    "[cmd] undo kind=0",
+    "[cmd] redo kind=0",
+    "[cmd] undo kind=3",
+    "[cmd] redo kind=3"
+  ],
+  "reject": [
+    "history empty"
+  ],
+  "timeoutSeconds": 180
+}

@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [6, 3, 6],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "valley_ridge",
+  "csgOps": [],
+  "instances": [
+    {"id": "4201", "assetId": 4213, "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 4.263, -7.28, 1], "anchored": true, "materialOverrideId": -1, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "4202", "assetId": 4214, "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 4.2605, 7.28, 1], "anchored": true, "materialOverrideId": -1, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "4203", "assetId": 4219, "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 4.308, 18.3, 1], "anchored": true, "materialOverrideId": -1, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "4204", "assetId": 4207, "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 6.749, 31.0, 1], "anchored": true, "materialOverrideId": -1, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "4205", "assetId": 4200, "transform": [0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, -3.2, 1.4825, 5.0, 1], "anchored": true, "materialOverrideId": -1, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "4206", "assetId": 4201, "transform": [0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, -3.2, 1.397, 4.52, 1], "anchored": true, "materialOverrideId": -1, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "4207", "assetId": 4202, "transform": [0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, -3.2, 1.397, 5.48, 1], "anchored": true, "materialOverrideId": -1, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "4208", "assetId": 4229, "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.4, 0.194, 0.5, 1], "anchored": true, "materialOverrideId": -1, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}}
+  ],
+  "customAssets": [],
+  "customTextures": [],
+  "materialOverrides": [],
+  "playerPose": {"present": false, "position": [-13.0, 4.5, 13.0], "yaw": -0.75, "pitch": -0.05, "mode": "fly"}
+}

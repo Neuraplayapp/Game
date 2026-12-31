@@ -1,0 +1,7948 @@
+{
+ "version": 2,
+ "terrainSeed": 1337,
+ "chunkGridSize": [
+  9,
+  5,
+  9
+ ],
+ "chunkSize": 32,
+ "voxelSize": 0.5,
+ "terrainPreset": "flat",
+ "heightmapPath": "projects/templates/dungeon_height.png",
+ "heightmapMinY": -6.0,
+ "heightmapMaxY": 40.0,
+ "csgOps": [
+  {
+   "type": "paintLayer",
+   "center": [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    0.0,
+    0.1,
+    -14.67
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    0.0,
+    0.15,
+    -19.33
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    0.0,
+    0.27,
+    -24.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    2.0,
+    0.61,
+    -28.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    4.0,
+    0.97,
+    -32.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    6.0,
+    1.3,
+    -36.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    8.0,
+    1.64,
+    -40.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    8.86,
+    1.98,
+    -44.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    9.71,
+    2.31,
+    -48.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    10.57,
+    2.66,
+    -52.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    11.43,
+    3.01,
+    -56.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    12.29,
+    3.39,
+    -60.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  },
+  {
+   "type": "paintLayer",
+   "center": [
+    13.14,
+    3.68,
+    -64.0
+   ],
+   "radius": 3.0,
+   "bmin": [
+    0,
+    0,
+    0
+   ],
+   "bmax": [
+    0,
+    0,
+    0
+   ],
+   "layer": 3,
+   "strength": 1.45
+  }
+ ],
+ "instances": [
+  {
+   "id": "8122",
+   "assetId": 8122,
+   "transform": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    2.305,
+    0.0,
+    1.0
+   ],
+   "anchored": true,
+   "materialOverrideId": -1,
+   "physicsState": {
+    "linearVelocity": [
+     0,
+     0,
+     0
+    ],
+    "angularVelocity": [
+     0,
+     0,
+     0
+    ],
+    "sleeping": true,
+    "awake": false
+   }
+  },
+  {
+   "id": "3003",
+   "assetId": 3003,
+   "transform": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.5,
+    -6.2,
+    1.0
+   ],
+   "anchored": true,
+   "materialOverrideId": -1,
+   "physicsState": {
+    "linearVelocity": [
+     0,
+     0,
+     0
+    ],
+    "angularVelocity": [
+     0,
+     0,
+     0
+    ],
+    "sleeping": true,
+    "awake": false
+   }
+  },
+  {
+   "id": "9000",
+   "assetId": 3009,
+   "transform": [
+    6.3,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.1,
+    0.0,
+    0.0,
+    5.56,
+    -3.1,
+    1.0
+   ],
+   "anchored": true,
+   "materialOverrideId": -1,
+   "physicsState": {
+    "linearVelocity": [
+     0,
+     0,
+     0
+    ],
+    "angularVelocity": [
+     0,
+     0,
+     0
+    ],
+    "sleeping": true,
+    "awake": false
+   }
+  },
+  {
+   "id": "9001",
+   "assetId": 3009,
+   "transform": [
+    6.3,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.1,
+    0.0,
+    0.0,
+    5.56,
+    3.1,
+    1.0
+   ],
+   "anchored": true,
+   "materialOverrideId": -1,
+   "physicsState": {
+    "linearVelocity": [
+     0,
+     0,
+     0
+    ],
+    "angularVelocity": [
+     0,
+     0,
+     0
+    ],
+    "sleeping": true,
+    "awake": false
+   }
+  },
+  {
+   "id": "9002",
+   "assetId": 3013,
+   "transform": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.1,
+    -5.9,
+    1.0
+   ],
+   "anchored": true,
+   "materialOverrideId": -1,
+   "physicsState": {
+    "linearVelocity": [
+     0,
+     0,
+     0
+    ],
+    "angularVelocity": [
+     0,
+     0,
+     0
+    ],
+    "sleeping": true,
+    "awake": false
+   }
+  }
+ ],
+ "customAssets": [
+  {
+   "assetId": 8122,
+   "sourcePath": "assets_src/packs/zzzz_dungeon/dungeon_room.glb",
+   "metaPath": "assets_src/packs/zzzz_dungeon/zzzz_dungeon.meta.json",
+   "unitScale": 1.0
+  }
+ ],
+ "customTextures": [],
+ "materialOverrides": [],
+ "environment": {
+  "present": true,
+  "skyPath": "assets/sky.hdr",
+  "physicalSky": true,
+  "sunElevation": 0.26,
+  "sunAzimuth": -1.2,
+  "wetness": 0.0,
+  "rainIntensity": 0.0,
+  "puddleAmount": 0.0,
+  "cloudCoverage": 0.62,
+  "cloudDensity": 0.6,
+  "fogDensity": 0.0045,
+  "fogStartDist": 10.0,
+  "sunIntensity": 2.6,
+  "volumetricDensity": 0.005,
+  "primaryGroundTexture": "forest_leaves_02",
+  "exposureKey": 0.15
+ },
+ "dressing": [
+  {
+   "asset": "zzzz_fort_wall_03",
+   "at": [
+    -13,
+    -14
+   ],
+   "yaw": 90,
+   "solid": true,
+   "above": -20.0
+  },
+  {
+   "asset": "zzzz_fort_wall_04",
+   "at": [
+    13,
+    -14
+   ],
+   "yaw": 90,
+   "solid": true,
+   "above": -20.0
+  },
+  {
+   "asset": "zzzz_fort_wall_01",
+   "at": [
+    -9,
+    -23
+   ],
+   "yaw": 0,
+   "solid": true,
+   "above": -20.0
+  },
+  {
+   "asset": "zzzz_fort_wall_01",
+   "at": [
+    10,
+    -23
+   ],
+   "yaw": 0,
+   "solid": true,
+   "above": -20.0
+  },
+  {
+   "asset": "zzzz_fort_tower_round",
+   "at": [
+    -16,
+    12
+   ],
+   "yaw": 0,
+   "solid": true,
+   "above": -20.0,
+   "height": 12.0
+  },
+  {
+   "asset": "zzzz_mh_cart_02",
+   "at": [
+    6.5,
+    -14.0
+   ],
+   "yaw": 50,
+   "solid": true,
+   "above": -20.0
+  },
+  {
+   "asset": "zzzz_mh_barrel_01",
+   "at": [
+    -5.0,
+    -11.5
+   ],
+   "yaw": 0,
+   "solid": true,
+   "above": -20.0
+  },
+  {
+   "asset": "zzzz_mh_crate_01",
+   "at": [
+    -6.2,
+    -12.2
+   ],
+   "yaw": 20,
+   "solid": true,
+   "above": -20.0
+  },
+  {
+   "asset": "zzzz_mh_firewood",
+   "at": [
+    5.6,
+    -10.0
+   ],
+   "yaw": 90,
+   "solid": true,
+   "above": -20.0
+  },
+  {
+   "asset": "zzzz_fort_fire_pit",
+   "at": [
+    -2.8,
+    -15.5
+   ],
+   "yaw": 0,
+   "solid": true,
+   "above": -20.0
+  },
+  {
+   "asset": "zzzz_mh_signpost_02",
+   "at": [
+    3.0,
+    -25.5
+   ],
+   "yaw": 180,
+   "solid": true,
+   "above": -20.0
+  },
+  {
+   "asset": "large_iron_gate",
+   "at": [
+    0,
+    -23
+   ],
+   "yaw": 0,
+   "solid": true,
+   "above": -20.0
+  },
+  {
+   "asset": "zzzz_mh_lamppost_01",
+   "at": [
+    -2.4,
+    -9.4
+   ],
+   "yaw": 0,
+   "solid": true,
+   "above": -2.0
+  },
+  {
+   "asset": "zzzz_mh_lamppost_01",
+   "at": [
+    2.4,
+    -9.4
+   ],
+   "yaw": 0,
+   "solid": true,
+   "above": -2.0
+  },
+  {
+   "asset": "zzzz_mh_lamppost_01",
+   "at": [
+    -3.4,
+    -21.0
+   ],
+   "yaw": 0,
+   "solid": true,
+   "above": -2.0
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    -56.9,
+    29.41
+   ],
+   "yaw": 226.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.984,
+   "sink": 0.012,
+   "pitch": -0.493
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    33.81,
+    -35.32
+   ],
+   "yaw": 89.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.921,
+   "sink": 0.012,
+   "pitch": -1.69
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    -23.55,
+    13.17
+   ],
+   "yaw": 159.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.039,
+   "sink": 0.012,
+   "pitch": -0.597
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    62.2,
+    40.64
+   ],
+   "yaw": 256.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.128,
+   "sink": 0.012,
+   "pitch": 1.106
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    45.82,
+    -64.41
+   ],
+   "yaw": 349.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.172,
+   "sink": 0.012,
+   "pitch": -1.055
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    65.88,
+    -47.6
+   ],
+   "yaw": 23.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.072,
+   "sink": 0.012,
+   "pitch": 1.803
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    56.86,
+    -54.01
+   ],
+   "yaw": 158.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.063,
+   "sink": 0.012,
+   "pitch": 1.091
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    -55.42,
+    38.29
+   ],
+   "yaw": 101.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.1,
+   "sink": 0.012,
+   "pitch": 0.568
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    44.18,
+    44.01
+   ],
+   "yaw": 311.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.863,
+   "sink": 0.012,
+   "pitch": -1.455
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    19.5,
+    -22.23
+   ],
+   "yaw": 168.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.91,
+   "sink": 0.012,
+   "pitch": -1.055
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    23.58,
+    16.57
+   ],
+   "yaw": 319.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.948,
+   "sink": 0.012,
+   "pitch": 0.674
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    -44.54,
+    -21.58
+   ],
+   "yaw": 165.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.145,
+   "sink": 0.012,
+   "pitch": -0.337
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    44.13,
+    -11.4
+   ],
+   "yaw": 162.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.186,
+   "sink": 0.012,
+   "pitch": 0.722
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    26.2,
+    -28.38
+   ],
+   "yaw": 278.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.988,
+   "sink": 0.012,
+   "pitch": 0.581
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    -63.74,
+    -11.71
+   ],
+   "yaw": 299.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.188,
+   "sink": 0.012,
+   "pitch": 1.15
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    -64.56,
+    37.96
+   ],
+   "yaw": 29.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.161,
+   "sink": 0.012,
+   "pitch": -0.694
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    -34.93,
+    17.7
+   ],
+   "yaw": 201.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.008,
+   "sink": 0.012,
+   "pitch": 1.315
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    -42.43,
+    -29.09
+   ],
+   "yaw": 283.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.034,
+   "sink": 0.012,
+   "pitch": 0.126
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    12.41,
+    -21.94
+   ],
+   "yaw": 219.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.909,
+   "sink": 0.012,
+   "pitch": -1.776
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    -49.57,
+    -3.81
+   ],
+   "yaw": 299.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.195,
+   "sink": 0.012,
+   "pitch": 0.51
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    60.36,
+    45.83
+   ],
+   "yaw": 100.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.022,
+   "sink": 0.012,
+   "pitch": 0.568
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    -56.83,
+    43.58
+   ],
+   "yaw": 265.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.959,
+   "sink": 0.012,
+   "pitch": 0.679
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    3.75,
+    32.28
+   ],
+   "yaw": 316.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.11,
+   "sink": 0.012,
+   "pitch": 0.696
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    9.5,
+    59.4
+   ],
+   "yaw": 142.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.177,
+   "sink": 0.012,
+   "pitch": 0.966
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    -25.62,
+    -30.87
+   ],
+   "yaw": 65.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.881,
+   "sink": 0.012,
+   "pitch": 0.781
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    9.64,
+    -14.19
+   ],
+   "yaw": 124.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.019,
+   "sink": 0.012,
+   "pitch": 1.551
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    23.06,
+    57.39
+   ],
+   "yaw": 182.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.115,
+   "sink": 0.012,
+   "pitch": -1.711
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    -28.62,
+    19.22
+   ],
+   "yaw": 353.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.087,
+   "sink": 0.012,
+   "pitch": 0.871
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    -58.07,
+    -62.6
+   ],
+   "yaw": 32.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.946,
+   "sink": 0.012,
+   "pitch": -1.652
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    65.99,
+    8.66
+   ],
+   "yaw": 211.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.954,
+   "sink": 0.012,
+   "pitch": 0.266
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    51.05,
+    -6.56
+   ],
+   "yaw": 204.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.927,
+   "sink": 0.012,
+   "pitch": 1.59
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    -21.39,
+    2.02
+   ],
+   "yaw": 15.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.995,
+   "sink": 0.012,
+   "pitch": -1.901
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    36.46,
+    35.16
+   ],
+   "yaw": 63.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.19,
+   "sink": 0.012,
+   "pitch": 1.91
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    49.79,
+    -12.05
+   ],
+   "yaw": 192.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.091,
+   "sink": 0.012,
+   "pitch": 1.761
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    -46.79,
+    -49.78
+   ],
+   "yaw": 186.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.96,
+   "sink": 0.012,
+   "pitch": -1.611
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    -50.56,
+    -62.7
+   ],
+   "yaw": 209.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.012,
+   "sink": 0.012,
+   "pitch": 1.611
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    -11.0,
+    -25.6
+   ],
+   "yaw": 290.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.933,
+   "sink": 0.012,
+   "pitch": -1.665
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    -44.99,
+    9.36
+   ],
+   "yaw": 275.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.868,
+   "sink": 0.012,
+   "pitch": -0.991
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    -12.18,
+    -31.14
+   ],
+   "yaw": 342.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.021,
+   "sink": 0.012,
+   "pitch": -0.925
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    61.07,
+    4.88
+   ],
+   "yaw": 205.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.173,
+   "sink": 0.012,
+   "pitch": 1.059
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    -36.73,
+    -2.73
+   ],
+   "yaw": 155.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.188,
+   "sink": 0.012,
+   "pitch": 1.418
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    -31.62,
+    -19.37
+   ],
+   "yaw": 75.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.176,
+   "sink": 0.012,
+   "pitch": 1.787
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    -34.62,
+    -11.47
+   ],
+   "yaw": 280.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.142,
+   "sink": 0.012,
+   "pitch": -1.354
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    62.3,
+    -57.93
+   ],
+   "yaw": 180.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.969,
+   "sink": 0.012,
+   "pitch": 0.538
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    -36.5,
+    5.71
+   ],
+   "yaw": 98.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.925,
+   "sink": 0.012,
+   "pitch": -1.499
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    26.13,
+    -9.67
+   ],
+   "yaw": 350.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.192,
+   "sink": 0.012,
+   "pitch": -0.672
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    51.59,
+    56.79
+   ],
+   "yaw": 299.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.112,
+   "sink": 0.012,
+   "pitch": 1.952
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    -65.87,
+    6.7
+   ],
+   "yaw": 90.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.134,
+   "sink": 0.012,
+   "pitch": 1.379
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    42.36,
+    32.88
+   ],
+   "yaw": 205.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.995,
+   "sink": 0.012,
+   "pitch": -1.366
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    -33.43,
+    62.29
+   ],
+   "yaw": 81.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.173,
+   "sink": 0.012,
+   "pitch": 0.971
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    63.01,
+    -28.36
+   ],
+   "yaw": 73.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.175,
+   "sink": 0.012,
+   "pitch": 0.656
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_2a",
+   "at": [
+    -6.25,
+    36.04
+   ],
+   "yaw": 196.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.066,
+   "sink": 0.012,
+   "pitch": 1.393
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_1a",
+   "at": [
+    56.97,
+    64.71
+   ],
+   "yaw": 118.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.889,
+   "sink": 0.012,
+   "pitch": 1.073
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_forest_3a",
+   "at": [
+    -49.01,
+    41.7
+   ],
+   "yaw": 203.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.906,
+   "sink": 0.012,
+   "pitch": -0.149
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    16.96,
+    41.71
+   ],
+   "yaw": 305.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.859,
+   "sink": 0.012,
+   "pitch": -0.917
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    20.14,
+    10.08
+   ],
+   "yaw": 293.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.123,
+   "sink": 0.012,
+   "pitch": 0.858
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    -28.09,
+    -15.26
+   ],
+   "yaw": 1.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.04,
+   "sink": 0.012,
+   "pitch": 1.187
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    0.33,
+    -52.42
+   ],
+   "yaw": 187.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.806,
+   "sink": 0.012,
+   "pitch": -0.313
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    52.36,
+    -31.64
+   ],
+   "yaw": 17.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.125,
+   "sink": 0.012,
+   "pitch": -0.071
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    41.15,
+    19.34
+   ],
+   "yaw": 94.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.948,
+   "sink": 0.012,
+   "pitch": 0.431
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    -26.15,
+    -0.38
+   ],
+   "yaw": 37.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.82,
+   "sink": 0.012,
+   "pitch": 1.787
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    -38.35,
+    46.25
+   ],
+   "yaw": 194.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.84,
+   "sink": 0.012,
+   "pitch": -0.506
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    65.74,
+    45.27
+   ],
+   "yaw": 357.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.066,
+   "sink": 0.012,
+   "pitch": -0.961
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    -59.44,
+    50.12
+   ],
+   "yaw": 111.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.026,
+   "sink": 0.012,
+   "pitch": -1.2
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    -23.77,
+    -62.93
+   ],
+   "yaw": 149.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.954,
+   "sink": 0.012,
+   "pitch": -0.88
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    -35.82,
+    -24.85
+   ],
+   "yaw": 308.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.036,
+   "sink": 0.012,
+   "pitch": -1.948
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    -15.94,
+    -41.62
+   ],
+   "yaw": 104.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.825,
+   "sink": 0.012,
+   "pitch": -1.96
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    -16.65,
+    -23.7
+   ],
+   "yaw": 245.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.853,
+   "sink": 0.012,
+   "pitch": 0.293
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    -7.57,
+    57.11
+   ],
+   "yaw": 84.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.091,
+   "sink": 0.012,
+   "pitch": -1.033
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    9.5,
+    64.88
+   ],
+   "yaw": 40.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.964,
+   "sink": 0.012,
+   "pitch": 0.85
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    29.01,
+    8.87
+   ],
+   "yaw": 71.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.972,
+   "sink": 0.012,
+   "pitch": 1.146
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    -18.51,
+    48.56
+   ],
+   "yaw": 233.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.088,
+   "sink": 0.012,
+   "pitch": 1.304
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    -44.6,
+    -13.49
+   ],
+   "yaw": 125.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.142,
+   "sink": 0.012,
+   "pitch": -1.035
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    -39.35,
+    -59.58
+   ],
+   "yaw": 146.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.791,
+   "sink": 0.012,
+   "pitch": 0.995
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    -2.95,
+    -36.21
+   ],
+   "yaw": 163.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.779,
+   "sink": 0.012,
+   "pitch": -0.047
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    9.1,
+    25.92
+   ],
+   "yaw": 202.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.808,
+   "sink": 0.012,
+   "pitch": 1.125
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    4.59,
+    19.83
+   ],
+   "yaw": 204.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.059,
+   "sink": 0.012,
+   "pitch": -1.196
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    35.27,
+    -10.85
+   ],
+   "yaw": 93.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.036,
+   "sink": 0.012,
+   "pitch": -1.8
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    35.63,
+    57.76
+   ],
+   "yaw": 280.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.14,
+   "sink": 0.012,
+   "pitch": -1.404
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    -52.25,
+    18.73
+   ],
+   "yaw": 265.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.817,
+   "sink": 0.012,
+   "pitch": -1.358
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    -63.1,
+    19.72
+   ],
+   "yaw": 273.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.145,
+   "sink": 0.012,
+   "pitch": -0.812
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    -7.04,
+    43.17
+   ],
+   "yaw": 206.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.879,
+   "sink": 0.012,
+   "pitch": -1.713
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    21.5,
+    -33.2
+   ],
+   "yaw": 251.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.928,
+   "sink": 0.012,
+   "pitch": -0.367
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    -41.33,
+    5.71
+   ],
+   "yaw": 183.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.119,
+   "sink": 0.012,
+   "pitch": -1.654
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    2.44,
+    -42.82
+   ],
+   "yaw": 162.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.118,
+   "sink": 0.012,
+   "pitch": -1.712
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    -43.85,
+    15.06
+   ],
+   "yaw": 217.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.758,
+   "sink": 0.012,
+   "pitch": -1.572
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    28.91,
+    -45.41
+   ],
+   "yaw": 152.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.922,
+   "sink": 0.012,
+   "pitch": -0.669
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    -50.72,
+    35.1
+   ],
+   "yaw": 297.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.883,
+   "sink": 0.012,
+   "pitch": -0.876
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    -2.06,
+    35.55
+   ],
+   "yaw": 325.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.795,
+   "sink": 0.012,
+   "pitch": 0.455
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    -34.89,
+    41.68
+   ],
+   "yaw": 154.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.131,
+   "sink": 0.012,
+   "pitch": -0.438
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    21.04,
+    28.6
+   ],
+   "yaw": 60.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.78,
+   "sink": 0.012,
+   "pitch": -0.021
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    52.48,
+    63.85
+   ],
+   "yaw": 64.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.045,
+   "sink": 0.012,
+   "pitch": -1.579
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    61.86,
+    -63.14
+   ],
+   "yaw": 338.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.836,
+   "sink": 0.012,
+   "pitch": 1.038
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    10.79,
+    44.21
+   ],
+   "yaw": 3.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.969,
+   "sink": 0.012,
+   "pitch": 0.749
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    -44.96,
+    -62.07
+   ],
+   "yaw": 60.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.979,
+   "sink": 0.012,
+   "pitch": 0.886
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    13.79,
+    -3.33
+   ],
+   "yaw": 87.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.094,
+   "sink": 0.012,
+   "pitch": 0.665
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    46.79,
+    31.48
+   ],
+   "yaw": 344.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.768,
+   "sink": 0.012,
+   "pitch": -1.01
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    15.46,
+    -28.67
+   ],
+   "yaw": 22.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.035,
+   "sink": 0.012,
+   "pitch": 1.493
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    -59.8,
+    0.59
+   ],
+   "yaw": 141.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.064,
+   "sink": 0.012,
+   "pitch": -0.081
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    64.25,
+    -39.79
+   ],
+   "yaw": 112.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.867,
+   "sink": 0.012,
+   "pitch": -1.376
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    30.43,
+    17.74
+   ],
+   "yaw": 321.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.066,
+   "sink": 0.012,
+   "pitch": -0.929
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    30.8,
+    49.86
+   ],
+   "yaw": 161.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.82,
+   "sink": 0.012,
+   "pitch": 0.852
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    37.92,
+    -24.71
+   ],
+   "yaw": 171.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.043,
+   "sink": 0.012,
+   "pitch": 0.523
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    -14.79,
+    3.25
+   ],
+   "yaw": 63.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.053,
+   "sink": 0.012,
+   "pitch": 1.367
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    25.34,
+    32.27
+   ],
+   "yaw": 22.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.91,
+   "sink": 0.012,
+   "pitch": 1.052
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    64.46,
+    -5.3
+   ],
+   "yaw": 343.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.934,
+   "sink": 0.012,
+   "pitch": 0.113
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    -6.22,
+    -41.25
+   ],
+   "yaw": 224.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.987,
+   "sink": 0.012,
+   "pitch": -1.141
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    43.39,
+    -22.9
+   ],
+   "yaw": 312.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.821,
+   "sink": 0.012,
+   "pitch": -0.328
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    48.92,
+    -2.17
+   ],
+   "yaw": 240.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.986,
+   "sink": 0.012,
+   "pitch": -1.117
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    65.42,
+    32.94
+   ],
+   "yaw": 332.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.882,
+   "sink": 0.012,
+   "pitch": 0.425
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1b",
+   "at": [
+    33.23,
+    41.04
+   ],
+   "yaw": 18.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.933,
+   "sink": 0.012,
+   "pitch": 1.44
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_2a",
+   "at": [
+    -3.07,
+    -65.06
+   ],
+   "yaw": 77.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.015,
+   "sink": 0.012,
+   "pitch": 1.616
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    -19.77,
+    -27.54
+   ],
+   "yaw": 34.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.147,
+   "sink": 0.012,
+   "pitch": -1.568
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_field_1a",
+   "at": [
+    15.91,
+    -42.01
+   ],
+   "yaw": 277.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.847,
+   "sink": 0.012,
+   "pitch": 0.75
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    -64.94,
+    -33.38
+   ],
+   "yaw": 250.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.708,
+   "sink": 0.012,
+   "pitch": -1.442
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1a",
+   "at": [
+    43.12,
+    29.09
+   ],
+   "yaw": 355.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.766,
+   "sink": 0.012,
+   "pitch": -0.24
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1a",
+   "at": [
+    -46.1,
+    -40.38
+   ],
+   "yaw": 77.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.167,
+   "sink": 0.012,
+   "pitch": 0.402
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    -26.26,
+    9.62
+   ],
+   "yaw": 109.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.195,
+   "sink": 0.012,
+   "pitch": 1.022
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    -6.46,
+    -33.22
+   ],
+   "yaw": 353.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.127,
+   "sink": 0.012,
+   "pitch": -1.49
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    -40.64,
+    -48.76
+   ],
+   "yaw": 160.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.094,
+   "sink": 0.012,
+   "pitch": 1.862
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1a",
+   "at": [
+    29.85,
+    -20.89
+   ],
+   "yaw": 167.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.108,
+   "sink": 0.012,
+   "pitch": 0.689
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1a",
+   "at": [
+    -19.25,
+    24.25
+   ],
+   "yaw": 117.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.81,
+   "sink": 0.012,
+   "pitch": 0.425
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    -34.48,
+    -50.94
+   ],
+   "yaw": 154.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.075,
+   "sink": 0.012,
+   "pitch": 1.541
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1a",
+   "at": [
+    -60.77,
+    -34.97
+   ],
+   "yaw": 239.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.833,
+   "sink": 0.012,
+   "pitch": -0.236
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    -0.13,
+    20.06
+   ],
+   "yaw": 144.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.114,
+   "sink": 0.012,
+   "pitch": -0.975
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1b",
+   "at": [
+    43.08,
+    -62.39
+   ],
+   "yaw": 54.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.739,
+   "sink": 0.012,
+   "pitch": -1.309
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    -7.25,
+    -12.61
+   ],
+   "yaw": 359.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.005,
+   "sink": 0.012,
+   "pitch": -1.989
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1a",
+   "at": [
+    24.23,
+    12.51
+   ],
+   "yaw": 289.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.956,
+   "sink": 0.012,
+   "pitch": -0.209
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    -23.95,
+    50.19
+   ],
+   "yaw": 54.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.102,
+   "sink": 0.012,
+   "pitch": 1.939
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1b",
+   "at": [
+    46.96,
+    19.28
+   ],
+   "yaw": 38.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.863,
+   "sink": 0.012,
+   "pitch": -1.061
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    31.91,
+    56.3
+   ],
+   "yaw": 330.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.996,
+   "sink": 0.012,
+   "pitch": 0.44
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1a",
+   "at": [
+    17.89,
+    56.42
+   ],
+   "yaw": 188.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.133,
+   "sink": 0.012,
+   "pitch": -0.29
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1b",
+   "at": [
+    35.24,
+    -20.01
+   ],
+   "yaw": 123.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.159,
+   "sink": 0.012,
+   "pitch": -1.442
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    -53.83,
+    -3.89
+   ],
+   "yaw": 16.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.156,
+   "sink": 0.012,
+   "pitch": 0.552
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    30.43,
+    -2.97
+   ],
+   "yaw": 295.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.061,
+   "sink": 0.012,
+   "pitch": 0.413
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    14.19,
+    -6.11
+   ],
+   "yaw": 239.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.153,
+   "sink": 0.012,
+   "pitch": -0.324
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1a",
+   "at": [
+    -54.54,
+    55.63
+   ],
+   "yaw": 359.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.985,
+   "sink": 0.012,
+   "pitch": 1.034
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    -23.18,
+    -17.4
+   ],
+   "yaw": 197.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.023,
+   "sink": 0.012,
+   "pitch": 1.351
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    -51.49,
+    -30.82
+   ],
+   "yaw": 106.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.008,
+   "sink": 0.012,
+   "pitch": -0.557
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1b",
+   "at": [
+    37.56,
+    44.25
+   ],
+   "yaw": 104.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.836,
+   "sink": 0.012,
+   "pitch": 0.423
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1a",
+   "at": [
+    -48.62,
+    63.12
+   ],
+   "yaw": 292.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.143,
+   "sink": 0.012,
+   "pitch": 1.154
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1b",
+   "at": [
+    -46.12,
+    42.32
+   ],
+   "yaw": 280.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.107,
+   "sink": 0.012,
+   "pitch": 0.303
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_2a",
+   "at": [
+    35.29,
+    -55.44
+   ],
+   "yaw": 129.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.104,
+   "sink": 0.012,
+   "pitch": 1.47
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_sapling_1a",
+   "at": [
+    49.97,
+    -55.64
+   ],
+   "yaw": 80.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.01,
+   "sink": 0.012,
+   "pitch": 1.718
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_06",
+   "at": [
+    29.34,
+    50.14
+   ],
+   "yaw": -166.5,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.9,
+   "sink": 0.36,
+   "pitch": -3.541
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_07",
+   "at": [
+    42.35,
+    -50.09
+   ],
+   "yaw": -9.4,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.859,
+   "sink": 0.36,
+   "pitch": 10.035
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_04",
+   "at": [
+    -2.92,
+    53.84
+   ],
+   "yaw": -203.3,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.99,
+   "sink": 0.36,
+   "pitch": -3.672
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_02",
+   "at": [
+    2.0,
+    61.56
+   ],
+   "yaw": -151.3,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.237,
+   "sink": 0.36,
+   "pitch": -6.022
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_04",
+   "at": [
+    -56.14,
+    -46.28
+   ],
+   "yaw": 84.8,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.889,
+   "sink": 0.36,
+   "pitch": -9.739
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_07",
+   "at": [
+    -50.91,
+    31.96
+   ],
+   "yaw": 116.0,
+   "solid": false,
+   "above": -6.0,
+   "height": 2.13,
+   "sink": 0.36,
+   "pitch": -9.089
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_02",
+   "at": [
+    -44.18,
+    47.13
+   ],
+   "yaw": 123.7,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.495,
+   "sink": 0.36,
+   "pitch": 13.666
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_07",
+   "at": [
+    22.45,
+    -63.7
+   ],
+   "yaw": 15.3,
+   "solid": false,
+   "above": -6.0,
+   "height": 2.0,
+   "sink": 0.36,
+   "pitch": 11.925
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_01",
+   "at": [
+    -46.81,
+    -54.6
+   ],
+   "yaw": 51.2,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.37,
+   "sink": 0.36,
+   "pitch": 7.312
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_04",
+   "at": [
+    50.6,
+    54.79
+   ],
+   "yaw": -98.9,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.62,
+   "sink": 0.36,
+   "pitch": -2.35
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_02",
+   "at": [
+    54.88,
+    -34.58
+   ],
+   "yaw": -110.1,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.63,
+   "sink": 0.36,
+   "pitch": 9.414
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_02",
+   "at": [
+    20.83,
+    -48.75
+   ],
+   "yaw": -3.5,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.395,
+   "sink": 0.36,
+   "pitch": 10.18
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_03",
+   "at": [
+    -57.55,
+    33.05
+   ],
+   "yaw": 92.4,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.431,
+   "sink": 0.36,
+   "pitch": 12.092
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_01",
+   "at": [
+    -18.73,
+    -63.86
+   ],
+   "yaw": -28.5,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.87,
+   "sink": 0.36,
+   "pitch": 2.426
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_03",
+   "at": [
+    -14.09,
+    -58.03
+   ],
+   "yaw": 23.3,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.867,
+   "sink": 0.36,
+   "pitch": -9.711
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_03",
+   "at": [
+    -23.02,
+    -61.3
+   ],
+   "yaw": 11.9,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.697,
+   "sink": 0.36,
+   "pitch": -13.781
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_02",
+   "at": [
+    -41.62,
+    -63.08
+   ],
+   "yaw": 23.2,
+   "solid": false,
+   "above": -6.0,
+   "height": 2.16,
+   "sink": 0.36,
+   "pitch": 11.86
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_03",
+   "at": [
+    -57.08,
+    58.04
+   ],
+   "yaw": 104.2,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.75,
+   "sink": 0.36,
+   "pitch": -7.442
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_02",
+   "at": [
+    -55.44,
+    11.1
+   ],
+   "yaw": 133.3,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.13,
+   "sink": 0.36,
+   "pitch": -3.488
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_05",
+   "at": [
+    34.23,
+    63.44
+   ],
+   "yaw": -151.0,
+   "solid": false,
+   "above": -6.0,
+   "height": 2.0,
+   "sink": 0.36,
+   "pitch": 6.112
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_01",
+   "at": [
+    61.82,
+    -29.16
+   ],
+   "yaw": -83.9,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.44,
+   "sink": 0.36,
+   "pitch": -11.012
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_06",
+   "at": [
+    39.83,
+    -48.32
+   ],
+   "yaw": -47.6,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.68,
+   "sink": 0.36,
+   "pitch": -1.092
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_05",
+   "at": [
+    -62.55,
+    -35.02
+   ],
+   "yaw": 84.0,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.385,
+   "sink": 0.36,
+   "pitch": -4.069
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_03",
+   "at": [
+    7.09,
+    52.78
+   ],
+   "yaw": -145.7,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.54,
+   "sink": 0.36,
+   "pitch": 0.644
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_03",
+   "at": [
+    55.48,
+    36.81
+   ],
+   "yaw": -98.4,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.992,
+   "sink": 0.36,
+   "pitch": -0.083
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_03",
+   "at": [
+    -55.51,
+    18.26
+   ],
+   "yaw": 143.1,
+   "solid": false,
+   "above": -6.0,
+   "height": 0.962,
+   "sink": 0.36,
+   "pitch": 7.083
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_03",
+   "at": [
+    54.15,
+    50.19
+   ],
+   "yaw": -112.0,
+   "solid": false,
+   "above": -6.0,
+   "height": 0.991,
+   "sink": 0.36,
+   "pitch": -0.822
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_06",
+   "at": [
+    -56.95,
+    -30.32
+   ],
+   "yaw": 96.0,
+   "solid": false,
+   "above": -6.0,
+   "height": 0.936,
+   "sink": 0.36,
+   "pitch": 5.987
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_07",
+   "at": [
+    -23.21,
+    65.62
+   ],
+   "yaw": 163.9,
+   "solid": false,
+   "above": -6.0,
+   "height": 2.03,
+   "sink": 0.36,
+   "pitch": 3.805
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_05",
+   "at": [
+    -54.29,
+    -38.11
+   ],
+   "yaw": 92.9,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.187,
+   "sink": 0.36,
+   "pitch": -4.532
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_02",
+   "at": [
+    53.02,
+    41.24
+   ],
+   "yaw": -136.0,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.611,
+   "sink": 0.36,
+   "pitch": 4.042
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_01",
+   "at": [
+    44.65,
+    -58.67
+   ],
+   "yaw": -3.9,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.171,
+   "sink": 0.36,
+   "pitch": -7.656
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_02",
+   "at": [
+    -60.11,
+    12.55
+   ],
+   "yaw": 146.8,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.649,
+   "sink": 0.36,
+   "pitch": 0.554
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_04",
+   "at": [
+    -49.41,
+    56.54
+   ],
+   "yaw": 136.4,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.92,
+   "sink": 0.36,
+   "pitch": 13.374
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_04",
+   "at": [
+    5.12,
+    -61.59
+   ],
+   "yaw": 7.4,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.107,
+   "sink": 0.36,
+   "pitch": -1.01
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_04",
+   "at": [
+    62.96,
+    10.45
+   ],
+   "yaw": -117.5,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.26,
+   "sink": 0.36,
+   "pitch": -8.583
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_06",
+   "at": [
+    -36.89,
+    65.69
+   ],
+   "yaw": 120.5,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.76,
+   "sink": 0.36,
+   "pitch": -13.502
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_07",
+   "at": [
+    20.37,
+    63.36
+   ],
+   "yaw": -162.8,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.039,
+   "sink": 0.36,
+   "pitch": 4.77
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_01",
+   "at": [
+    53.94,
+    -39.48
+   ],
+   "yaw": -77.7,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.312,
+   "sink": 0.36,
+   "pitch": 0.482
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_03",
+   "at": [
+    51.33,
+    10.57
+   ],
+   "yaw": -79.5,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.551,
+   "sink": 0.36,
+   "pitch": -7.651
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_04",
+   "at": [
+    50.17,
+    50.58
+   ],
+   "yaw": -138.9,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.61,
+   "sink": 0.36,
+   "pitch": -12.356
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_03",
+   "at": [
+    -48.4,
+    -27.56
+   ],
+   "yaw": 55.5,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.51,
+   "sink": 0.36,
+   "pitch": -1.094
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_05",
+   "at": [
+    -56.77,
+    2.89
+   ],
+   "yaw": 85.4,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.87,
+   "sink": 0.36,
+   "pitch": -2.916
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_06",
+   "at": [
+    -62.64,
+    29.7
+   ],
+   "yaw": 103.4,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.73,
+   "sink": 0.36,
+   "pitch": 3.404
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_06",
+   "at": [
+    -47.96,
+    -57.27
+   ],
+   "yaw": 67.2,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.848,
+   "sink": 0.36,
+   "pitch": 11.26
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_05",
+   "at": [
+    -54.62,
+    23.17
+   ],
+   "yaw": 108.0,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.446,
+   "sink": 0.36,
+   "pitch": -0.086
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_07",
+   "at": [
+    53.77,
+    -14.1
+   ],
+   "yaw": -109.4,
+   "solid": false,
+   "above": -6.0,
+   "height": 2.01,
+   "sink": 0.36,
+   "pitch": 8.619
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_07",
+   "at": [
+    64.72,
+    -48.58
+   ],
+   "yaw": 52.7,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.702,
+   "sink": 0.36,
+   "pitch": -4.045
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_05",
+   "at": [
+    -50.87,
+    41.33
+   ],
+   "yaw": 107.6,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.78,
+   "sink": 0.36,
+   "pitch": 2.729
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_04",
+   "at": [
+    63.02,
+    41.08
+   ],
+   "yaw": -78.5,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.62,
+   "sink": 0.36,
+   "pitch": 0.948
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_03",
+   "at": [
+    -65.77,
+    30.79
+   ],
+   "yaw": 125.6,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.439,
+   "sink": 0.36,
+   "pitch": 3.295
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_04",
+   "at": [
+    -33.15,
+    63.19
+   ],
+   "yaw": 135.0,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.37,
+   "sink": 0.36,
+   "pitch": -7.629
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_04",
+   "at": [
+    -65.96,
+    40.63
+   ],
+   "yaw": 120.2,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.77,
+   "sink": 0.36,
+   "pitch": 6.038
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_01",
+   "at": [
+    46.09,
+    45.0
+   ],
+   "yaw": -107.9,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.825,
+   "sink": 0.36,
+   "pitch": -11.432
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_05",
+   "at": [
+    33.95,
+    55.99
+   ],
+   "yaw": -125.7,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.89,
+   "sink": 0.36,
+   "pitch": 12.457
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_01",
+   "at": [
+    61.81,
+    -46.69
+   ],
+   "yaw": -8.6,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.646,
+   "sink": 0.36,
+   "pitch": -4.673
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_06",
+   "at": [
+    57.74,
+    -34.83
+   ],
+   "yaw": -77.8,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.65,
+   "sink": 0.36,
+   "pitch": -9.725
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_04",
+   "at": [
+    49.22,
+    31.53
+   ],
+   "yaw": -104.2,
+   "solid": false,
+   "above": -6.0,
+   "height": 2.156,
+   "sink": 0.36,
+   "pitch": -10.04
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_06",
+   "at": [
+    -29.37,
+    65.38
+   ],
+   "yaw": 175.4,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.7,
+   "sink": 0.36,
+   "pitch": -8.205
+  },
+  {
+   "asset": "zzzz_ue_sm_rock_07",
+   "at": [
+    -48.07,
+    32.91
+   ],
+   "yaw": 90.0,
+   "solid": false,
+   "above": -6.0,
+   "height": 1.706,
+   "sink": 0.36,
+   "pitch": -6.507
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    10.25,
+    19.38
+   ],
+   "yaw": 171.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.248,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -23.68,
+    13.76
+   ],
+   "yaw": 198.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.185,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    -18.12,
+    -36.5
+   ],
+   "yaw": 109.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.231,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    -7.34,
+    -12.38
+   ],
+   "yaw": 297.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.33,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -21.57,
+    6.49
+   ],
+   "yaw": 148.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.165,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    14.62,
+    15.64
+   ],
+   "yaw": 126.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.223,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -11.82,
+    8.19
+   ],
+   "yaw": 100.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.995,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    -14.5,
+    27.72
+   ],
+   "yaw": 315.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.112,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    -19.87,
+    -35.25
+   ],
+   "yaw": 9.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.194,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -29.69,
+    10.46
+   ],
+   "yaw": 330.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.182,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -6.02,
+    -15.1
+   ],
+   "yaw": 8.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.242,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    -10.27,
+    -13.44
+   ],
+   "yaw": 314.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.86,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    16.78,
+    31.15
+   ],
+   "yaw": 232.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.127,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    7.86,
+    -21.08
+   ],
+   "yaw": 99.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.035,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    -23.18,
+    -7.35
+   ],
+   "yaw": 303.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.108,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    5.77,
+    19.37
+   ],
+   "yaw": 203.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.142,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    12.96,
+    5.81
+   ],
+   "yaw": 144.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.372,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -12.35,
+    20.47
+   ],
+   "yaw": 164.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.045,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -17.86,
+    9.21
+   ],
+   "yaw": 163.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.344,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    21.36,
+    19.89
+   ],
+   "yaw": 22.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.24,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    29.66,
+    20.32
+   ],
+   "yaw": 20.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.152,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    4.31,
+    16.16
+   ],
+   "yaw": 311.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.289,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -7.65,
+    -22.35
+   ],
+   "yaw": 152.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.128,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    -19.18,
+    -37.72
+   ],
+   "yaw": 82.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.382,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    0.14,
+    -38.1
+   ],
+   "yaw": 87.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.941,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    5.75,
+    -14.04
+   ],
+   "yaw": 83.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.275,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -25.38,
+    -4.4
+   ],
+   "yaw": 288.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.386,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    44.2,
+    5.57
+   ],
+   "yaw": 263.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.981,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    -14.28,
+    -20.7
+   ],
+   "yaw": 250.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.878,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -18.03,
+    -18.5
+   ],
+   "yaw": 156.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.86,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    16.69,
+    44.78
+   ],
+   "yaw": 75.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.068,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    -14.18,
+    30.51
+   ],
+   "yaw": 217.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.169,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    -31.29,
+    8.83
+   ],
+   "yaw": 12.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.085,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -5.32,
+    40.59
+   ],
+   "yaw": 174.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.962,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    6.22,
+    32.43
+   ],
+   "yaw": 193.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.048,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -12.76,
+    -10.82
+   ],
+   "yaw": 89.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.299,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    25.25,
+    -31.05
+   ],
+   "yaw": 6.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.094,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    47.08,
+    21.63
+   ],
+   "yaw": 96.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.104,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -18.51,
+    11.54
+   ],
+   "yaw": 292.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.12,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    1.95,
+    26.34
+   ],
+   "yaw": 129.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.317,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -15.63,
+    -4.2
+   ],
+   "yaw": 231.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.318,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    14.5,
+    44.55
+   ],
+   "yaw": 234.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.044,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    20.18,
+    7.53
+   ],
+   "yaw": 178.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.092,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -65.29,
+    -5.51
+   ],
+   "yaw": 86.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.04,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    -6.0,
+    -31.05
+   ],
+   "yaw": 200.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.13,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    -28.1,
+    -4.3
+   ],
+   "yaw": 124.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.952,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    -29.08,
+    8.73
+   ],
+   "yaw": 252.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.287,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    23.3,
+    5.73
+   ],
+   "yaw": 236.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.823,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    18.34,
+    -17.93
+   ],
+   "yaw": 149.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.136,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    -12.92,
+    -10.66
+   ],
+   "yaw": 348.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.312,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    -31.58,
+    29.95
+   ],
+   "yaw": 45.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.823,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    -5.68,
+    42.85
+   ],
+   "yaw": 146.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.881,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    -13.92,
+    -10.82
+   ],
+   "yaw": 183.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.249,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -27.23,
+    11.68
+   ],
+   "yaw": 325.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.285,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -12.55,
+    -27.04
+   ],
+   "yaw": 321.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.257,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -23.36,
+    -6.64
+   ],
+   "yaw": 50.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.992,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -19.13,
+    15.93
+   ],
+   "yaw": 157.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.106,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    19.35,
+    6.52
+   ],
+   "yaw": 264.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.181,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -4.11,
+    -31.59
+   ],
+   "yaw": 150.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.216,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    12.15,
+    9.08
+   ],
+   "yaw": 162.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.181,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    -11.45,
+    -14.04
+   ],
+   "yaw": 57.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.917,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    -28.49,
+    -28.54
+   ],
+   "yaw": 40.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.317,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    -10.1,
+    13.46
+   ],
+   "yaw": 272.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.142,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    -18.65,
+    -18.87
+   ],
+   "yaw": 332.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.051,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    36.58,
+    19.15
+   ],
+   "yaw": 201.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.911,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    14.61,
+    19.81
+   ],
+   "yaw": 346.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.367,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    5.97,
+    16.88
+   ],
+   "yaw": 340.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.365,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -11.25,
+    12.4
+   ],
+   "yaw": 297.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.945,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    42.01,
+    -14.23
+   ],
+   "yaw": 237.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.141,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -2.86,
+    45.23
+   ],
+   "yaw": 337.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.113,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    30.88,
+    11.95
+   ],
+   "yaw": 148.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.303,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    -29.14,
+    -17.08
+   ],
+   "yaw": 185.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.981,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    16.57,
+    -25.38
+   ],
+   "yaw": 246.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.207,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    6.55,
+    20.06
+   ],
+   "yaw": 60.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.864,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    49.99,
+    0.81
+   ],
+   "yaw": 336.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.2,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    24.53,
+    14.83
+   ],
+   "yaw": 75.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.235,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    -35.91,
+    -19.74
+   ],
+   "yaw": 65.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.267,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -17.3,
+    -32.78
+   ],
+   "yaw": 312.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.106,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    17.38,
+    11.88
+   ],
+   "yaw": 255.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.94,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -15.52,
+    12.98
+   ],
+   "yaw": 96.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.363,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    -44.74,
+    6.51
+   ],
+   "yaw": 315.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.333,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    14.95,
+    -27.24
+   ],
+   "yaw": 123.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.942,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    -35.86,
+    -2.43
+   ],
+   "yaw": 292.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.326,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -2.13,
+    20.27
+   ],
+   "yaw": 15.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.056,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    -14.77,
+    -50.95
+   ],
+   "yaw": 348.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.048,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -12.64,
+    8.18
+   ],
+   "yaw": 323.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.337,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    11.23,
+    -17.38
+   ],
+   "yaw": 274.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.221,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -15.34,
+    -12.4
+   ],
+   "yaw": 40.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.87,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    -7.88,
+    15.08
+   ],
+   "yaw": 158.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.213,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    7.56,
+    21.55
+   ],
+   "yaw": 281.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.257,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -33.61,
+    4.43
+   ],
+   "yaw": 271.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.369,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    -29.15,
+    9.69
+   ],
+   "yaw": 295.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.216,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -30.58,
+    -4.64
+   ],
+   "yaw": 70.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.907,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    -1.23,
+    26.9
+   ],
+   "yaw": 36.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.105,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    10.26,
+    37.35
+   ],
+   "yaw": 265.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.848,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -22.24,
+    -6.74
+   ],
+   "yaw": 101.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.884,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    -21.05,
+    -12.13
+   ],
+   "yaw": 268.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.045,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    24.59,
+    -10.04
+   ],
+   "yaw": 133.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.023,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -5.63,
+    36.67
+   ],
+   "yaw": 151.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.332,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    -11.11,
+    -11.0
+   ],
+   "yaw": 217.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.219,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    26.28,
+    -9.73
+   ],
+   "yaw": 181.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.212,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -17.14,
+    -10.3
+   ],
+   "yaw": 245.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.851,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    -13.5,
+    17.47
+   ],
+   "yaw": 131.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.838,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -40.55,
+    -33.2
+   ],
+   "yaw": 306.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.185,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -25.37,
+    -22.18
+   ],
+   "yaw": 153.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.819,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    14.1,
+    33.17
+   ],
+   "yaw": 300.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.859,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    12.05,
+    26.8
+   ],
+   "yaw": 253.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.863,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -18.6,
+    16.5
+   ],
+   "yaw": 102.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.958,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -36.88,
+    0.1
+   ],
+   "yaw": 264.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.268,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    20.69,
+    -19.26
+   ],
+   "yaw": 126.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.806,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    -17.14,
+    -15.0
+   ],
+   "yaw": 34.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.864,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    13.41,
+    7.95
+   ],
+   "yaw": 231.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.84,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    -8.75,
+    -11.08
+   ],
+   "yaw": 182.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.317,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    18.43,
+    3.65
+   ],
+   "yaw": 111.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.385,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    -5.42,
+    30.27
+   ],
+   "yaw": 132.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.001,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    23.96,
+    -6.16
+   ],
+   "yaw": 312.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.016,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    -16.82,
+    -7.94
+   ],
+   "yaw": 143.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.992,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -26.52,
+    7.4
+   ],
+   "yaw": 335.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.084,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    12.35,
+    -31.73
+   ],
+   "yaw": 147.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.204,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    20.37,
+    8.36
+   ],
+   "yaw": 305.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.391,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    15.87,
+    30.49
+   ],
+   "yaw": 274.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.317,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -1.3,
+    20.33
+   ],
+   "yaw": 11.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.921,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    3.99,
+    27.35
+   ],
+   "yaw": 216.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.06,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -8.13,
+    -21.74
+   ],
+   "yaw": 200.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.138,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    -12.24,
+    16.86
+   ],
+   "yaw": 129.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.372,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -15.98,
+    17.92
+   ],
+   "yaw": 327.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.106,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    -9.67,
+    23.57
+   ],
+   "yaw": 128.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.205,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -4.47,
+    35.58
+   ],
+   "yaw": 312.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.177,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    3.29,
+    26.15
+   ],
+   "yaw": 139.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.1,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    15.47,
+    31.83
+   ],
+   "yaw": 39.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.946,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -16.6,
+    -29.56
+   ],
+   "yaw": 268.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.962,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -10.91,
+    11.29
+   ],
+   "yaw": 227.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.302,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    7.68,
+    23.58
+   ],
+   "yaw": 256.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.933,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    -7.73,
+    42.19
+   ],
+   "yaw": 103.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.218,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -26.6,
+    -7.59
+   ],
+   "yaw": 130.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.881,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    -6.45,
+    43.02
+   ],
+   "yaw": 130.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.984,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    24.88,
+    -19.56
+   ],
+   "yaw": 260.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.068,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -4.83,
+    52.37
+   ],
+   "yaw": 82.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.117,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    13.72,
+    -21.38
+   ],
+   "yaw": 106.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.221,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    16.95,
+    -24.97
+   ],
+   "yaw": 147.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.386,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    27.04,
+    -11.0
+   ],
+   "yaw": 90.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.399,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    6.08,
+    27.06
+   ],
+   "yaw": 183.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.138,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    21.88,
+    17.28
+   ],
+   "yaw": 74.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.988,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -1.85,
+    18.31
+   ],
+   "yaw": 90.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.299,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    10.27,
+    -19.58
+   ],
+   "yaw": 66.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.049,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    20.86,
+    11.4
+   ],
+   "yaw": 215.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.234,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    -6.45,
+    -17.85
+   ],
+   "yaw": 231.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.883,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -20.83,
+    0.69
+   ],
+   "yaw": 98.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.049,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -13.93,
+    -28.02
+   ],
+   "yaw": 148.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.263,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -14.0,
+    -16.89
+   ],
+   "yaw": 308.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.375,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    30.74,
+    10.0
+   ],
+   "yaw": 12.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.234,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    13.6,
+    16.3
+   ],
+   "yaw": 1.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.184,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    25.26,
+    15.65
+   ],
+   "yaw": 358.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.867,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    13.54,
+    -30.08
+   ],
+   "yaw": 310.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.953,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    11.98,
+    7.54
+   ],
+   "yaw": 236.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.336,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -23.15,
+    34.9
+   ],
+   "yaw": 307.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.226,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    26.21,
+    -1.05
+   ],
+   "yaw": 245.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.838,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    -20.39,
+    18.08
+   ],
+   "yaw": 101.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.913,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    -39.17,
+    32.6
+   ],
+   "yaw": 291.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.203,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    4.85,
+    35.39
+   ],
+   "yaw": 182.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.072,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -25.01,
+    -0.55
+   ],
+   "yaw": 120.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.109,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -37.13,
+    -32.46
+   ],
+   "yaw": 29.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.092,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    13.87,
+    36.4
+   ],
+   "yaw": 113.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.912,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -13.25,
+    -28.46
+   ],
+   "yaw": 82.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.337,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    18.96,
+    22.45
+   ],
+   "yaw": 34.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.946,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    24.73,
+    6.42
+   ],
+   "yaw": 343.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.254,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    32.73,
+    -36.11
+   ],
+   "yaw": 217.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.815,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    14.43,
+    6.78
+   ],
+   "yaw": 282.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.096,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    -13.86,
+    38.46
+   ],
+   "yaw": 168.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.04,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    3.89,
+    16.53
+   ],
+   "yaw": 212.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.089,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    -16.37,
+    28.5
+   ],
+   "yaw": 130.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.371,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -15.77,
+    -17.02
+   ],
+   "yaw": 192.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.882,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    15.44,
+    9.13
+   ],
+   "yaw": 310.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.878,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -10.32,
+    12.1
+   ],
+   "yaw": 56.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.349,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    16.65,
+    -36.36
+   ],
+   "yaw": 11.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.991,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    6.02,
+    15.75
+   ],
+   "yaw": 347.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.387,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -16.88,
+    49.61
+   ],
+   "yaw": 50.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.305,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    19.99,
+    9.58
+   ],
+   "yaw": 154.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.151,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -18.98,
+    -29.16
+   ],
+   "yaw": 305.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.242,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -12.29,
+    -15.41
+   ],
+   "yaw": 271.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.164,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -11.07,
+    -23.01
+   ],
+   "yaw": 96.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.366,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    11.33,
+    34.72
+   ],
+   "yaw": 346.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.266,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -36.22,
+    -2.48
+   ],
+   "yaw": 282.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.262,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -16.79,
+    -32.52
+   ],
+   "yaw": 342.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.063,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    16.03,
+    30.4
+   ],
+   "yaw": 125.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.241,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    1.18,
+    29.42
+   ],
+   "yaw": 339.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.109,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -1.49,
+    49.4
+   ],
+   "yaw": 139.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.31,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    19.38,
+    31.92
+   ],
+   "yaw": 120.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.2,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    25.49,
+    -23.55
+   ],
+   "yaw": 5.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.958,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    24.04,
+    -18.1
+   ],
+   "yaw": 147.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.037,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -9.43,
+    -10.75
+   ],
+   "yaw": 21.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.179,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -19.31,
+    -12.11
+   ],
+   "yaw": 19.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.056,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    6.49,
+    28.41
+   ],
+   "yaw": 118.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.141,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    -13.53,
+    -9.5
+   ],
+   "yaw": 289.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.392,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    36.06,
+    -38.07
+   ],
+   "yaw": 148.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.003,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -17.2,
+    -20.69
+   ],
+   "yaw": 251.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.38,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -30.53,
+    8.34
+   ],
+   "yaw": 150.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.944,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -19.23,
+    9.0
+   ],
+   "yaw": 88.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.988,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    12.24,
+    -33.14
+   ],
+   "yaw": 253.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.896,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    -16.03,
+    -17.82
+   ],
+   "yaw": 117.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.198,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    2.25,
+    26.11
+   ],
+   "yaw": 218.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.118,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    -47.48,
+    -3.59
+   ],
+   "yaw": 45.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.934,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -20.21,
+    4.88
+   ],
+   "yaw": 3.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.131,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    19.95,
+    3.16
+   ],
+   "yaw": 245.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.149,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    8.65,
+    31.13
+   ],
+   "yaw": 140.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.328,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -23.95,
+    -7.51
+   ],
+   "yaw": 58.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.935,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -9.06,
+    18.79
+   ],
+   "yaw": 22.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.174,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -26.84,
+    -34.3
+   ],
+   "yaw": 163.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.169,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    19.08,
+    2.72
+   ],
+   "yaw": 281.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.274,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -25.58,
+    21.23
+   ],
+   "yaw": 227.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.119,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -8.16,
+    -11.57
+   ],
+   "yaw": 19.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.159,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    32.91,
+    0.8
+   ],
+   "yaw": 218.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.015,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    30.77,
+    2.91
+   ],
+   "yaw": 80.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.332,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -34.25,
+    28.81
+   ],
+   "yaw": 37.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.944,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    15.58,
+    17.94
+   ],
+   "yaw": 268.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.08,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    -10.86,
+    36.68
+   ],
+   "yaw": 226.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.292,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    10.12,
+    -29.84
+   ],
+   "yaw": 247.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.359,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    11.35,
+    28.15
+   ],
+   "yaw": 341.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.176,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    7.51,
+    29.41
+   ],
+   "yaw": 169.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.261,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    -17.86,
+    15.3
+   ],
+   "yaw": 71.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.065,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    27.79,
+    -5.33
+   ],
+   "yaw": 350.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.228,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -6.72,
+    18.15
+   ],
+   "yaw": 344.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.371,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -13.97,
+    -9.09
+   ],
+   "yaw": 18.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.988,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    30.69,
+    8.66
+   ],
+   "yaw": 132.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.291,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    7.4,
+    15.59
+   ],
+   "yaw": 256.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.955,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -17.72,
+    -1.14
+   ],
+   "yaw": 32.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.87,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    16.21,
+    10.7
+   ],
+   "yaw": 132.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.192,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    -37.13,
+    -2.75
+   ],
+   "yaw": 38.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.039,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -14.4,
+    9.43
+   ],
+   "yaw": 310.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.354,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -13.67,
+    19.51
+   ],
+   "yaw": 38.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.129,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -18.45,
+    -10.34
+   ],
+   "yaw": 145.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.121,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    23.49,
+    1.94
+   ],
+   "yaw": 344.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.372,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    13.0,
+    -15.6
+   ],
+   "yaw": 295.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.852,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -9.34,
+    -35.2
+   ],
+   "yaw": 337.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.107,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    32.16,
+    -6.37
+   ],
+   "yaw": 127.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.23,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -20.05,
+    9.54
+   ],
+   "yaw": 16.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.21,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    -34.88,
+    8.26
+   ],
+   "yaw": 93.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.951,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    31.26,
+    14.45
+   ],
+   "yaw": 90.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.29,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -18.72,
+    39.88
+   ],
+   "yaw": 142.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.226,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -0.85,
+    21.78
+   ],
+   "yaw": 58.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.306,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -0.44,
+    37.29
+   ],
+   "yaw": 230.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.224,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    36.15,
+    -20.54
+   ],
+   "yaw": 233.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.164,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -6.91,
+    -26.91
+   ],
+   "yaw": 77.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.993,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -11.12,
+    16.88
+   ],
+   "yaw": 32.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.216,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    2.47,
+    15.25
+   ],
+   "yaw": 125.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.974,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    35.22,
+    5.7
+   ],
+   "yaw": 211.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.333,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -21.09,
+    17.03
+   ],
+   "yaw": 124.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.119,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -9.92,
+    -10.28
+   ],
+   "yaw": 332.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.289,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    37.71,
+    9.06
+   ],
+   "yaw": 1.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.992,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    -10.83,
+    -19.23
+   ],
+   "yaw": 106.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.111,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -22.56,
+    13.49
+   ],
+   "yaw": 96.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.326,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -21.83,
+    -15.96
+   ],
+   "yaw": 4.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.852,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    8.2,
+    12.68
+   ],
+   "yaw": 47.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.103,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -55.38,
+    0.7
+   ],
+   "yaw": 328.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.05,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -17.32,
+    12.78
+   ],
+   "yaw": 305.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.927,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    -4.63,
+    29.03
+   ],
+   "yaw": 247.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.262,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -20.24,
+    -16.87
+   ],
+   "yaw": 237.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.189,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    21.25,
+    23.97
+   ],
+   "yaw": 290.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.96,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    36.56,
+    16.16
+   ],
+   "yaw": 5.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.129,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    -7.87,
+    -20.96
+   ],
+   "yaw": 115.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.087,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    -23.7,
+    5.93
+   ],
+   "yaw": 10.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.258,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    5.51,
+    -18.76
+   ],
+   "yaw": 288.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.047,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -11.13,
+    -21.85
+   ],
+   "yaw": 354.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.4,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -0.7,
+    26.34
+   ],
+   "yaw": 105.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.139,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    20.55,
+    24.87
+   ],
+   "yaw": 210.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.889,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -41.9,
+    6.33
+   ],
+   "yaw": 40.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.893,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    -14.64,
+    -34.61
+   ],
+   "yaw": 159.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.337,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    7.46,
+    19.49
+   ],
+   "yaw": 182.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.377,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    14.14,
+    9.42
+   ],
+   "yaw": 24.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.033,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    12.52,
+    32.94
+   ],
+   "yaw": 283.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.336,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -2.44,
+    22.79
+   ],
+   "yaw": 130.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.376,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    18.51,
+    29.58
+   ],
+   "yaw": 34.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.188,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    -27.96,
+    -22.83
+   ],
+   "yaw": 218.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.238,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    63.68,
+    1.05
+   ],
+   "yaw": 349.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.9,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -25.45,
+    10.51
+   ],
+   "yaw": 57.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.138,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    -6.22,
+    -14.85
+   ],
+   "yaw": 69.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.393,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    -14.42,
+    -34.2
+   ],
+   "yaw": 248.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.303,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    13.31,
+    15.23
+   ],
+   "yaw": 251.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.279,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    17.2,
+    32.46
+   ],
+   "yaw": 298.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.891,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    -19.84,
+    -1.08
+   ],
+   "yaw": 104.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.957,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    22.43,
+    -54.79
+   ],
+   "yaw": 35.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.972,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    24.97,
+    32.09
+   ],
+   "yaw": 198.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.215,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    14.51,
+    15.42
+   ],
+   "yaw": 55.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.177,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    -14.64,
+    -15.93
+   ],
+   "yaw": 298.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.297,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    42.94,
+    -4.31
+   ],
+   "yaw": 50.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.229,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -15.92,
+    18.44
+   ],
+   "yaw": 134.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.359,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    18.47,
+    -27.63
+   ],
+   "yaw": 143.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.847,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    20.15,
+    9.11
+   ],
+   "yaw": 51.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.346,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    -15.67,
+    -4.96
+   ],
+   "yaw": 124.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.175,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_plantcover_01_lush",
+   "at": [
+    17.25,
+    19.63
+   ],
+   "yaw": 194.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.003,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    -22.86,
+    -0.37
+   ],
+   "yaw": 208.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.937,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    -32.79,
+    39.71
+   ],
+   "yaw": 143.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.2,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -23.95,
+    -17.44
+   ],
+   "yaw": 153.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.949,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    -12.31,
+    11.54
+   ],
+   "yaw": 97.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.244,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -1.0,
+    28.12
+   ],
+   "yaw": 142.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.015,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    0.42,
+    15.25
+   ],
+   "yaw": 171.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.963,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -11.23,
+    23.34
+   ],
+   "yaw": 88.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.934,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    5.11,
+    19.75
+   ],
+   "yaw": 354.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.036,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    -17.74,
+    -10.06
+   ],
+   "yaw": 163.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.177,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    31.41,
+    12.48
+   ],
+   "yaw": 353.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.937,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    4.24,
+    16.98
+   ],
+   "yaw": 277.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.034,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    58.27,
+    -0.57
+   ],
+   "yaw": 125.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.267,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    0.58,
+    16.57
+   ],
+   "yaw": 11.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.27,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    5.52,
+    -15.51
+   ],
+   "yaw": 47.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.257,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    55.02,
+    -10.62
+   ],
+   "yaw": 158.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.091,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -1.13,
+    26.93
+   ],
+   "yaw": 128.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.955,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -12.3,
+    15.42
+   ],
+   "yaw": 273.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.373,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    13.14,
+    8.58
+   ],
+   "yaw": 299.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.849,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -28.03,
+    -4.32
+   ],
+   "yaw": 359.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.801,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    -21.39,
+    18.46
+   ],
+   "yaw": 71.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.97,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -13.89,
+    -21.06
+   ],
+   "yaw": 89.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.17,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -20.83,
+    -24.19
+   ],
+   "yaw": 28.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.153,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -13.67,
+    -25.86
+   ],
+   "yaw": 34.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.866,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    26.41,
+    -13.38
+   ],
+   "yaw": 197.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.855,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -1.38,
+    17.37
+   ],
+   "yaw": 89.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.205,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    -27.64,
+    -21.13
+   ],
+   "yaw": 230.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.294,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    14.78,
+    12.01
+   ],
+   "yaw": 357.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.218,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -7.63,
+    -50.79
+   ],
+   "yaw": 81.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.232,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    5.62,
+    15.86
+   ],
+   "yaw": 243.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.952,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    8.93,
+    33.16
+   ],
+   "yaw": 124.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.811,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    -27.44,
+    -0.29
+   ],
+   "yaw": 311.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.247,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    15.27,
+    -27.49
+   ],
+   "yaw": 186.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.342,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    -10.31,
+    49.35
+   ],
+   "yaw": 195.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.308,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_poppy",
+   "at": [
+    -22.38,
+    6.89
+   ],
+   "yaw": 156.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.818,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    5.0,
+    23.9
+   ],
+   "yaw": 313.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.891,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -17.54,
+    10.35
+   ],
+   "yaw": 99.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.945,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -0.03,
+    21.53
+   ],
+   "yaw": 210.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.135,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -21.69,
+    -7.93
+   ],
+   "yaw": 185.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.38,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_celandine_01",
+   "at": [
+    13.96,
+    25.61
+   ],
+   "yaw": 270.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.84,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    16.59,
+    -8.93
+   ],
+   "yaw": 307.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.992,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -14.18,
+    -14.44
+   ],
+   "yaw": 124.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.267,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    29.4,
+    0.14
+   ],
+   "yaw": 146.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.881,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -42.03,
+    7.68
+   ],
+   "yaw": 86.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.143,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -18.07,
+    7.92
+   ],
+   "yaw": 354.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.299,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    -9.4,
+    12.25
+   ],
+   "yaw": 29.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.35,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1a",
+   "at": [
+    1.65,
+    22.07
+   ],
+   "yaw": 90.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.97,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    -4.34,
+    24.81
+   ],
+   "yaw": 243.6,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.882,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    17.96,
+    11.72
+   ],
+   "yaw": 39.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.208,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    -1.89,
+    39.6
+   ],
+   "yaw": 264.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.046,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_vibirnum",
+   "at": [
+    -12.96,
+    -11.96
+   ],
+   "yaw": 107.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.372,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -6.66,
+    -14.64
+   ],
+   "yaw": 135.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.039,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    19.92,
+    -30.27
+   ],
+   "yaw": 278.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.961,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_dandelion",
+   "at": [
+    8.33,
+    16.65
+   ],
+   "yaw": 221.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.942,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    16.15,
+    -0.06
+   ],
+   "yaw": 252.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.341,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_violetdead",
+   "at": [
+    9.4,
+    20.13
+   ],
+   "yaw": 217.1,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.893,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -44.33,
+    4.41
+   ],
+   "yaw": 343.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.023,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    24.49,
+    -16.59
+   ],
+   "yaw": 38.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.028,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    -17.61,
+    13.6
+   ],
+   "yaw": 140.3,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.803,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    34.18,
+    10.29
+   ],
+   "yaw": 290.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.025,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_hemlock_seedling_1b",
+   "at": [
+    -4.75,
+    38.24
+   ],
+   "yaw": 310.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.827,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    25.56,
+    22.96
+   ],
+   "yaw": 341.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.088,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_nettle_lush",
+   "at": [
+    14.37,
+    5.12
+   ],
+   "yaw": 177.0,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.878,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    20.3,
+    -6.43
+   ],
+   "yaw": 244.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.333,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    15.18,
+    29.91
+   ],
+   "yaw": 6.4,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.201,
+   "sink": 0.05
+  },
+  {
+   "asset": "zz_dandelion_01",
+   "at": [
+    -8.9,
+    21.69
+   ],
+   "yaw": 93.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.898,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a",
+   "at": [
+    20.55,
+    24.53
+   ],
+   "yaw": 117.7,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.395,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_eldenplant_02_lush",
+   "at": [
+    17.62,
+    -25.03
+   ],
+   "yaw": 227.9,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.81,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_mh_bush_01",
+   "at": [
+    10.96,
+    29.21
+   ],
+   "yaw": 110.5,
+   "solid": false,
+   "above": -20.0,
+   "scale": 0.922,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_lush",
+   "at": [
+    -7.41,
+    16.51
+   ],
+   "yaw": 350.8,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.178,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_ue_sm_fern_1a_gold",
+   "at": [
+    26.34,
+    19.43
+   ],
+   "yaw": 97.2,
+   "solid": false,
+   "above": -20.0,
+   "scale": 1.083,
+   "sink": 0.05
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    9.66,
+    -21.51
+   ],
+   "yaw": 1.0,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.749,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    -17.42,
+    5.82
+   ],
+   "yaw": 237.1,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.668,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    -19.37,
+    -8.99
+   ],
+   "yaw": 74.9,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.424,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    -9.96,
+    -21.34
+   ],
+   "yaw": 290.4,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.561,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    19.03,
+    2.14
+   ],
+   "yaw": 15.1,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.866,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    -12.61,
+    -19.53
+   ],
+   "yaw": 62.3,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.786,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    -1.65,
+    15.93
+   ],
+   "yaw": 165.1,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.695,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    -17.96,
+    -12.8
+   ],
+   "yaw": 103.3,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.7,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    2.57,
+    15.83
+   ],
+   "yaw": 71.1,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.702,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    -0.89,
+    -23.98
+   ],
+   "yaw": 9.1,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.752,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    -16.38,
+    -15.48
+   ],
+   "yaw": 281.1,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.773,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    9.26,
+    13.73
+   ],
+   "yaw": 153.3,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.842,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    18.73,
+    3.01
+   ],
+   "yaw": 173.0,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.415,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    16.68,
+    7.04
+   ],
+   "yaw": 129.5,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.831,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    19.83,
+    -1.41
+   ],
+   "yaw": 279.6,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.455,
+   "sink": 0.08
+  },
+  {
+   "asset": "zzzz_tree_stump_02",
+   "at": [
+    19.66,
+    -7.67
+   ],
+   "yaw": 176.6,
+   "solid": false,
+   "above": -20.0,
+   "height": 0.703,
+   "sink": 0.08
+  }
+ ],
+ "people": [
+  {
+   "role": "bandit",
+   "model": "viking_warrior",
+   "name": "",
+   "about": "",
+   "at": [
+    1.2,
+    -2.2
+   ],
+   "yaw": 0,
+   "roam": 2,
+   "floor": 0.0
+  },
+  {
+   "role": "steward",
+   "model": "townsman_blacksmith",
+   "name": "Grim",
+   "about": "gaoler of the dungeon. Gallows humour, sore back, a soft spot for rats",
+   "at": [
+    -2.4,
+    -17.0
+   ],
+   "yaw": 0,
+   "roam": 2
+  },
+  {
+   "role": "guard",
+   "model": "",
+   "name": "Wulf",
+   "about": "",
+   "at": [
+    3.0,
+    -13.0
+   ],
+   "yaw": 180,
+   "roam": 6.0,
+   "path": [
+    [
+     3,
+     -13
+    ],
+    [
+     3,
+     -24
+    ],
+    [
+     -6,
+     -18
+    ]
+   ]
+  },
+  {
+   "role": "bandit",
+   "model": "",
+   "name": "",
+   "about": "",
+   "at": [
+    10,
+    -44
+   ],
+   "yaw": 0,
+   "roam": 6.0
+  },
+  {
+   "role": "bandit",
+   "model": "",
+   "name": "",
+   "about": "",
+   "at": [
+    13,
+    -47
+   ],
+   "yaw": 0,
+   "roam": 6.0
+  },
+  {
+   "role": "bandit",
+   "model": "",
+   "name": "",
+   "about": "",
+   "at": [
+    6,
+    -46
+   ],
+   "yaw": 0,
+   "roam": 6.0
+  }
+ ],
+ "playerPose": {
+  "present": true,
+  "position": [
+   0.0,
+   1.62,
+   2.0
+  ],
+  "yaw": 0.0,
+  "pitch": 0.0,
+  "mode": "walk"
+ }
+}

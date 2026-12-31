@@ -1,0 +1,33 @@
+{
+  "scene": "sandbox",
+  "frames": 230,
+  "width": 800,
+  "height": 600,
+  "maxTexSize": 1024,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "name": "verify_player_interaction_clips",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "viking_warrior",
+    "timeOfDay": 13.5
+  },
+  "eye": "-1.85,1.15,1.35",
+  "look": "-2.6,1.0,4.4",
+  "scriptHotkeys": "shot build/tests/player_clip_idle.png@20,playerclip openDoor@24,shot build/tests/player_clip_opendoor_a.png@48,shot build/tests/player_clip_opendoor_b.png@84,shot build/tests/player_clip_opendoor_c.png@130,playerclip openDoorOut@170,shot build/tests/player_clip_opendoorout.png@195,playerclip opening@210,shot build/tests/player_clip_opening.png@222",
+  "expect": [
+    "[player] rigged avatar 'viking_warrior' spawned",
+    "[player] anim -> openDoor (clip handled=1)",
+    "[player] anim -> openDoorOut (clip handled=1)",
+    "[player] anim -> opening (clip handled=1)",
+    "[capture] wrote build/tests/player_clip_opendoor_a.png",
+    "[capture] wrote build/tests/player_clip_opendoor_b.png",
+    "[capture] wrote build/tests/player_clip_opendoorout.png",
+    "[capture] wrote build/tests/player_clip_opening.png"
+  ]
+}

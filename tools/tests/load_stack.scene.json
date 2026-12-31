@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [6, 3, 6],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "valley_ridge",
+  "csgOps": [],
+  "instances": [
+    {"id": "101", "assetId": 3001, "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2, -0.5, 3, 1], "anchored": true, "materialOverrideId": -1, "damage": 0, "health": -1, "lightExtinguished": false, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "102", "assetId": 3005, "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2, 1.5, 3, 1], "anchored": true, "materialOverrideId": -1, "damage": 0, "health": -1, "lightExtinguished": false, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "103", "assetId": 3005, "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2, 4.5, 3, 1], "anchored": true, "materialOverrideId": -1, "damage": 0, "health": -1, "lightExtinguished": false, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}},
+    {"id": "104", "assetId": 3006, "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 2, 6.125, 3, 1], "anchored": true, "materialOverrideId": -1, "damage": 0, "health": -1, "lightExtinguished": false, "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}}
+  ]
+}

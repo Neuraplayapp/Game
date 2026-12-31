@@ -1,0 +1,37 @@
+{
+  "name": "tmp_4k_true_native",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 160,
+  "width": 3840,
+  "height": 2160,
+  "maxTexSize": 2048,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,shot build/tests/tmp4k_native_true.png@110",
+  "extraArgs": [
+    "--imgui",
+    "off",
+    "--lighting",
+    "spatialPixelBudgetMp=0"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "[capture] wrote build/tests/tmp4k_native_true.png",
+    "[meshlet] GPU profile over 160 frames"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load",
+    "[scale] spatial upscale"
+  ],
+  "timeoutSeconds": 300
+}

@@ -1,0 +1,37 @@
+{
+  "name": "l7_nav_large",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 2800,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 1
+  },
+  "eye": "0.2,2.0,2.7",
+  "look": "2.0,2.0,2.7",
+  "extraArgs": ["--scene-file", "tools/tests/l7_nav_large.scene.json"],
+  "scriptHotkeys": "navspan 256@8,navroute 6 2.8 detour 1.2@12,navcarve 30 30 2.5@16,navpartial@20,navroute 80 0 detour 1.02@24,navcarve 60 0 14 14@30,navroutecmp 80 0 shrink 0.96@34,navpartial@38,npcgo 6 2.8 0@42,npcstop@46,k@50,navpartial@150,navroute 112 112 detour 0.9@154,npcgo 112 112 1@158,navprogress 70@2600,navinfo@2740",
+  "screenshot": "build/tests/l7_nav_large.png",
+  "expect": [
+    "[nav] grid rebuilt: 520 x 520 cells (260.0 m span, 1089 tiles)",
+    "[nav] obstacles updated: 5 blocker(s)",
+    "[pickaxe] broke body",
+    "[fracture] stone_wall -> 40 chunks"
+  ],
+  "expectRegex": [
+    "\\[nav\\] verify span=.* -> PASS",
+    "\\[nav\\] verify detour .* -> PASS",
+    "\\[nav\\] verify partial rebuild .* -> PASS",
+    "\\[nav\\] verify reroute mode=shrink .* -> PASS",
+    "\\[nav\\] verify npc travelled=.* -> PASS"
+  ],
+  "reject": ["ISSUE"],
+  "timeoutSeconds": 420
+}

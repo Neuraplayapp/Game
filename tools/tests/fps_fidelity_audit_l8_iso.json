@@ -1,0 +1,31 @@
+{
+  "name": "fps_fidelity_audit_l8_iso",
+  "engine": "build/fps_audit_release/vk_triangle_iso.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "walk",
+    "cameraMode": "first",
+    "showViewmodel": true,
+    "dlssPreset": "off",
+    "sandboxBodyCount": 6
+  },
+  "extraArgs": ["--l8-test", "1"],
+  "screenshot": "build/tests/fps_fidelity_audit_l8_iso.png",
+  "expect": [
+    "[l8-anim] skeleton=1",
+    "[l8-hands]",
+    "tonemap=1 -> PASS",
+    "[l8-door]",
+    "-> PASS",
+    "[l8-ladder]",
+    "[l8-horse]",
+    "[l8-test] hands=1 doors=1 ladders=1 horse=1 anim=1 skeleton=1 mask=1 -> PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 300
+}

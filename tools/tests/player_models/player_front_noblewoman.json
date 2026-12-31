@@ -1,0 +1,27 @@
+{
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 768,
+  "height": 768,
+  "maxTexSize": 2048,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "name": "player_front_noblewoman",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "noblewoman",
+    "timeOfDay": 13.5
+  },
+  "eye": "-1.95,1.12,1.55",
+  "look": "-2.6,1.0,4.4",
+  "screenshot": "docs/player_models/noblewoman.png",
+  "expect": [
+    "[player] rigged avatar 'noblewoman' spawned",
+    "wrote screenshot: docs/player_models/noblewoman.png"
+  ]
+}

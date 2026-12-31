@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Critical Audit — vk_triangle Breakable World (Phases 0–6)</title>
+<style>
+  :root { color-scheme: light; }
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 0; padding: 28px 38px 80px; color: #1c1f24; line-height: 1.5; max-width: 1250px; }
+  h1 { font-size: 30px; margin: 0 0 6px; }
+  h2 { font-size: 23px; margin: 38px 0 12px; border-bottom: 2px solid #d9dee6; padding-bottom: 6px; }
+  h3 { font-size: 18px; margin: 26px 0 8px; }
+  h4 { font-size: 15px; margin: 18px 0 6px; }
+  .sub { color: #55606f; font-size: 14px; margin-bottom: 18px; }
+  .badge { display: inline-block; padding: 2px 7px; border-radius: 4px; color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .4px; vertical-align: 2px; margin-right: 6px; }
+  .critical { background: #9e1b1b; }
+  .high { background: #c85a00; }
+  .medium { background: #8a6d00; }
+  .low { background: #54606e; }
+  .ok { background: #1f6b3a; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 13.5px; }
+  th, td { border: 1px solid #cfd6df; padding: 7px 9px; vertical-align: top; text-align: left; }
+  th { background: #eef1f5; }
+  tr:nth-child(even) td { background: #fafbfc; }
+  .verdict-fail { color: #9e1b1b; font-weight: 700; }
+  .verdict-partial { color: #9a6100; font-weight: 700; }
+  .verdict-pass { color: #1f6b3a; font-weight: 700; }
+  pre { background: #171a1f; color: #e6edf3; padding: 13px 15px; border-radius: 6px; overflow-x: auto; font-size: 12.5px; line-height: 1.45; margin: 8px 0 12px; }
+  code { font-family: Consolas, "Courier New", monospace; }
+  p code, li code, td code { background: #eef1f5; padding: 1px 4px; border-radius: 3px; font-size: 12.5px; }
+  .finding { border-left: 4px solid #9e1b1b; padding: 4px 0 4px 14px; margin: 22px 0; }
+  .finding.high { border-left-color: #c85a00; }
+  .finding.medium { border-left-color: #8a6d00; }
+  .finding.low { border-left-color: #54606e; }
+  .finding h3 { margin-top: 2px; }
+  .meta { color: #55606f; font-size: 12.5px; margin: 4px 0 10px; }
+  blockquote { margin: 10px 0; padding: 8px 14px; background: #f5f2e9; border-left: 4px solid #b9a66a; }
+  figure { margin: 16px 0 22px; background: #f7f8fa; padding: 10px; border: 1px solid #d9dee6; border-radius: 6px; }
+  figure img { max-width: 100%; display: block; border: 1px solid #aeb6c2; }
+  figcaption { font-size: 12.5px; color: #39414c; margin-top: 7px; }
+  .small { font-size: 12.5px; color: #55606f; }
+  ul { margin-top: 4px; }
+  .kpi { display: table; width: 100%; border-collapse: collapse; margin: 14px 0; }
+  .kpi > div { display: table-cell; border: 1px solid #cfd6df; padding: 10px 12px; width: 25%; text-align: center; }
+  .kpi b { display: block; font-size: 23px; }
+  .toc a { color: #1a4f8b; }
+</style>
+</head>
+<body>
+
+<h1>Critical Audit — vk_triangle Breakable World &amp; Editor</h1>
+<div class="sub">
+Snapshot: 2026-12-25 01:06 local time · Repository: C:\Users\sammy\Documents\Ny mapp (3) · Last project file activity observed: 2026-12-24 23:56 · Scope:</h1> Phases 0–6, tracker claims, code, scripted tests, logs and captures.<br>
+Reviewer role: project manager / red-team reviewer. No source files were modified by this audit. Every claim below is grounded in a file, log line, capture, or the absence of one; where something could not be verified that is stated explicitly.
+</div>
+
+<div class="toc">
+<b>Contents</b>:</b>
+<a href="#verdict">1 Verdict</a> ·
+<a href="#method">2 Method &amp; evidence quality</a> ·
+<a href="#p0">3 Phase 0</a> ·
+<a href="#p1">4 Phase 1</a> ·
+<a href="#p2">5 Phase 2</a> ·
+<a href="#p3">6 Phase 3</a> ·
+<a href="#p4">7 Phase 4</a> ·
+<a href="#p5">8 Phase 5</a> ·
+<a href="#p6">9 Phase 6</a> ·
+<a href="#cross">10 Cross-cutting</a> ·
+<a href="#gates">11 Gate verdicts &amp; remediation</a> ·
+<a href="#evidence">12 Evidence index</a>
+</div>
+
+<h2 id="verdict">1. Executive verdict</h2>
+
+<p><b>Bottom</b> line: the tracker overstates completion, the automated evidence cannot support the “DONE” labels, and none of the Phase 3–6 exit gates described in the plan have been demonstrated.</b> A large amount of code and 91 scripted scenarios exist, and several subsystems are genuinely useful prototypes, but the project is far from the plan’s bar of a photoreal, fully breakable world and a world-class editor. The most serious problems are systemic: acceptance tests are substring checks against log lines printed by the engine itself, almost all validation runs at 360p, the “photoreal” destruction captures show uniform cubes and rectangular dust sprites, audio and animation claims do not match the wired runtime, the packaged release contains none of the new scenes, and the “encrypted/signed” packaging uses a symmetric key embedded in the executable.</p>
+
+<table>
+<tr><th>Phase</th><th>Tracker</th></th> state at snapshot</th><th>Audit verdict</th><th>Primary</th> reason</th></th></tr>
+<tr><td>Phase</td> 0 — Repair and measure</td><td>Bas</td>eline recorded in PHASE0_DECISIONS.md; G-items folded into Phase 2</td><td class="verdict-partial">PARTIAL</td><td>Baseline is 720p, 1</td>K cap, 20 frames, synchronous startup; no fail-first bug tests shown; no per-pass baseline until G2.</td></tr>
+<tr><td>Phase 1 — Foundations</td></td><td>Claimed complete</td> via tests and G-items</td><td class="verdict-partial">PARTIAL / not gated</td><td>Job system powers</td> only autosave; two disconnected “command” systems; many edits have no undo command; cook validation is much thinner than the plan.</td></tr>
+<tr><td>Phase 2 — Destruction</td> gate G1–G12</td><td>G1–G12 marked DONE</td></td><td class="verdict-fail">FAIL on substance</td><td>Gate criterion “photoreal broken</td> faces” contradicted by the gate film; 4K misses 16.6 ms and exceeds the 25 ms cap; Debug first-break budget fails and was ignored; evidence is self-reported.</td></tr>
+<tr><td>Phase 3 — World-class</td> editor</td><td>59</td>/73 tracked rows overall are DONE; Phase 3 has 17/24 rows DONE, 2 Partly, 5 Open</td><td class="verdict-partial">PARTIAL</td><td>No</td> evidence of the phase gate (build a furnished two-storey house without code/config); “one-home” evidence is a hardcoded PASS printf; undo coverage incomplete; 5 items untouched.</td></tr>
+<tr><td>Phase 4</td> — Courtyard and inn</td><td>L1a–L1</td>f, L2a–L2d, L4, L5, L6a DONE; L3, L6b, L7 Open</td><td class="verdict-partial">PARTIAL</td><td></td>Gate not met: zones are shells with sparse props, inn collapse poses are implausible, no hand-authored leveling run or target-frame-rate proof; reflections noisy; fire is a few glow sprites.</td></tr>
+<tr><td>Phase 5 — Play</td</td>><td>L8, L9a–L9</td>c, L11a–L11b, L13a DONE; L10, L11c, L12, L13b Open (plus L18 is Phase 6)</td><td class="verdict-fail">FAIL / gate not attempted</td><td>No ten</td>-minute playthrough (longest scenario is 600 frames ≈ 10 s at 360p); combat is a 2D toy without occlusion; acoustic audio APIs are never called from gameplay; animations use brittle hardcoded clip slices; hands visibly wrong.</td></tr>
+<tr><td>Phase 6 — Expand</td> and finish</td><td>L14a</td>–L14d, L15a, L17a, L19a–L19c DONE; L15 PARTIAL; L16, L17b, L18 Open</td><td class="verdict-fail">FAIL / gate not attempted</td><td>Streaming test is a</td> 192 m world for 600 frames at 360p, not 512 m for one hour; imported scenes show missing/broken geometry; packaging ships 29 assets and bans scene files, so no new scene can ship.</td></tr>
+</table>
+
+<div class="kpi">
+  <div><b>59</b></b>tracker rows marked DONE</div>
+  <div><b>73</b>tracked rows total (3 partly</b>/open-adjacent + 11 Open)</div>
+  <div><b>70</b> / 91</b>tests run at 640×360; 0 at 1080p or 4K</div>
+  <div><b>46 / 91</b>scenarios do not even</b> reject the word “FAIL”</div>
+</div>
+
+<p class="small">Tracker counts taken from BACKLOG_STATUS.md at 2026-12-25 01:06: 59 DONE, 2 Partly, 1 PARTIAL, 11 Open = 73 rows including G1–G12. “Done” is the tracker’s label, not an audit conclusion.</p>
+
+<h2 id="method">2. Method and evidence-quality assessment</h2>
+
+<p>The audit reviewed: BACKLOG_STATUS.md, TODO.md, the master plan, PHASE0/PHASE2 decisions, all 91 scenario JSONs, tools/run_scripted_test.py, tools/package_release.py, the major C++ modules (main, meshlet, combat, acoustics, impact_audio, rigged_model, asset_pack, scene/asset_contract, job_system, npc_routine, llm_client), key shaders, representative Release and Debug logs, and 32 PNG captures. It also ran git status (the folder is not a git repository).</p>
+
+<div class="finding">
+<h3><span class="badge critical">CRITICAL</span>E-01 — The test runner validates log strings, not behaviour</h3>
+<p>The only automated oracle is “exit code 0, expected substring present, forbidden substring absent, screenshot exists and is non-empty.” There is no structured state assertion, no golden image comparison, no pixel threshold, no exit-code-from-test contract beyond the engine printing PASS.</p>
+<pre><code>#</code> tools/run_scripted_test.py:78-103
+if rc != 0:
+    failures.append(f"exit code {rc}")
+for needle in data.get("expect", []):
+    if needle not in log_text:
+        failures.append(f"missing expected: {needle!r}")
+for needle in data.get("reject", []):
+    if needle in log_text:
+        failures.append(f"forbidden text present: {needle!r}")
+if shot_path:
+    if not os.path.exists(shot_path):
+        failures.append(f"screenshot missing: {shot_path}")
+    elif os.path.getsize(shot_path) == 0:
+        failures.append(f"screenshot empty: {shot_path}")</code></pre>
+<p><b>Consequences:</b> </b>70 of 91 scenarios run at 640×360, three at 320×180, one at 480×270; <b>zero</b> run at 1080p or 4K. 46 of </b>91 do not include “FAIL” in their reject list (for example <code>phase4_courtyard_closed.json</code> and <code>phase4_materials.json</code>, whose Debug logs actually</code> contain <code>-</code>&gt; FAIL</code> budget lines). 72 scenarios save a PNG, but only its existence and byte size are checked. A broken shader that renders a black frame still “passes” if the expected log lines were printed.</p>
+<p><b>Required fix:</b> move acceptance into a real</b> test harness (or in-engine assertions that return a non-zero exit on any failed check), assert serialized scene state/hashes, add perceptual or threshold checks for captures, and fail any occurrence of FAIL/ERROR/VUID unless explicitly whitelisted.</p>
+</div>
+
+<div class="finding">
+<h3><span class="badge critical">CRITICAL</span>E-02 — Engine self-tests and a literal hardcoded PASS are treated as test evidence</h3>
+<p>Several “tests” are</p> production code paths printing PASS about themselves. The clearest example is the E4 “one-home audit”: the expected string in <code>tools/tests/phase3_one_home.json</code> is produced by an</code> unconditional <code>printf</code> in <code>main.cpp</code>; it performs no</code> UI inspection</code> at all.</p>
+<pre><code>// src/main.cpp:13598</code> (unconditional)
+std::printf("[ui] one-home audit: world+snap+grid+player=World &amp; Builder; ... topbar=scene+undo/redo+save/settings/launcher -&gt; PASS\n");</code></pre>
+<p>Similar self-report</p>ing patterns exist for combat, carry/pin, acoustics, L8, the command registry, and warm-up. They are also compiled into the Release binary, reachable from command-line switches (<code>--combat-test</code>, <code>--l8-test</code>, <code>--force-crash</code>, etc.).</p>
+</code></code></code><p><b>Required</b> fix:</b> test-only code behind a build option; assertions independent of the code under test; remove literal stage directions such as “audit ... -&gt; PASS” from evidence strings.</p>
+</div>
+
+<div class="finding">
+<h3><span class="badge high">HIGH</span>E-03 — “0 VUID” claims from Release runs are vacuous, and Debug logs contain failed budget checks</h3>
+<p>Validation layers are compiled out in</p> Release: <code>enableValidation</code> is false under <code>#ifndef</code></code> NDEBUG</code>, so Release logs say <code>validation layers: OFF</code>. Many tracker rows cite “</code>Release ... 0 VUID”, which proves nothing about Vulkan usage errors.</p>
+<pre><code>// src/main.cpp:1939-1944
+</code>bool enableValidation = false;
+#ifndef NDEBUG
+    enableValidation = ...;
+#endif
+// build/tests/phase6_great_hall.log: validation layers: OFF
+// build/tests/phase4_rr.log:        validation layers: OFF
+// build/tests/phase5_l8.log:        validation layers: OFF</code></pre>
+<p>Worse, the Debug smokes that do enable validation are</p> cited as passing even where the engine itself logs a failed budget:</p>
+<pre><code>build/tests/phase4_courtyard_closed_debug.log:1784:
+</code>[warm] first break kit cpu 28.85 ms (budget 25 ms) -&gt; FAIL
+build/tests/phase4_materials_debug.log:1775:
+[warm] first break kit cpu 26.60 ms (budget 25 ms) -&gt; FAIL</code></pre>
+<p>The corresponding scenario JSONs do not list “FAIL” in <code>reject</code>, and BACKLOG_STATUS rows L1b/L1f present</code> the Debug smoke only as “exit 0, 0 VUID, same 56 chunks”. A budget failure was silently excluded from the evidence.</p>
+<p><b>Required fix:</b> a dedicated validation configuration</b> (layers always on), Debug smoke as a hard requirement for renderer changes, and scenario rejects that include budget FAIL markers.</p>
+</div>
+
+<div class="finding">
+<h3><span class="badge high">HIGH</span>E-04 — Concurrent agents share one tree, one binary and one log directory; evidence is contaminated</h3>
+<p>The tracker itself records that tests and Debug smokes were disturbed by other agents: “the parallel agent’s taskkill terminated Debug immediately at device startup” (L14c1), “an earlier Debug run hit the parallel agent’s mid-edit NRD pipeline layout errors” (L15), “The command retried only when the parallel agent held vk_triangle.exe” (L19b), and L11b explicitly leaves <code>meshlet.cpp</code> untouched because another agent was editing it.</code> The folder is not a git repository, so there is no branch isolation, no diff attribution and no bisect.</p>
+<p><b>Required fix:</b> initialise git immediately; one</b> worktree per agent; agree file ownership (separate source files, not “whoever edits meshlet.cpp last”); serialise builds/tests or use distinct output directories; embed build hash and timestamp in every test log.</p>
+</div>
+
+<h2 id="p0">3. Phase 0 — Repair and measure</h2>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P0-1 — The baseline does not measure the target product</h3>
+<p>PHASE0_DECIS</p>IONS records the baseline at 1280×720, 20 frames, 1024 texture cap, DLSS off, with synchronous ~30 s startup. The plan’s target is 4K through DLSS, 60 fps worst case, 13 GB VRAM, 1,000 awake/8,000 asleep debris, 100 s max editor freeze. The baseline is a reasonable smoke measurement but was later used as if it validated the budget; G2 then showed 4K is 20.3 ms (sandbox) and 27.0 ms (Sponza) average with DLSS off.</p>
+<pre><code>PHASE0</code>_DECISIONS.md: “These are starter-site numbers at 720p/1K texture cap,
+not the final 4K scene targets... Wall time is currently synchronous startup;
+Phase 1 background jobs should separate load time from render frames.”</code></pre>
+<p><b>Required fix:</b> define an explicit acceptance</b> matrix (resolution, DLSS mode, scene, texture cap, frame count, pass/fail threshold) and keep all future evidence against it.</p>
+</div>
+
+<div class="finding medium">
+<h3><span class="badge medium">MEDIUM</span>P0-2 — “Known bugs have a failing test first” is not evidenced</h3>
+<p>No failing-test-first artifacts</p> are retained (the repository has no VCS history to show red→green). The script runner was added with the walk/carve test only; it is not connected to a CI job. Many later “tests” were written after implementation by the same agent that wrote the code.</p>
+</div>
+
+<h2 id="p1">4. Phase 1 — Foundations</h2>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P1-1 — Background jobs are a stub used only for autosave</h3>
+<p>The plan requires world generation, asset loading, texture upload, collision cooking and navigation builds to become cancellable jobs. The implementation is a single background thread and a single call site (autosave). Startup remains synchronous and was measured at about 30 s in Phase 0.</p>
+<pre><code>// src/job_system.cpp (single worker thread)
+JobSystem::JobSystem() : worker_(&amp;JobSystem::workerLoop, this) {}
+// only call site in production:
+src/main.cpp:13930  autosaveJob_ = jobs_.enqueue("autosave", ...);
+// world generation / asset / collision / nav: no JobSystem use found</code></pre>
+<p><b>Required fix:</b> define job boundaries, cancellation and progress for at</code></b> least world generation and asset/texture loading; remove the 30 s blocking startup before calling Phase 1 complete.</p>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P1-2 — Two “command systems” and incomplete reversible-edit coverage</h3>
+<p>The plan’s first foundation is “Every edit is a command with apply, revert, serialize and merge; terrain CSG undo becomes a command type in the same history; UI, hotkeys, scripts and tests issue the same commands.” In reality:</p>
+<ul>
+<li><code>editor_command.h/.cpp</code> is a 167-entry UI dispatch</code> table (id, label, key, help), not a reversible command object.</li>
+<li></li>Undo is a separate private <code>EditorCommand</code></code> struct in <code>meshlet.h</code> with only seven kinds: Cs</code>g, Transform, Delete, Place, BatchTransform, PlaceBatch, Group. There is no serialize/merge method.</li>
+<li>Several editor</li> mutations modify bodies directly with no undo record: rename, lock, material override, light parameters, prefab-root creation. The tracker’s summary itself admits the material override is only a material-id swap.</li>
+</ul>
+<pre><code>// src/meshlet.h</code>:1302-1303
+struct EditorCommand {
+    enum class Kind { Csg, Transform, Delete, Place, BatchTransform, PlaceBatch, Group };
+// src/meshlet.cpp:11906-11924 — no pushEditCommand
+bool MeshletRenderer::sandboxSetBodyName(uint32_t i, const std::string&amp; name) {
+    sandboxBodies_[i].customName = name; ... return true;
+}
+bool MeshletRenderer::sandboxSetBodyLocked(uint32_t i, bool locked) {
+    sandboxBodies_[i].locked = locked; ... return true;
+}
+// src/meshlet.cpp:12058-12062 — no undo command
+sandboxBodies_[bodyIndex].materialOverrideId = materialId;
+if (!refreshSandboxRenderGeometry()) rebuildSandboxRenderGeometry();</code></pre>
+<p><b>Required fix:</b> one command abstraction</b> (apply/revert/serialize/merge), used by every mutation including rename, lock, material, lights, prefabs and terrain; undo/redo tests per command type.</p>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P1-3 — The 500-edit undo gate is much narrower than advertised</h3>
+<p>The Phase 1 gate is “500 random edits, undone, give the original scene byte for byte.” The harness performs 500 actions cycling over four operations (CSG carve sphere, place a longsword body, translate that body, delete it), then checks a manifest struct hash. It does not sample arrays, groups, prefabs, materials, lights, rename/lock, terrain heightmap import or save/load interleavings, and it does not compare serialized scene bytes.</p>
+<pre><code>// src/meshlet.cpp:12818-12868 (ab</code>ridged)
+for (int i = 0; i &lt; count; ++i) {
+    const int op = i % 4;           // Csg / Place / Transform / Delete only
+    ...
+}
+const bool match = (hashBefore == hashAfter) &amp;&amp; (undone == pushed);</code></pre>
+<p><b>Required fix:</b> property</b>-based test over every command kind, checking serialized file bytes before/after and after save/load cycles.</p>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P1-4 — Save is only partially atomic and has no read-back validation; versioning is top-level only</h3>
+<p><code>saveSceneManifest</code> writes a</code> temp file, checks only that it is at least 8 bytes, then renames. On Windows rename failure it deletes the existing destination and retries, creating a crash window where no save exists. It never re-parses the written JSON. The writer always emits <code>"version": 2</code>; there is no per-section version or upgrade chain as the plan specifies.</p>
+<pre><code>// src/asset_contract.cpp:696</code>-716
+const auto tmpSize = std::filesystem::file_size(tmpPath, ec);
+if (ec || tmpSize &lt; 8) { ... remove(tmpPath); return false; }
+std::filesystem::rename(tmpPath, path, ec);
+if (ec) {
+    std::filesystem::remove(path, ecRemove);   // destination deleted here
+    std::filesystem::rename(tmpPath, path, ec);
+}</code></pre>
+<p><b>Required fix:</b> parse-back validation, checksum, atomic</b> replace semantics (ReplaceFile/MoveFileEx with MOVEFILE_REPLACE_EXISTING), per-section version upgrades, and a save-failure fault injection test.</p>
+</div>
+
+<div class="finding medium">
+<h3><span class="badge medium">MEDIUM</span>P1-5 — Cook validation is far thinner than the plan</h3>
+<p>The plan’s cook step requires validation of closed solid, wall thickness, flipped faces, missing textures and overlapping UVs. In practice <code>cook_asset.py</code> marks</code> “solid” from boundary-edge count only, checks UV presence, and then <code>validate_materials</code> checks base-colour range, constant roughness without</code> a texture, and ambiguous metallic values. Thickness, winding/flipped faces and UV overlap are not checked. Several importers silently substitute generic textures when source maps are missing (Inn, Palace), hiding asset defects from the cook.</p>
+</div>
+
+<h2 id="p2">5. Phase 2 — Destruction gate (G1–G12)</h2>
+
+<div class="finding">
+<h3><span class="badge critical">CRITICAL</span>P2-1 — The “photoreal broken faces” gate is contradicted by its own canonical captures</h3>
+<p>G7 is marked</p> DONE with “Close captures reviewed and approved at 640×360”. The canonical gate film and close captures show large uniform blocks, not fractured masonry or splintered timber; dust is a visible rectangular sprite plane; the auto-populated horse dominates the captures.</p>
+<figure><img src="screenshots/phase2_gate_film_sheet.png" alt="Phase 2 gate film sheet"><figcaption><b>Gate film sheet</b></b> (build/screenshots/phase2_gate_film_sheet.png): frame 2 shows a regular grid of rectangular blocks; frames 3–5 show dozens of blocks hovering around a horse; frame 6 shows chunks falling through a cut-out wall. This does not meet “photoreal broken faces” and shows no material-specific fracture (ashlar vs timber vs roof).</figcaption></figure>
+<figure><img src="screenshots/g7_close_stone.png" alt="G7 close stone"><figcaption><b>g7_close_stone.png</b>: masonry chunks are cube-like slabs with repeating textures; the</b> horse has no rider; the wall has been replaced by giant bricks.</figcaption></figure>
+<figure><img src="screenshots/g7_close_wood.png" alt="G7 close wood"><figcaption><b>g7_close_wood.png</b>: splintered timber is rendered as smooth rounded bars, not</b> splinters; no grain alignment or fibrous edge.</figcaption></figure>
+<figure><img src="screenshots/g8_dust_visible.png" alt="G8 dust"><figcaption><b>g8_dust_visible.png</b>: the “</b>dust” is a flat translucent rectangular sprite in front of the horse; floating blocks remain in the background. G8 is marked DONE on this capture.</figcaption></figure>
+<p><b>Why it matters:</b> Phase 2 is the plan’s explicit go/no-go decision point (“</b>If a broken wall cannot look real ... change the fracture design there, before any building depends on it”). Proceeding past this gate on these captures is the single largest schedule risk in the project.</p>
+<p><b>Required fix:</b> stop feature work, define</b> measurable visual acceptance (silhouette, material-matched interior faces, no grid-aligned edges, dust occlusion/softness, no floating unphysical chunks), and revisit the fracture representation before claiming Phase 2.</p>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P2-2 — Performance gate failure was recorded and then forgotten</h3>
+<p>G2 admits 4K</p> targets fail with DLSS off: Sandbox 4K 20.347 ms avg / 25.267 max, Sponza 4K 27.047 avg / 30.356 max, and states “No budget left for reflections, many lights or bloom until GI/denoise cost is cut or DLSS is on.” After that, L4 added bloom, grading, RR, dust, fire, audio and streaming, but <b>no 4K scenario exists</b> in tools/tests</b>. Every new feature was measured at 640×360 (about 36× fewer pixels than 4K).</p>
+<pre><code># build/tests/phase4_bloom.log (one measured L</code>4 run)
+[meshlet] GPU profile over 36 frames: total 3.537 ms/frame max 12.459 ms (frame 36)
+  (cull 0.023, visibility 0.863, ..., resolve 0.680, gi_query 0.642, reblur 0.615, ...)
+# same test at 640x360, maxTexSize 256/512</code></pre>
+<p>A 12.46 ms frame at 640×360 during a bloom test should have stopped the line; instead L4 was marked DONE using a different comparison (<code>phase4_l4_bl</code>oom_on.log</code>) quoting 0.022 ms tonemap time. The tracker mixes measurements from different scenes/configs without a budget table.</p>
+<p><b>Required fix:</b> restore the 4K idle-GPU benchmark as a mandatory gate for every rendering item</b>; report average, p95 and max, with DLSS on and off; reject any capture at 360p as performance evidence.</p>
+</div>
+
+<div class="finding medium">
+<h3><span class="badge medium">MEDIUM</span>P2-3 — G4/G5/G11 evidence is narrow</h3>
+<ul>
+<li><b>G4:</b></b> sealed-room and window captures are 640×360, single geometry, and rely on a hand-built scene; no test for other light leaks (sun through walls, emissive leaks).</li>
+<li><b>G5:</b> implemented as lookup rotation of</b> static IBL cubes, acknowledged in the row; not a true rebake, and only a single shaded wall face is sampled.</li>
+<li><b>G11:</b> cold driver</b> cache could not be tested (acknowledged); Debug first-break fails 25 ms (28.85/26.60 ms).</li>
+</ul>
+</div>
+
+<h2 id="p3">6. Phase 3 — World-class editor</h2>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P3-1 — The phase gate has never been attempted</h3>
+<p>The plan’s Phase 3 gate is: <i>“Build a furnished two-storey house</i> without touching code or config.”</i> No scenario, template, capture or walkthrough does this. Tests cover single actions (group transform on 3 walls, array of 3 copies, one prefab copy, one material override) mostly at 640×360 with 13–30 bodies. Five Phase 3 items are still Open (E13 fracture editor, E17 launcher uses editor view, E20 foliage/rock brush, E21 splines/decals, E24 twelve cameras/reference mode), E12 and E22 are Partly, and E11 is only a material index swap.</p>
+<p><b>Required fix:</b> script</b>ed long-form editor session (or screen-recorded manual session) that builds, furnishes, saves, reloads and damages the two-storey house using only the UI/commands.</p>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P3-2 — E4 “one home per control” evidence is a literal string, and duplicated paths survive in code</h3>
+<p>The only objective check for E4 is the hardcoded printf quoted in E-02. There is no automated audit of ImGui panel contents. Meanwhile, the command table itself has both generic and duplicate actions (e.g., duplicate hotbar/drawer paths), and the document is 88 KB of prose per row; a reader cannot verify “single home” without manually opening every panel.</p>
+</div>
+
+<div class="finding medium">
+<h3><span class="badge medium">MEDIUM</span>P3-3 — Editor requirements silently narrowed</h3>
+<ul>
+<li><b>E</b>11:</b> plan says “per-object roughness, wetness and tint”; implementation only swaps the material id. Roughness/wetness/tint overrides are explicitly listed as a caveat in the tracker summary.</li>
+<li><b>E12:</b> artistic scale</b> <code>10/(</code>4π)</code> converts lumens to candela; lightmeter is approximate; no IES profiles, no photo-calibrated candle; sky/sun/weather presets are not real photometric validation.</li>
+<li><b>E8:</b> outliner scale test skipped because body</b> cap is 1,536; no 50k-row benchmark or usability test.</li>
+<li><b>E16:</b> water plane</b> is a fixed 24 m flat slab, no depth, refraction, shoreline blending or flow; the capture shows a pond-like blue sheet with a horse partly sunk near a floating wall block.</li>
+</ul>
+</div>
+
+<div class="finding medium">
+<h3><span class="badge medium">MEDIUM</span>P3-4 — Editor interaction tests are script-token driven, not UI driven</h3>
+<p>Most tests</p> dispatch internal script tokens (e.g., <code>align</code>x</code>, <code>groupset</code>, <code>arraycurve</code>, <code>waterplane</code></code></code></code>, <code></code>cmdpalette</code>) rather than clicking the ImGui widgets or sending real key events. Widget layout, focus, docking and context-menu regressions are therefore untested; captures only prove the app rendered something at 640×360.</p>
+</div>
+
+<h2 id="p4">7. Phase 4 — Courtyard and inn</h2>
+
+<div class="finding critical">
+<h3><span class="badge critical">CRITICAL</span>P4-1 — The phase gate (“two complete, furnished, fully breakable zones; level the inn by hand at target frame rate; no floating pieces”) is unmet</h3>
+<ul>
+<li>L1a–L1f deliver a shell</li>, imported kit pieces, ~8 furniture placements and a material classifier table, not a complete furnished zone. No hand-leveling playthrough exists; no target-frame-rate measurement exists.</li>
+<li>The collapse capture shows roof slabs standing upright/tilted like tents after support loss, walls missing, and flat empty terrain around the inn. This is not a settled ruin and directly contradicts “no floating pieces left”.</li>
+<li>L3 (many</li> lights/flame in fog), L6b (banners/rope), L7 (large-map navigation) are still Open. The zone cannot be “complete”.</li>
+</ul>
+<figure><img src="screenshots/phase4_inn_collapse.png" alt="Inn collapse"><figcaption><b>phase4_inn_collapse.png</b>: after</b> cutting four posts, roof/wall slabs appear as upright twin prisms on bare ground; there is no rubble pile or believable support failure.</figcaption></figure>
+<figure><img src="screenshots/phase4_inn_shell.png" alt="Inn shell"><figcaption><b>phase4_inn_shell.png</b></b>: the inn shell is readable at distance, but sits alone on an untextured-ish plane with sparse kit appendages; no village context, no interior dressing beyond the imported shell.</figcaption></figure>
+<p><b>Required</b> fix:</b> author the two zones to the gate definition (furniture, lighting, clutter, terrain blending), run a manual leveling session at 4K, and add a physics settling criterion (resting contacts, no hovering/island bodies).</p>
+</div>
+
+<figure><img src="screenshots/phase4_courtyard_closed.png" alt="Courtyard closed"><figcaption><b>phase4_courtyard_closed.png</b>: cannon breach turns</b> the wall into a heap of large rectangular slabs; chunks are not material-matched and the breach reads as stacked blocks.</figcaption></figure>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P4-2 — Reflections and Ray Reconstruction are judged by logs only</h3>
+<p>L2a–L2d are marked DONE. The reflection-only debug capture is dominated by speckle/ghosting, and the normal capture shows almost no readable wet-cobble reflection of the wall, door or cannon. The RR test only verifies Streamline accepted the feature and reports <code>reblur 0.000, sigma 0.000</code>; there is no A/B error</p></code> metric, no temporal stability measurement, no fallback fault injection, and no non-NVIDIA path test.</p>
+<figure><img src="screenshots/phase4_reflections.png" alt="Reflections"><figcaption><b>phase4_reflections.png</b>: claimed wet-c</b>obble reflections; the floor reads mostly diffuse and the wall/door/cannon are not clearly mirrored.</figcaption></figure>
+<figure><img src="screenshots/phase4_reflections_debug.png" alt="Reflections only debug"><figcaption><b>phase4_reflections_debug</b>.png</b>: the reflections-only view is heavily speckled with dark holes and black sky; this is the raw evidence behind “reflections DONE”.</figcaption></figure>
+<figure><img src="screenshots/phase4_rr.png" alt="DLSS RR"><figcaption><b>phase4_rr.png</b>: RR output at 640×360;</b> visually close to the NRD result, with no quantitative quality comparison in the row beyond log strings and 1.011 vs 1.092 ms timings.</figcaption></figure>
+<p><b>Required</b> fix:</b> perceptual/error metrics against a reference path trace or high-spp render; temporal stability test on a moving camera; run on AMD/Intel or document NVIDIA-only support with a fallback that is actually tested; resolve Q4.</p>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P4-3 — Quality modes and L4 evidence are at the wrong resolution and miss the plan’s benchmark requirement</h3>
+<p>The plan says: “four presets and a benchmark that picks one. A scene must stay playable without ray tracing.” L4 implements three modes (low/medium/high) and no benchmark; “low” is playable only by disabling RT shadows, GI, SHaRC, volumetric and point-light shadows, and the capture shows a flat, ungrounded scene. Performance results cited in the row come from 640×360 with 36 frames; the only 4K numbers in the project predate bloom, RR, dust, fire and streaming.</p>
+<figure><img src="screenshots/phase4_l4_quality_low.png" alt="Quality low"><figcaption><b>phase4_l4_quality_low.png</b>: low quality removes ray-traced grounding</b>; wall and cannon appear to float; this is the “playable without ray tracing” path.</figcaption></figure>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P4-4 — L5 counts pre-existing features as delivered work</h3>
+<p>L5</p>’s row states the physical sky “already drives the visible sky ... verified end-to-end”, wetness/puddles are “existing”, and the only new code is a two-sine wind modulation and procedural splash rings. This is acceptable as an increment but must not be reported as delivery of physical sky, wind, wetness and splashes as a whole. The weather captures were taken on the small test pad at 640×360; no 4K rain/storm performance or visual acceptance exists.</p>
+<pre><code>// BACKLOG</code>_STATUS.md L5: “Physical sky: the analytic sky ... already drives ...”
+// “Wind: live wind speed now breathes with a two-band gust modulation”
+// “Wetness/puddles: existing ... Splashes: new weatherSplash() ...”</code></pre>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P4-5 — Fire (L6a) is a particle emissive-dot effect, not fire</h3>
+<p>The row admits emissions “ride the shared dusty particle pool” and the capture shows only a handful of small glowing dots near the top of a door; there is no flame volume, smoke column, surface charring visible in the capture, or interaction with wind/rain. The 6 s burn and char overlay are fixed constants.</p>
+<figure><img src="screenshots/phase4_fire.png" alt="Fire"><figcaption><b>phase4_fire.png</b>: the only visible fire is a</b> few round glow sprites; the door surface looks unchanged.</figcaption></figure>
+</div>
+
+<div class="finding medium">
+<h3><span class="badge medium">MEDIUM</span>P4-6 — Asset substitution and decimation undermine the visual target</h3>
+<ul>
+<li>Great Hall:</li> 13.46M triangles imported, surrounding vegetation removed, decimated to 400k; the interior capture shows a checkerboard floor and flat lighting.</li>
+<li>G</li>othic Library: 1.49M → 350k; capture shows a chair exploded into sharp shards in the foreground and a second chair hovering over the floor.</li>
+<li>Dungeon: quarter</li>-turned duplicate to close walls; the ceiling is missing/open to sky; terrain hills are visible outside.</li>
+<li>Palace: source</li> textures missing (author’s F: drive); materials rebuilt from generic local sets with cube-projected UVs; capture is an empty stone box with a blown-out window.</li>
+<li>In</li>n and Palace textures are substituted, not the intended authored look. L14d monastery is admitted to read as “a low slab”; castle is a tiny silhouette.</li>
+</ul>
+<figure><img src="screenshots/phase6_great_hall.png" alt="Great Hall"><figcaption><b>phase6_great_hall.png</b>: Great Hall interior capture</b> with a checkerboard floor and no readable shadowing; L14b is DONE on this evidence.</figcaption></figure>
+<figure><img src="screenshots/phase6_gothic_library.png" alt="Gothic Library"><figcaption><b>phase6_gothic_library.png</b>: a chair in the foreground is broken into spikes and another</b> appears to float; window blown white. L14c1 is DONE.</figcaption></figure>
+<figure><img src="screenshots/phase6_dungeon.png" alt="Dungeon"><figcaption><b>phase6_dungeon.png</b>: the “dungeon room” has no ceiling, green</b> terrain visible above the walls, and flat lighting. L14c2 is DONE.</figcaption></figure>
+<figure><img src="screenshots/phase6_palace.png" alt="Palace"><figcaption><b>phase6_palace.png</b>: the palace is an empty stone box with heavily stretched rock</b> textures and a blown-out opening; source textures were missing and substituted.</figcaption></figure>
+</div>
+
+<h2 id="p5">8. Phase 5 — Play</h2>
+
+<div class="finding critical">
+<h3><span class="badge critical">CRITICAL</span>P5-1 — The phase gate (“ten minutes of play, scripted and by hand, with no blockers”) has not been attempted</h3>
+<p>No scenario simulates more than 600 frames (10 s at the fixed 1/60 s head</p>less step); gameplay tests are 30–120 frames (0.5–2 s) at 640×360. L10 (scripting, screens, settings, saves), L11c (audio integration), L12 (floating/swimming) and L13b (NPC reactions) are Open. There is no interactive playthrough, no input recording, no save-during-combat test, and no user acceptance session. L8’s own log history contains a failing anim check that was later flipped to PASS by changing code and rerunning at 360p.</p>
+</div>
+
+<div class="finding critical">
+<h3><span class="badge critical">CRITICAL</span>P5-2 — Combat is a 2D cone check, not a melee system</h3>
+<p><code>resolveMelee</code></code> computes horizontal distance and angle only. It has no raycast against the world, no target collider/height use beyond <code>|dy| ≤ 2.</code>2 m</code>, no facing requirement for blocking, and only one target. It cannot detect a wall between attacker and target; blocking works from any direction; a crouched/knocked target is still a vertical cylinder. The world-body reaction is also hardcoded:</p>
+<pre><code>// src/combat.cpp:159-198</code> (abridged)
+const float dx = delta.x; const float dz = delta.z;
+out.distance = std::sqrt(dx*dx + dz*dz);
+out.inRange = out.distance &lt;= kMeleeRange + kTimeEps &amp;&amp;
+              std::fabs(delta.y) &lt;= kMeleeRange + kTimeEps;
+...
+out.inCone = out.distance &lt;= 0.35f || dot &gt;= std::cos(halfRad);
+...
+const bool targetBlocking = target.blocking &amp;&amp; now &gt;= target.guardBreakUntil;</code></pre>
+<pre><code>//</code> src/main.cpp:6563-6582 (abridged)
+void applyWorldBodyReaction() {
+    const int bodyIdx = meshlet_.sandboxRaycastBodyIndex(origin, dir, combat::kMeleeRange);
+    ...
+    target.radius = 0.35f;   // fixed, ignores actual body size
+    target.mass = 2.0f;      // fixed, ignores actual body mass
+    ...
+}
+// src/main.cpp:6594-6595
+if (!meshlet_.npcActive()) { applyWorldBodyReaction(); return out; }</code></pre>
+<p>When the NPC</p> is active, world-body reactions are skipped unless the player hits the NPC (and even then <code>applyWorldBodyReaction()</code> is</code> called in the NPC branch). World hits only apply an impulse and dust; they do not damage or fracture the struck body. The tracked “2.2 m sweep at impact apex” is a delayed point check, not a swept test.</p>
+<p><b>Required fix:</b> capsule</b>/sphere sweep against world colliders and multiple targets, line-of-sight checks, directional blocking/parry, body-mass-driven impulses, and damage routed through material profiles/fracture.</p>
+</div>
+
+<div class="finding critical">
+<h3><span class="badge critical">CRITICAL</span>P5-3 — Animation code is brittle magic-number surgery, and the captures show it</h3>
+<p>Locomotion and</p> actions are mapped by hardcoded clip-time windows, a hardcoded 4×4 hold rotation, direct translation of foot joints (no IK chain), and fuzzy clip name substring matching. Any clip replacement or re-export breaks the poses silently.</p>
+<pre><code>// src/meshlet.cpp:5165</code>, 5252, 5261
+inst.clipTime = 1.18f;                         // jump landing tail
+inst.clipTime = 0.82f + prog * 1.23f;          // roll window
+inst.clipTime = 0.78f + prog * 0.40f;          // jump airborne window
+// src/meshlet.cpp:5365-5370
+const glm::mat4 holdRot(
+    glm::vec4(-0.449f, 0.891f, 0.062f, 0.0f),
+    glm::vec4( 0.734f, 0.329f, 0.594f, 0.0f),
+    glm::vec4( 0.509f, 0.312f,-0.802f, 0.0f),
+    glm::vec4( 0.0f,   0.0f,   0.0f,   1.0f));
+// src/rigged_model.cpp:49-58 — substring matching
+if (have.find(want) != std::string::npos || want.find(have) != std::string::npos)
+    return static_cast&lt;int&gt;(i);</code></pre>
+<p>Visual evidence from the</p> latest builds: the first-person gauntlets are oversized and their fingers splay around (not wrap) the handle; the pickaxe head clips the top of the view; the sword viewmodel crosses the whole screen; the third-person model is stiff with the sword apparently through/behind the torso.</p>
+<figure><img src="screenshots/game_demo_debug.png" alt="Current first-person hands"><figcaption><b>game_demo_debug.png</b> (24 Dec 23:55): current first-person pick</b>axe view; the right gauntlet floats open at lower right, the left gauntlet does not close around the shaft, and the pickaxe head is close to clipping the top edge.</figcaption></figure>
+<figure><img src="screenshots/game_hands_debug.png" alt="First-person sword"><figcaption><b>game_hands_debug.png</b>: first-person sword view; a very large blade crosses the screen, the hand is tiny at bottom right beside an unexplained rock-like foreground lump;</b> a background NPC holds a sword point-down in a stiff pose.</figcaption></figure>
+<figure><img src="screenshots/phase5_anim_walk_hd.png" alt="Walk pose"><figcaption><b>phase5_anim_walk_hd.png</b>: third-person walk. Arms hang stiffly</b>, the sword is carried at an unnatural diagonal through/behind the body, shoulders lack secondary motion.</figcaption></figure>
+<figure><img src="screenshots/phase5_anim_run.png" alt="Run pose"><figcaption><b>phase5_anim_run.png</b>: third-person run looks static with little arm/leg separation</b>; the character reads as sliding rather than running.</figcaption></figure>
+<figure><img src="screenshots/phase5_l8.png" alt="L8 capture"><figcaption><b>phase5_l8.png</b> (23:56): captured</b> as L8 evidence; massive forearm in first person, pickaxe floating across the frame, background test pad tiny. This capture is supposed to demonstrate “hands, animation, doors, ladders, horse PASS”.</figcaption></figure>
+<p><b>Required fix:</b> replace absolute clip-time constants with labelled events/phases or animation notifies; use proper</b> two-bone IK for feet and hands; validate clip bindings by hash/name; add automated pose/penetration metrics and side-by-side reference captures.</p>
+</div>
+
+<div class="finding critical">
+<h3><span class="badge critical">CRITICAL</span>P5-4 — The L11 “live acoustic attenuation / reverb” feature is not connected to gameplay</h3>
+<p>L11a and L11b are marked DONE</p>, but the new positional/acoustic APIs (<code>playImpactSoundAt</code</code>>, <code>playImpactPair</code>, <code>impactAudioBreakWall</code>) are called</code></code> <b>only</b> inside <code>impactAudioSelfTest</code>/<code></b></code>--ac</code>oustic-audio-test</code>. The gameplay meshlet still calls the old non-positional <code>playImpactSound(material, strength)</code> and</code> <code>playCollapseSound</code>. Only the listener position is updated each</code> frame. The tracker row itself concedes the remaining L11c work is “hook meshlet break event call sites onto playImpactSoundAt and impactAudioBreakWall”. This is a DONE label for a feature that has no player-visible effect.</p>
+<pre><code># grep result for acoustic API call sites outside impact_audio.cpp
+src/meshlet.cpp:3898  playImpactSound</code>(static_cast&lt;int&gt;(chipMat), 0.25f + ...);
+src/meshlet.cpp:13958 playImpactSound(static_cast&lt;int&gt;(shardChipMat), 0.9f);
+src/main.cpp:13964    impactAudioSetListener(listener);
+# no calls to playImpactSoundAt / playImpactPair / impactAudioBreakWall in meshlet/main</code></pre>
+<p>Additionally, all 53</p> banks are synthesized from a single noise formula; “distinct=1” only compares bank names and durations/peaks, not spectra or perceived similarity. There is no ambience bed, point sound, music layering, or voice; those are L11c or later.</p>
+<p><b>Required fix:</b> integrate positioned impact</b> calls at each break/damage site, add a listener/emitter test inside the real sandbox, and verify output at the mixer level; keep L11b marked Partly until wired.</p>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P5-5 — Acoustics is a toy room-graph with hardcoded numbers, not a geometry model</h3>
+<p>The room model is an axis-aligned box list with hand-entered transmission values; <code>breakWall</code> connects any two rooms whose</code> AABBs are near the break point, and <code>trace</code> runs over that</code> arbitrary graph without ever querying the scene meshes or actual openings. The default world (keep_hall/courtyard) is a hardcoded test layout, not loaded from a scene.</p>
+<pre><code>// src/acoustics.cpp:28-39
+case Surface::BrokenHole: return 0.85f;
+case Surface::Door:       return 0.40f;
+case Surface::Window:     return 0.30f;
+case Surface::Glass:      return 0.22f;
+case Surface::ThickStone: return 0</code>.08f;
+// breakWall: any pair of rooms near the hit becomes a BrokenHole portal
+// trace: graph search over portals; no raycast against mesh geometry</code></pre>
+<p><b>Required fix:</b> derive rooms</b>/openings from scene geometry and the actual fracture graph; ray/portal visibility; material thickness from cooked metadata; validate against impulse-response or measured acoustic cases.</p>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P5-6 — NPC routine is one hardcoded steward in the test yard</h3>
+<p>The only routine is <code>Schedule::st</code>ewardDefault</code> with three hardcoded world positions around the test pad; one NPC; time runs at one game hour per minute; there is no NavGrid path handoff in the implementation shown (the tracker says NavGrid waypoint handoff, but the schedule uses direct locator positions; L13b reactions are open).</p>
+<pre><code>// src/npc_routine.cpp:18-30
+s.locations = {
+    {"courtyard"</code>, glm::vec3(-5.0f, 0.0f, 2.8f)},
+    {"keep_door", glm::vec3(-5.0f, 0.0f, 1.0f)},
+    {"banquet",  glm::vec3(-3.55f, 0.0f, -0.5f)},
+};
+s.entries = {
+    {6.0f, "keep_door", "guard", "idle", false}, {8.0f, "courtyard", ...},
+    {18.0f, "banquet", "eat", "crouchIdle", false}, {22.0f, "keep_door", "sleep", ...},
+};</code></pre>
+<p><b>Required</b> fix:</b> data-driven schedules per scene, multiple NPCs, pathfinding to cover/exit, reaction to breaks/smoke/noise, and tests in a real authored scene (courtyard/inn).</p>
+</div>
+
+<div class="finding medium">
+<h3><span class="badge medium">MEDIUM</span>P5-7 — Carry/pin and combat evidence captures do not show the tested behaviour</h3>
+<p>The “carry-pin” and “combat-polish” captures are distant static views of the test yard with tiny figures; they cannot confirm grip, pinning, sparks or hit reactions. The in-engine engines test manually teleports a body and stacks other bodies around the player’s foot rather than driving the real E/RMB/Space input flow.</p>
+<figure><img src="screenshots/phase5_carry_pin.png" alt="Carry pin capture"><figcaption><b>phase5_carry_pin.png</b>: a wide editor-mode</b> overview; no visible carry, pin or escape. L9c is DONE on this capture plus log booleans.</figcaption></figure>
+<figure><img src="screenshots/phase5_combat_polish.png" alt="Combat polish capture"><figcaption><b>phase5_combat_polish.png</b>: same static overview; no clash</b> sparks/light or hit reaction visible. L9b is DONE on this.</figcaption></figure>
+</div>
+
+<div class="finding medium">
+<h3><span class="badge medium">MEDIUM</span>P5-8 — L18 LLM/speech is a mock, not even a minimal integration test</h3>
+<p>The HTTP client exists, but in normal (and all test) runs the “LLM” path returns canned responses from <code>mockResponse</code></code> and logs “llm disabled (mock)”. There is no local model, no prompt/response evaluation, no speech synthesis, no latency/VRAM/memory measurement, and no dialogue tree. The plan’s L18 is Open and unstarted beyond the client shell.</p>
+<pre><code>// src/llm_client.cpp:198-</code>201
+if (!cfgCopy.enabled) {
+    result = mockResponse(item.userPrompt);
+    result.error = "llm disabled (mock)";
+}
+// mockResponse(): canned strings such as “Welcome to the keep, traveller...”</code></pre>
+</div>
+
+<h2 id="p6">9. Phase 6 — Expand and finish</h2>
+
+<div class="finding critical">
+<h3><span class="badge critical">CRITICAL</span>P6-1 — The one-hour 512 m gate was never measured</h3>
+<p>The streaming scenario is 12×3×12 chunks ≈ 192 m, 600 frames (≈10 s simulated), 640×360, with <code>reloadSame</code>=265 reloadDiff=0</code>. There is no hour-long soak, no memory cap assertion, no 512 m test, no stress with combat/destruction/fire while streaming. The screenshot is an empty low-res heightfield with a white vertical gap and no props.</p>
+<figure><img src="screenshots/phase6_streaming.png" alt="Streaming"><figcaption><b>phase6_streaming.png</b>: the streaming</b> scene at 640×360 — bare terrain, a visible seam/white gap, no vegetation or buildings. This is the evidence for L15a.</figcaption></figure>
+<p><b>Required fix:</b> 512 m scene</b> with representative content, run ≥1 hour, track RSS/VRAM, frame p95/max, streaming hitch max, reload integrity of a damaged cell (assert crater survives stream-out/in), and make a capture that shows content.</p>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P6-2 — L14 “all content complete” is first-pass imports with obvious visual defects</h3>
+<p>The tracker’s Phase 6 heading says “all L14 content complete”. The captures contradict that as a quality bar: broken/exploded chairs and a floating chair in the library; open-air dungeon; empty stretched palace; checkerboard Great Hall floor with flat lighting; pier half-submerged in a carved basin without a water surface; horizon castle a tiny silhouette behind heavy bloom glare with an empty foreground. These are prototype imports, not finished scenes.</p>
+<figure><img src="screenshots/phase6_pier_shore.png" alt="Pier shore"><figcaption><b>phase6_pier_shore.png</b>: pier pieces partly submerged in a wet</b>-texture basin; no actual water surface or shore blending.</figcaption></figure>
+<figure><img src="screenshots/phase6_horizon.png" alt="Horizon"><figcaption><b>phase6_horizon.png</b>: the horizon landmark is a small silhouette against a bloomed sun</b>; foreground is empty.</figcaption></figure>
+<figure><img src="screenshots/l14_great_hall_interior.png" alt="Great hall interior"><figcaption><b>l14_great_hall_interior.png</b>: Great Hall interior; checkerboard floor, flat</b> wall shading, lamps/sconces visible but no light response; not photoreal.</figcaption></figure>
+<p><b>Required fix:</b> define content acceptance per</b> scene (geometry integrity, materials, scale, lighting, colliders, captures at 1080p/4K), fix the import scripts (weld/split, missing textures, collision), and stop calling slices complete until they pass.</p>
+</div>
+
+<div class="finding critical">
+<h3><span class="badge critical">CRITICAL</span>P6-3 — The release package cannot ship the new content and uses obfuscation-grade “encryption”</h3>
+<ul>
+<li><b>Only 29 assets</b> in</b> <code>packaging/package_content.json</code></code> (12 texture sets, 6 model dirs, 10 pack dirs, sky); no building kits, no courtyard/inn, no Great Hall/library/dungeon/palace/pier/horizon, no animation library or characters, no scene templates.</li>
+<li><b>Scene files are banned</b> from the package</b> (<code>verify_p</code>ackage</code> errors on <code>*.scene.json</code>), so a packaged build can only boot the starter</code> sandbox.</li>
+<li><b>“Encryption/signature” is</b> symmetric HMAC with a 32-byte key embedded in both the C++ binary and Python tool</b>. Nonces are deterministic (SHA-256 of key+type+payload); tamper protection is a MAC that any user holding the binary can forge. This is not a signed release in any security sense.</li>
+<li><b>Asset provenance validation</b> only checks that source/licence/</b>orderNumber strings are non-empty and not containing “unknown”/“verify”; values are self-attested by the same content file.</li>
+</ul>
+<pre><code>// src/asset_pack.cpp:14-19
+constexpr uint8_t kKey[32] = {</code> 0x7a, 0x3f, 0x1c, 0x9e, ... };
+// tools/package_release.py:37
+PACK_KEY = bytes.fromhex("7a3f1c9e5b2d8640a1f0c3e7b9d2546f8c1e0a4b6d9f2c3e5a7b8c9d0e1f2436")
+// tools/package_release.py:69
+nonce = hashlib.sha256(PACK_KEY + struct.pack("&lt;I", ptype) + payload).digest()[:16]
+// tools/package_release.py:557
+signature = hmac.new(PACK_KEY, data, hashlib.sha256).hexdigest()
+// tools/package_release.py:608-609
+if rel.endswith(".scene.json"):
+    errors.append(f"editor scene file in package: {rel}")</code></pre>
+<p><b>Required fix:</b> decide whether packs are DRM or</b> just integrity; if integrity, use SHA-256/Asymmetric signature (e.g. Ed25519) with the private key never shipped; if encryption, use AEAD (AES-GCM/ChaCha20-Poly1305) with per-sale keys/KMS and a threat model. Include the playable content and scenes in the package, and test every scene from the package.</p>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P6-4 — Asset pack parser has an unchecked size invariant and an out-of-bounds read path</h3>
+<p><code>readPayload</code> never checks that <code>plainSize == payloadSize</code>. After verifying the HMAC over the stored header and</code></code> cipher, it allocates <code>plainSize</code> bytes and calls <code>xorKeystream(nonce, cipher, payload.data(), plainSize)</code>; if a pack has <code>plainSize &gt; payloadSize</code>, the keystream reads past the end of the</code> cipher buffer. With the</code> shared key this</code> is reachable by anyone who can produce a pack; it is also reachable from a packing bug. Additionally, the whole file is read into memory before any header validation, so a huge crafted file can OOM the process.</p>
+<pre><code>// src/asset_pack.cpp:224-242
+if (plainSize &gt; 512u * 1024u * 102</code>4u) { error = ...; return false; }
+...
+payload.resize(plainSize);
+xorKeystream(nonce, cipher, payload.data(), plainSize); // no check plainSize == payloadSize</code></pre>
+<p><b>Required fix:</b> require <code>plainSize == payloadSize</code>, validate plain size against type/max dimensions before allocating, read only a bounded header first, and stream payloads.</p>
+</b></code></div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>P6-5 — Remaining Phase 6 items are open or baseline-only</h3>
+<p>L16 (fire spread, flooding, snow, lightning, volumetric clouds) is Open</p>; L17b (frame generation) is Open with only DLLs staged; L18 (LLM/speech) is Open and mocked; L3 is blocked on Q1; E13/E20/E21/E24 remain open. The plan’s Phase 6 gate requires all of these to be inside one 512 m world for one hour. None of the remaining slices has a scenario, and the “Later” section of BACKLOG_STATUS still says “All open as written in the plan” while contradicting the rows above it.</p>
+</div>
+
+<h2 id="cross">10. Cross-cutting engineering, security and process findings</h2>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>X-1 — Monolithic architecture and in-binary test harness</h3>
+<p><code>src/main.cpp</code> is 15,364 lines and <code>src/meshlet.cpp</code> is 14,569 lines; together with headers</code> the</code> source is about 50k lines in a handful of translation units. main.cpp contains the window loop, UI, editor state, five large in-engine test routines, a huge script dispatcher, animation glue, combat glue, horse logic, import logic and packaging hooks. meshlet.cpp is a god class for rendering, physics, editor, audio, streaming, fracture and tests. This makes reviews, merges and isolation impractical; it is the root enabler of the concurrency problems.</p>
+<p><b>Required fix:</b> split</b> into domain modules (renderer, gi/denoise, editor state, physics world, fracture, audio, animation, tests, tools) with explicit interfaces; keep test suites in a separate target; enforce file ownership per agent.</p>
+</div>
+
+<div class="finding high">
+<h3><span class="badge high">HIGH</span>X-2 — Shell command construction from file paths</h3>
+<p>Zip import builds a shell command with the user-selected path inside double quotes and passes it to <code</p>>std::system</code>; a path with quotes/metacharacters can inject commands. The fallback PowerShell command interpolates the path into a single-quoted string without escaping single quotes. On a desktop editor that accepts dropped files, this is a local command-injection vector and a fragility problem for ordinary paths containing quotes.</p>
+<pre><code>// src/main.cpp:5402-5407
+std::string cmd = "tar.exe -xf \"" + path + "\" -C \"" + dest.generic_string() + "\"";
+int rc = std::system(cmd.c_str());
+if (rc != 0) {
+    cmd = "powershell -NoProfile -ExecutionPolicy Bypass -Command \"Expand-Archive -Force -LiteralPath '" +
+        path + "' -DestinationPath '" + dest</code>.generic_string() + "'\"";
+    rc = std::system(cmd.c_str());
+}</code></pre>
+<p><b>Required fix:</b> avoid the shell; use libarchive/miniz or</b> <code>CreateProcess</code></code> with an argv array; validate and canonicalise the path; handle quote characters correctly if a shell must be used.</p>
+</div>
+
+<div class="finding medium">
+<h3><span class="badge medium">MEDIUM</span>X-3 — Build hygiene and warnings</h3>
+<p>CMake enables <code</p>>/W4</code> but not <code>/WX</code>; logs contain hundreds of warnings: 193 C4996 (unsafe CRT), 40 C4456 (shadowed local), 18 C4100 (unreferenced parameter), 16 C4244 (narrowing conversion), plus C4457. Several tests were run while other agents had the tree in a half-edited state. Debug and Release build logs show green builds, which is good, but there is no CI gate, no deterministic clean-tree build record, and no sanitizer run.</p>
+<p><b>Required fix:</b> raise warning level selectively or suppress</b> explicitly, turn on <code>/WX</code> for new code, add a CI script that configures, builds Release+Debug, runs the suite, checks artifacts and fails on any FAIL/VUID.</p>
+</div>
+
+<div class="finding medium">
+<h3><span class="badge medium">MEDIUM</span>X-4 — Tracker integrity and contradictions</h3>
+<p>BACKLOG_STATUS.md is 88 KB and mixes evidence</p>, opinions and future tasks. Examples of contradictions:</p>
+<ul>
+<li>Lines 112–116 still say “All open</li> as written in the plan” and “None of the new Visual fidelity work is implemented yet” after L2, L4, L5, L14, L17, L19 rows were marked DONE above them.</li>
+<li>Line 25 still heads Phase</li> 3 as “parked except E1, E2” although 17 items are DONE.</li>
+<li>Rows L11a</li>/L11b/L9a/L13a are DONE while their own text lists remaining L11c/L9c/L13b work; L15 is PARTIAL while the heading says all L14 content complete.</li>
+<li>E11 DONE with a caveat in the summary that per</li>-object roughness/wetness/tint are not implemented; E4 DONE relies on a hardcoded PASS log; E12/E22 Partly but no date.</li>
+</ul>
+<p><b>Required fix:</b> one machine-readable status file (JSON/YAML</b>) with owner, evidence path, test command, build hash, date and explicit sub-items; generated markdown summary; contradictory prose removed.</p>
+</div>
+
+<div class="finding medium">
+<h3><span class="badge medium">MEDIUM</span>X-5 — Reproducibility and asset provenance</h3>
+<p>Import scripts reference absolute local drives (<code>D:/ASS</p>ETS</code>, authors’ <code>F:</code> drive), Blender 5.3</code> and ZIPs with spaces and plus signs; source textures were missing and silently replaced</code> (Inn, Palace, Great Hall vegetation removed). Several assets come from purchases/registrations whose licence questions Q1/Q2/Q4/Q5 remain unanswered in the plan’s blocking list. The packaged release cannot be reproduced on a clean machine without those external archives, and the packaging provenance is self-declared.</p>
+<p><b>Required fix:</</b>b> pin source archives by SHA-256, vendor or mirror legally redistributable inputs, record derived-asset transforms, and require an approval gate for licence fields before any packaging step.</p>
+</div>
+
+<div class="finding low">
+<h3><span class="badge low">LOW</span>X-6 — Repository hygiene</h3>
+<p>The project root contains well over a hundred ad-hoc probe logs and PNGs, while build/tests holds hundreds of mixed-era screenshots and logs, some 20 MB each. There is no manifest of which capture corresponds to which build/config. The release build weighs 20 MB and the package folder is 190 MB, but artifacts are not tied to source revisions (no VCS).</p>
+</div>
+
+<h2 id="gates">11. Gate verdicts and prioritized remediation</h2>
+
+<table>
+<tr><th>Gate</th><th>Plan criterion</th><th>Verdict</th><th>Missing evidence / required work</th></tr>
+<tr><td>Phase 0</th></th></td><td>Bas</th>eline recorded; known bugs have</th> failing test first</td><td class="</td>verdict-partial">PARTIAL</td><td>Baseline only </td>720p/1K/20 frames with synchronous 30 s startup; no red</td>→green artifacts; define 4K acceptance matrix.</td></tr>
+<tr><td>Phase 1</td><td>500 random edits undone give original scene byte for byte</td><td class="verdict-fail">NOT MET</td><td>Harness covers 4 operations on one</td> synthetic asset and</td> a manifest struct hash; many edit types have no undo command</td>; jobs unused outside autosave; save has no read-back validation.</td></tr>
+<tr><td>Phase 2</td><td>Wall/timber/roof/barrel with dust and sound; photoreal broken faces within budget; identical</td> after save/load</td><td class="verdict</td>-fail">NOT MET</td><td>Gate film shows grid cubes and a dust quad</td>; 4K 20.3/27.0 ms average, Sponza 30.4 ms max; Debug first break 28.85/26.60 ms FAIL; evidence self-reported at 360p.</td></tr>
+<tr><td>Phase 3</td><td>Build a furnished two-storey house without touching code/config</td><td class="verdict-fail">NOT ATTEMPTED</td><td>17/24 rows DONE</td> but</td> E</td>13/E17/E20/E21/E24 Open, E12/E22 Partly; “one-home” is a hardcoded printf; no long-form editor session; undo incomplete.</td></tr>
+<tr><td>Phase 4</td><td>Two complete furnished breakable zones; level inn by hand at target frame rate; no floating</td> pieces</td><td class="verdict-fail"></td>NOT MET</td><td>Only shells/sparse props; inn collapse roofs upright; L3/L6b/L7 Open</td>; reflections speckled; no 4K performance runs; fire is glow sprites.</td></tr>
+<tr><td>Phase 5</td><td>Ten minutes of play, scripted and by hand, no blockers</td><td class="verdict-fail">NOT ATTEMPTED</td><td>30–600 frame tests at 360p;</td></td> combat lacks LOS/multi-target</td>; audio APIs not wired; animation brittle and visibly wrong; L10/L11c/L12/L13b Open; no playthrough.</td></tr>
+<tr><td>Phase 6</td><td>512 m world inside memory and frame budgets for one hour</td><td class="verdict-fail">NOT ATTEMPTED</td><td</td>>192 m/10</td> s/360p streaming; no hour soak/memory assertion; L16/L17b/L18 Open; releases 29 assets and zero scenes; broken/placeholder imported scenes; symmetric embedded-key “signing”.</td></tr>
+</table>
+
+<h3>Priority remediation order</h3>
+<ol>
+<li><b>Freeze feature work and fix the evidence system.</b> Replace substring</h3></b> tests with real assertions, add CI, turn on validation for gated runs, make all captures ≥1080p, fail on any FAIL marker, and tag each log with build hash + config. (Unblocks every other judgement.)</li>
+<li><b>Fix Phase 2 visuals and 4K performance.</b> Rework fracture/chunk representation and dust, then re-run idle-GPU 4K benchmarks in both scenes; do not accept L2/L4/L5/L14 visual claims until this passes.</li>
+<li><b>Unify editing commands/undo</b> (rename, lock, material, lights, prefabs, terrain</b></b>, save/load), add a save read-back and fault-injection test, and run a scripted two-storey-house editor gate.</li>
+<li><b>Unwire and re-integrate Phase </b>5:</b> connect positioned audio at real break sites, replace combat 2D cone with swept LOS checks, implement proper animation events/IK, then record a ten-minute playthrough (scripted + manual) at target settings.</li>
+<li><b>Re-author Phase 6 content and packaging:</b> fix missing textures/geometry</b> in the imported scenes, correct the L14 acceptance bar, include scenes and all content in the package, replace the symmetric embedded key with a documented threat model, fix the asset-pack size invariant, and run the 512 m one-hour soak.</li>
+<li><b>Resolve blocking questions Q1–Q5</b> (licences, target</b> GPU, vendor support, scope) before more RTXDI/DLSS-RR/CGTrader-dependent work; initialise git and isolate agents into worktrees.</li>
+</ol>
+
+<h2 id="evidence">12. Evidence index and attachments</h2>
+
+<p>All 32 PNGs copied into <code>screenshots/</code> in this archive. Key captures are referenced inline</p> above</code>. Additional files:</p>
+<ul>
+<li><code>evidence/evidence_excerpts.txt</code> — line-numbered excerpts of the code and log evidence</code> quoted in this report (test runner, validation-off, hardcoded PASS, combat, animation magic numbers, asset pack, package signing, job system, undo setters, Debug budget failures, tracker contradictions).</li>
+<li><code>screenshots/phase2_gate_film_sheet.png</code>, <code>g7</code>_close_*.png</code>, <code>g8_dust_visible.png</code> — Phase 2 gate visual evidence.</li>
+<li><code>screenshots/game_demo_de</code>bug.png</code>, <code>game_hands_debug.png</code>, <code>phase5_*_anim_</code>*.png</code>, <code>phase5_viewmodel_*.png</code></code></code>, <code>phase5_l8.png</code>, <code>fps_hands_asset.png</code> — hands</code>/animation evidence.</li>
+<li><code>screenshots/phase4_</code>*.png</code>, <code>phase3_water</code></code>_plane.png</code> — Phase 3/4 captures.</li>
+<li><code>screenshots/phase6_*.png</code>, <code>l14_great_hall_interior.png</code> —</code></code> Phase 4/6 scene captures.</li>
+</ul>
+
+<h3>Captures reviewed</code></code> — quick index</h3></h3>
+<table>
+<tr><th>Capture</th><th>What it shows / why it matters</th></tr>
+<tr><td>phase2_gate_film_sheet.png</td><td>Canonical gate film: grid</th>-cube wall chunks floating around a horse</th>; no photoreal</td></td> fracture.</td></tr>
+<tr><td>g7_close_stone.png / g7_close_wood.png / g8_dust_visible.png</td><td>“Approved” broken-face and dust captures: block</td>y cubes, rounded timber</td> bars, rectangular dust sprite.</td></tr>
+<tr><td>game_demo_debug.png / game_hands_debug.png / phase5_l8.png</td><td>Current first-person viewmodels: gauntlets not gripping, pick</td>axe/sword clipping, oversized forearm;</td> sword with broken foreground lump.</td></tr>
+<tr><td>phase5_anim_walk_hd.png / phase5_anim_run.png</td><td>Third-person locomotion stiffness and weapon placement</td>.</td></tr>
+<tr</td>><td>phase4_reflections.png / phase4_reflections_debug.png / phase4_rr.png</td><td>Weak wet-floor reflection; very noisy reflection-only output</td>; RR log-only validation</td>.</td></tr>
+<tr><td>phase4_l4_quality_low.png</td><td>Low quality path: no shadows/RT grounding, floating appearance.</td></tr>
+<tr><td>phase4_</td>inn_collapse.png / phase4_c</td>ourtyard_closed.png</td><td>Implausible roof collapse; huge uniform slabs after cannon</td> breach.</td></tr>
+<tr><td>phase4</td>_fire.png</td><td>Fire is a few circular glow sprites on</td> an unmarked</td> door.</td></tr>
+<tr><td>phase3_water_plane.png</td><td>Flat blue water slab, horse partly sunk, floating wall block.</td></tr>
+<tr><td>phase6_great_h</td>all.png / l14_great_hall_interior.png</td><td</td>>Checkerboard floor and flat lighting in “complete”</td> Great Hall.</td></tr>
+<tr><td>phase6_gothic_library.png / phase6_dungeon.png / phase6_palace.png</td><td>Exploded/floating chairs; open-air dungeon; empty stretched palace.</td</td>></tr>
+<tr><td></td>phase6_pier_shore.png / phase6_horizon.png / phase6</td>_streaming.png</td><td>Half-submerged pier, bloomed tiny castle silhouette, empty streaming terrain.</td></tr>
+<tr</td>><td>phase6_photo_mode.png / phase4_materials.png</td><td>Photo DOF view (heavily blurred background); broken</td></td> material row in test pad.</td></tr>
+<tr><td>phase5_carry_pin.png / phase5_combat_polish.png / phase5_viewmodel_*.png</td><td>Evidence captures that do</td> not show the feature being tested; viewmodel framing</td>.</td></tr>
+<tr><td>fps_hands_asset.png</td><td>Earlier hands asset state; shows</td> progress</td> but also that the viewmodel problem has iterated without a stable visual gate.</td></tr>
+</table>
+
+<p class="small">End of report. All quoted line numbers refer to the working tree at the snapshot time. This report is intentionally adversarial: the goal is to surface what must be fixed before the project can credibly claim any phase gate.</p>
+
+</body>
+</html>

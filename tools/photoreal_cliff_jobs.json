@@ -1,0 +1,72 @@
+[
+  {
+    "order": 1, "name": "01_cliff_namaqualand_01", "kind": "cliff",
+    "zip": "D:/ASSETS/Packs/namaqualand_cliff_01_4k.gltf.zip", "maxTris": 0,
+    "source": "Poly Haven - namaqualand_cliff_01 (4k)",
+    "url": "https://polyhaven.com/a/namaqualand_cliff_01", "license": "CC0-1.0",
+    "note": "8 x 5 m photoscanned arid cliff chunk, hero cliff module"
+  },
+  {
+    "order": 2, "name": "02_cliff_namaqualand_02", "kind": "cliff",
+    "zip": "D:/ASSETS/Packs/namaqualand_cliff_02_4k.gltf.zip", "maxTris": 110000,
+    "source": "Poly Haven - namaqualand_cliff_02 (4k)",
+    "url": "https://polyhaven.com/a/namaqualand_cliff_02", "license": "CC0-1.0",
+    "note": "20 x 7 m photoscanned arid cliff wall, long boundary cliff"
+  },
+  {
+    "order": 3, "name": "03_cliff_marble_04", "kind": "cliff",
+    "zip": "D:/ASSETS/Packs/marble_cliff_04_4k.gltf.zip", "maxTris": 0,
+    "source": "Poly Haven - marble_cliff_04 (4k)",
+    "url": "https://polyhaven.com/a/marble_cliff_04", "license": "CC0-1.0",
+    "note": "13 m tall photoscanned marble cliff massif"
+  },
+  {
+    "order": 4, "name": "04_cliff_coast_rocks_03", "kind": "cliff",
+    "zip": "D:/ASSETS/Packs/coast_rocks_03_4k.gltf.zip", "maxTris": 90000,
+    "source": "Poly Haven - coast_rocks_03 (4k)",
+    "url": "https://polyhaven.com/a/coast_rocks_03", "license": "CC0-1.0",
+    "note": "21 x 28 m photoscanned coastal rock field, low shore rocks"
+  },
+  {
+    "order": 5, "name": "05_cliff_coast_line_02", "kind": "cliff",
+    "zip": "D:/ASSETS/Packs/coast_line_02_4k.gltf.zip", "maxTris": 85000,
+    "source": "Poly Haven - coast_line_02 (4k)",
+    "url": "https://polyhaven.com/a/coast_line_02", "license": "CC0-1.0",
+    "note": "46 x 23 m photoscanned rocky coastline strip"
+  },
+  {
+    "order": 6, "name": "06_cliff_coast_rocks_05", "kind": "cliff",
+    "zip": "D:/ASSETS/Packs/coast_rocks_05_4k.gltf.zip", "maxTris": 55000,
+    "source": "Poly Haven - coast_rocks_05 (4k)",
+    "url": "https://polyhaven.com/a/coast_rocks_05", "license": "CC0-1.0",
+    "note": "4 m photoscanned coastal rock cluster"
+  },
+  {
+    "order": 7, "name": "07_rock_face_03", "kind": "rock",
+    "zip": "D:/ASSETS/Packs/rock_face_03_4k.gltf.zip", "maxTris": 45000,
+    "source": "Poly Haven - rock_face_03 (4k)",
+    "url": "https://polyhaven.com/a/rock_face_03", "license": "CC0-1.0",
+    "note": "2.7 m photoscanned rock face block, wall detail module"
+  },
+  {
+    "order": 8, "name": "08_rock_wall_06", "kind": "rock",
+    "zip": "D:/ASSETS/Packs/rock_wall_06_4k.gltf.zip", "maxTris": 28000,
+    "source": "Poly Haven - rock_wall_06 (4k)",
+    "url": "https://polyhaven.com/a/rock_wall_06", "license": "CC0-1.0",
+    "note": "1.3 m photoscanned rock wall chunk"
+  },
+  {
+    "order": 9, "name": "09_rock_wall_13", "kind": "rock",
+    "zip": "D:/ASSETS/Packs/rock_wall_13_4k.gltf.zip", "maxTris": 45000,
+    "source": "Poly Haven - rock_wall_13 (4k)",
+    "url": "https://polyhaven.com/a/rock_wall_13", "license": "CC0-1.0",
+    "note": "2.0 m photoscanned rock wall chunk"
+  },
+  {
+    "order": 10, "name": "10_rock_marble_03", "kind": "rock",
+    "zip": "D:/ASSETS/Packs/marble_rock_03_4k.gltf.zip", "maxTris": 32000,
+    "source": "Poly Haven - marble_rock_03 (4k)",
+    "url": "https://polyhaven.com/a/marble_rock_03", "license": "CC0-1.0",
+    "note": "1.8 m photoscanned marble boulder"
+  }
+]

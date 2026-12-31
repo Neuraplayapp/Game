@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "title": "Character Creation",
+  "characters": [
+    {
+      "id": "dwarf",
+      "name": "Dwarf",
+      "description": "Stocky smith, high-poly body (51k tris, 71-bone procedural rig) built from the separated pack pieces: hair and beard, trousers, fur boots, wolf-skull belt, arm rings, wrist bracers, hip pouch and tabard cloth.",
+      "categories": [
+        {
+          "id": "body",
+          "label": "Body",
+          "options": [
+            { "item": "", "label": "Dwarf body (high-poly)", "asset": "dwarf", "kind": "model", "default": true }
+          ]
+        },
+        {
+          "id": "hair",
+          "label": "Hair & beard",
+          "options": [
+            { "item": "dwarf_hair", "label": "Beard + long hair", "asset": "dwarf_hair", "slot": "head", "kind": "part", "default": true },
+            { "item": "none_head", "label": "Bald, clean-shaven", "slot": "head", "kind": "none" }
+          ]
+        },
+        {
+          "id": "armor",
+          "label": "Armor pieces",
+          "options": [
+            { "item": "dwarf_belt", "label": "Wolf-skull belt and kilt", "asset": "dwarf_belt", "slot": "waist", "kind": "part" },
+            { "item": "dwarf_boots", "label": "Fur-trimmed boots", "asset": "dwarf_boots", "slot": "feet", "kind": "part" },
+            { "item": "dwarf_bracelet_1", "label": "Upper-arm rings", "asset": "dwarf_bracelet_1", "slot": "shoulders", "kind": "part" },
+            { "item": "dwarf_bracelet_2", "label": "Wrist bracers", "asset": "dwarf_bracelet_2", "slot": "hands", "kind": "part" },
+            { "item": "dwarf_bag", "label": "Hip pouch", "asset": "dwarf_bag", "slot": "back", "kind": "part" },
+            { "item": "dwarf_fabric", "label": "Tabard cloth", "asset": "dwarf_fabric", "slot": "chest", "kind": "part" },
+            { "item": "dwarf_pants", "label": "Dwarf trousers", "asset": "dwarf_pants", "slot": "legs", "kind": "part", "default": true }
+          ]
+        },
+        {
+          "id": "weapons",
+          "label": "Weapons",
+          "reason": "The dwarf axe mesh (SM_Dwarf_Axe) and axe textures exist in the UE project export but are not wired into the weapon system yet; these are the game's existing weapons.",
+          "options": [
+            { "item": "unarmed", "label": "Unarmed", "kind": "none", "default": true },
+            { "item": "longsword_round_shield", "label": "Longsword + round shield", "asset": "longsword", "kind": "weapon" }
+          ]
+        },
+        {
+          "id": "tattoos",
+          "label": "War paint & tattoos",
+          "reason": "Skinned paint layers: body tattoos (UE BodyPaint mask: arm knotwork, arm bands and the back knot) or the red eye-band war paint.",
+          "options": [
+            { "item": "dwarf_tattoos", "label": "Body tattoos (arms & back)", "asset": "dwarf_tattoos", "kind": "paint", "default": true },
+            { "item": "dwarf_warpaint", "label": "Red war paint (eyes band)", "asset": "dwarf_warpaint", "kind": "paint" },
+            { "item": "none_tattoo", "label": "None", "kind": "none" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knight_templar",
+      "name": "Templar Knight",
+      "description": "Nasal helm, mail-look tunic, boots. One skinned outfit mesh with the shared 53-joint rig and 92-clip library.",
+      "categories": [
+        {
+          "id": "body",
+          "label": "Body & outfit",
+          "options": [
+            { "item": "", "label": "Templar knight", "asset": "knight_templar", "kind": "model", "default": true }
+          ]
+        },
+        { "id": "weapons", "label": "Weapons", "options": [ { "item": "unarmed", "label": "Unarmed", "kind": "none", "default": true }, { "item": "longsword_round_shield", "label": "Longsword + round shield", "asset": "longsword", "kind": "weapon" } ] },
+        { "id": "tattoos", "label": "War paint & tattoos", "available": false, "reason": "Outfit is a single baked atlas mesh; no exposed skin atlas for paint layers.", "options": [ { "item": "none", "label": "None", "kind": "none", "default": true } ] }
+      ]
+    },
+    {
+      "id": "viking_warrior",
+      "name": "Viking Warrior",
+      "description": "Horned helm, mail tunic, beard, war hammer.",
+      "categories": [
+        { "id": "body", "label": "Body & outfit", "options": [ { "item": "", "label": "Viking warrior", "asset": "viking_warrior", "kind": "model", "default": true } ] },
+        { "id": "weapons", "label": "Weapons", "options": [ { "item": "unarmed", "label": "Unarmed", "kind": "none", "default": true }, { "item": "longsword_round_shield", "label": "Longsword + round shield", "asset": "longsword", "kind": "weapon" } ] },
+        { "id": "tattoos", "label": "War paint & tattoos", "available": false, "reason": "Outfit is a single baked atlas mesh; no exposed skin atlas for paint layers.", "options": [ { "item": "none", "label": "None", "kind": "none", "default": true } ] }
+      ]
+    },
+    {
+      "id": "archer_forester",
+      "name": "Archer Forester",
+      "description": "Leather helm, tunic and sash, bow and dagger.",
+      "categories": [
+        { "id": "body", "label": "Body & outfit", "options": [ { "item": "", "label": "Archer forester", "asset": "archer_forester", "kind": "model", "default": true } ] },
+        { "id": "weapons", "label": "Weapons", "options": [ { "item": "unarmed", "label": "Unarmed", "kind": "none", "default": true }, { "item": "longsword_round_shield", "label": "Longsword + round shield", "asset": "longsword", "kind": "weapon" } ] },
+        { "id": "tattoos", "label": "War paint & tattoos", "available": false, "reason": "Outfit is a single baked atlas mesh; no exposed skin atlas for paint layers.", "options": [ { "item": "none", "label": "None", "kind": "none", "default": true } ] }
+      ]
+    },
+    {
+      "id": "wizard",
+      "name": "Wizard",
+      "description": "Elder wizard: blue robe, pointed hat, beard, orb sceptre.",
+      "categories": [
+        { "id": "body", "label": "Body & outfit", "options": [ { "item": "", "label": "Wizard", "asset": "wizard", "kind": "model", "default": true } ] },
+        { "id": "weapons", "label": "Weapons", "options": [ { "item": "unarmed", "label": "Unarmed", "kind": "none", "default": true }, { "item": "longsword_round_shield", "label": "Longsword + round shield", "asset": "longsword", "kind": "weapon" } ] },
+        { "id": "tattoos", "label": "War paint & tattoos", "available": false, "reason": "Outfit is a single baked atlas mesh; no exposed skin atlas for paint layers.", "options": [ { "item": "none", "label": "None", "kind": "none", "default": true } ] }
+      ]
+    },
+    {
+      "id": "monk",
+      "name": "Monk",
+      "description": "Hooded monk: brown robe with rope belt, leather shoes.",
+      "categories": [
+        { "id": "body", "label": "Body & outfit", "options": [ { "item": "", "label": "Monk", "asset": "monk", "kind": "model", "default": true } ] },
+        { "id": "weapons", "label": "Weapons", "options": [ { "item": "unarmed", "label": "Unarmed", "kind": "none", "default": true }, { "item": "longsword_round_shield", "label": "Longsword + round shield", "asset": "longsword", "kind": "weapon" } ] },
+        { "id": "tattoos", "label": "War paint & tattoos", "available": false, "reason": "Outfit is a single baked atlas mesh; no exposed skin atlas for paint layers.", "options": [ { "item": "none", "label": "None", "kind": "none", "default": true } ] }
+      ]
+    },
+    {
+      "id": "noblewoman",
+      "name": "Noblewoman",
+      "description": "Red gown, braided bun.",
+      "categories": [
+        { "id": "body", "label": "Body & outfit", "options": [ { "item": "", "label": "Noblewoman", "asset": "noblewoman", "kind": "model", "default": true } ] },
+        { "id": "weapons", "label": "Weapons", "options": [ { "item": "unarmed", "label": "Unarmed", "kind": "none", "default": true }, { "item": "longsword_round_shield", "label": "Longsword + round shield", "asset": "longsword", "kind": "weapon" } ] },
+        { "id": "tattoos", "label": "War paint & tattoos", "available": false, "reason": "Outfit is a single baked atlas mesh; no exposed skin atlas for paint layers.", "options": [ { "item": "none", "label": "None", "kind": "none", "default": true } ] }
+      ]
+    },
+    {
+      "id": "peasant_woman",
+      "name": "Peasant Woman",
+      "description": "Patterned blouse, long skirt, braided hair.",
+      "categories": [
+        { "id": "body", "label": "Body & outfit", "options": [ { "item": "", "label": "Peasant woman", "asset": "peasant_woman", "kind": "model", "default": true } ] },
+        { "id": "weapons", "label": "Weapons", "options": [ { "item": "unarmed", "label": "Unarmed", "kind": "none", "default": true }, { "item": "longsword_round_shield", "label": "Longsword + round shield", "asset": "longsword", "kind": "weapon" } ] },
+        { "id": "tattoos", "label": "War paint & tattoos", "available": false, "reason": "Outfit is a single baked atlas mesh; no exposed skin atlas for paint layers.", "options": [ { "item": "none", "label": "None", "kind": "none", "default": true } ] }
+      ]
+    },
+    {
+      "id": "townsman_blacksmith",
+      "name": "Townsman Blacksmith",
+      "description": "Flat cap, tunic and sash, hammer.",
+      "categories": [
+        { "id": "body", "label": "Body & outfit", "options": [ { "item": "", "label": "Townsman blacksmith", "asset": "townsman_blacksmith", "kind": "model", "default": true } ] },
+        { "id": "weapons", "label": "Weapons", "options": [ { "item": "unarmed", "label": "Unarmed", "kind": "none", "default": true }, { "item": "longsword_round_shield", "label": "Longsword + round shield", "asset": "longsword", "kind": "weapon" } ] },
+        { "id": "tattoos", "label": "War paint & tattoos", "available": false, "reason": "Outfit is a single baked atlas mesh; no exposed skin atlas for paint layers.", "options": [ { "item": "none", "label": "None", "kind": "none", "default": true } ] }
+      ]
+    }
+  ]
+}

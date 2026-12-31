@@ -1,0 +1,30 @@
+{
+  "name": "phase2_gate_load_break",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 22,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 1
+  },
+  "eye": "3.5,1.5,8.5",
+  "look": "2.95,0.5,5.3",
+  "scriptHotkeys": "k@5",
+  "extraArgs": ["--scene-file", "build/tests/gate_barrel.scene.json"],
+  "screenshot": "build/tests/phase2_gate_load_break.png",
+  "expect": [
+    "loaded manifest build/tests/gate_barrel.scene.json",
+    "wine_barrel_01) -> 8 fracture shards"
+  ],
+  "reject": [
+    "static merge failed"
+  ],
+  "timeoutSeconds": 180
+}

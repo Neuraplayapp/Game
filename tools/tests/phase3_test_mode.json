@@ -1,0 +1,33 @@
+{
+  "name": "phase3_test_mode",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 66,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@4,F9@8,modetest@12,F9@16,modebuild@20,testcheck@30,modetest@34,s@38,F9@42,testkeepdamage@46,modebuild@50,testcheck@60",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_test_mode.png",
+  "expect": [
+    "[command] run mode_test (Test mode) source=script",
+    "[test] scene snapshot saved build/test_mode_snapshot.scene.json bodies=",
+    "[test] restore scene copy from build/test_mode_snapshot.scene.json expected_bodies=",
+    "keep=0 snapshot=0 -> PASS",
+    "[command] run test_keep_damage (Keep test damage) source=script",
+    "[test] keep damage on",
+    "[test] keep damage: scene retained bodies=",
+    "keep=1 snapshot=0 -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 240
+}

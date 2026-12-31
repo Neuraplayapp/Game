@@ -1,0 +1,47 @@
+{
+  "name": "hc_perf_4k_native",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 160,
+  "width": 3840,
+  "height": 2160,
+  "maxTexSize": 2048,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,shot build/tests/hc4k_native.png@110",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "[scale] spatial upscale",
+    "[capture] wrote build/tests/hc4k_native.png",
+    "[meshlet] GPU profile over 160 frames"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "numeric": [
+    {
+      "label": "gpu_p50_ms",
+      "regex": "GPU profile over [0-9]+ frames: total [0-9.]+ ms/frame p50 ([0-9.]+)",
+      "max": 16.6
+    },
+    {
+      "label": "gpu_p95_ms",
+      "regex": "GPU profile over [0-9]+ frames: total [0-9.]+ ms/frame p50 [0-9.]+ p95 ([0-9.]+)",
+      "max": 16.6
+    }
+  ],
+  "timeoutSeconds": 300
+}

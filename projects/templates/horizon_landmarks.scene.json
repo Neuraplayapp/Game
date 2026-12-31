@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "terrainSeed": 1337,
+  "chunkGridSize": [6, 3, 6],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "valley_ridge",
+  "csgOps": [],
+  "instances": [
+    {
+      "id": "8124",
+      "assetId": 8124,
+      "transform": [
+        0.15, 0.0, 0.0, 0.0,
+        0.0, 0.15, 0.0, 0.0,
+        0.0, 0.0, 0.15, 0.0,
+        1550.2, 160.13, 895.0, 1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}
+    },
+    {
+      "id": "8125",
+      "assetId": 8125,
+      "transform": [
+        5.0, 0.0, 0.0, 0.0,
+        0.0, 5.0, 0.0, 0.0,
+        0.0, 0.0, 5.0, 0.0,
+        -895.0, 105.0, 1550.2, 1.0
+      ],
+      "anchored": true,
+      "materialOverrideId": -1,
+      "physicsState": {"linearVelocity": [0, 0, 0], "angularVelocity": [0, 0, 0], "sleeping": true, "awake": false}
+    }
+  ],
+  "customAssets": [
+    {
+      "assetId": 8124,
+      "sourcePath": "assets_src/imported_scans/eastnor_castle/scene.gltf",
+      "metaPath": "assets_src/imported_scans/eastnor_castle/eastnor_castle.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8125,
+      "sourcePath": "assets_src/imported_scans/mar_saba_monastery/scene.gltf",
+      "metaPath": "assets_src/imported_scans/mar_saba_monastery/mar_saba_monastery.meta.json",
+      "unitScale": 1.0
+    }
+  ],
+  "customTextures": [],
+  "materialOverrides": [],
+  "playerPose": {
+    "present": false,
+    "position": [0.0, 30.0, 0.0],
+    "yaw": 0.0,
+    "pitch": 0.0,
+    "mode": "fly"
+  }
+}

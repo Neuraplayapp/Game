@@ -1,0 +1,257 @@
+{
+ "version": 2,
+ "terrainSeed": 1337,
+ "chunkGridSize": [
+  6,
+  3,
+  6
+ ],
+ "chunkSize": 32,
+ "voxelSize": 0.5,
+ "terrainPreset": "flat",
+ "csgOps": [],
+ "instances": [
+  {
+   "id": "4501",
+   "assetId": 3003,
+   "transform": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0.0,
+    1.5,
+    0.0,
+    1
+   ],
+   "anchored": true,
+   "materialOverrideId": -1,
+   "physicsState": {
+    "linearVelocity": [
+     0,
+     0,
+     0
+    ],
+    "angularVelocity": [
+     0,
+     0,
+     0
+    ],
+    "sleeping": true,
+    "awake": false
+   }
+  },
+  {
+   "id": "4502",
+   "assetId": 3013,
+   "transform": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0.0,
+    1.1,
+    0.0,
+    1
+   ],
+   "anchored": true,
+   "materialOverrideId": -1,
+   "physicsState": {
+    "linearVelocity": [
+     0,
+     0,
+     0
+    ],
+    "angularVelocity": [
+     0,
+     0,
+     0
+    ],
+    "sleeping": true,
+    "awake": false
+   }
+  },
+  {
+   "id": "4503",
+   "assetId": 3004,
+   "transform": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2.0,
+    1.5,
+    0.0,
+    1
+   ],
+   "anchored": true,
+   "materialOverrideId": -1,
+   "physicsState": {
+    "linearVelocity": [
+     0,
+     0,
+     0
+    ],
+    "angularVelocity": [
+     0,
+     0,
+     0
+    ],
+    "sleeping": true,
+    "awake": false
+   }
+  },
+  {
+   "id": "4504",
+   "assetId": 3015,
+   "transform": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2.0,
+    1.48,
+    0.08,
+    1
+   ],
+   "anchored": true,
+   "materialOverrideId": -1,
+   "physicsState": {
+    "linearVelocity": [
+     0,
+     0,
+     0
+    ],
+    "angularVelocity": [
+     0,
+     0,
+     0
+    ],
+    "sleeping": true,
+    "awake": false
+   }
+  },
+  {
+   "id": "4505",
+   "assetId": 3009,
+   "transform": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0.0,
+    3.6,
+    0.0,
+    1
+   ],
+   "anchored": true,
+   "materialOverrideId": -1,
+   "physicsState": {
+    "linearVelocity": [
+     0,
+     0,
+     0
+    ],
+    "angularVelocity": [
+     0,
+     0,
+     0
+    ],
+    "sleeping": true,
+    "awake": false
+   }
+  },
+  {
+   "id": "4506",
+   "assetId": 3009,
+   "transform": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2.0,
+    3.6,
+    0.0,
+    1
+   ],
+   "anchored": true,
+   "materialOverrideId": -1,
+   "physicsState": {
+    "linearVelocity": [
+     0,
+     0,
+     0
+    ],
+    "angularVelocity": [
+     0,
+     0,
+     0
+    ],
+    "sleeping": true,
+    "awake": false
+   }
+  }
+ ],
+ "customAssets": [],
+ "customTextures": [],
+ "materialOverrides": [],
+ "playerPose": {
+  "present": false,
+  "position": [
+   -3.2,
+   2.3,
+   4.0
+  ],
+  "yaw": 2.6,
+  "pitch": -0.05,
+  "mode": "fly"
+ }
+}

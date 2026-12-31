@@ -1,0 +1,41 @@
+{
+  "name": "phase4_rr_fallback_eval",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "quality"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "env": {
+    "VK_TRIANGLE_RR_FAULT_EVAL": "1"
+  },
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--dlss-rr", "on",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6"
+  ],
+  "screenshot": "build/tests/phase4_rr_fallback_eval.png",
+  "expect": [
+    "[dlss] fault injection: forcing Ray Reconstruction evaluate failure",
+    "Ray Reconstruction evaluate failed; falling back to NRD + DLSS Super Resolution",
+    "[dlss] exit: evaluate ok=",
+    "[meshlet] GPU profile over 24 frames",
+    "wrote screenshot: build/tests/phase4_rr_fallback_eval.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID",
+    "Ray Reconstruction active, NRD and TAA bypassed"
+  ],
+  "timeoutSeconds": 300
+}

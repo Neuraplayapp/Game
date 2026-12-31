@@ -1,0 +1,26 @@
+{
+  "name": "phase2_pickaxe_one_click_one_hit",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 22,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 3
+  },
+  "eye": "0,1.5,5",
+  "look": "-1.3,0.5,1.9",
+  "scriptHotkeys": "k@5",
+  "expect": [
+    "[pickaxe] hit body",
+    "health 2/3"
+  ],
+  "reject": ["[pickaxe] broke body", "FAIL", "VUID", "failed to load"],
+  "timeoutSeconds": 180
+}

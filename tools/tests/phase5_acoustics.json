@@ -1,0 +1,23 @@
+{
+  "name": "phase5_acoustics",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 10,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--acoustics-test", "1"],
+  "screenshot": "build/tests/phase5_acoustics.png",
+  "expect": [
+    "[acoustics-pure] thick=0.040 same=0.767 hole=0.425 reverb=0.90->0.22 roof=1 ratio=10.6 materials=1 external=1 -> PASS",
+    "[acoustics-test] pure=1 thin=0.175 thick=0.040 hole=0.425 ratio=10.6 reverb=0.90->0.22 roof=1 -> PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 180
+}

@@ -1,0 +1,35 @@
+{
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 64,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 360,
+  "name": "phase6_character_dwarf",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "dwarf",
+    "timeOfDay": 10.0
+  },
+  "eye": "-1.1,1.1,6.3",
+  "look": "-2.7,0.85,4.4",
+  "screenshot": "build/tests/phase6_character_dwarf.png",
+  "expect": [
+    "[rig] model dwarf: joints=71 clips=0 procedural=1",
+    "[npc] rigged character 'dwarf' pre-spawned",
+    "[player] rigged avatar 'dwarf' spawned",
+    "wrote screenshot: build/tests/phase6_character_dwarf.png"
+  ]
+}

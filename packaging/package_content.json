@@ -1,0 +1,58 @@
+{
+  "format": "vk_triangle_package_content",
+  "version": 1,
+  "textureSets": [
+    "terrain_ground",
+    "mossy_cliff",
+    "forrest_ground_01",
+    "aerial_grass_rock",
+    "brown_mud_03",
+    "rock_wall_06",
+    "cobblestone_floor_04",
+    "stone_pathway",
+    "ashlar_stone",
+    "aged_oak",
+    "slate_roof",
+    "cobblestone"
+  ],
+  "textureMaps": ["albedo", "normal", "roughness", "ao", "height", "swatch"],
+  "modelDirs": [
+    "boulder_01",
+    "fern_02",
+    "folding_wooden_stool",
+    "Lantern_01",
+    "treasure_chest",
+    "wine_barrel_01"
+  ],
+  "packDirs": [
+    "zz_bananas",
+    "zz_bark_debris_01",
+    "zz_brass_candleholders",
+    "zz_brass_goblets",
+    "zz_dandelion_01",
+    "zz_grass_bermuda_01",
+    "zz_grass_medium_01",
+    "zz_rock_moss_set_01",
+    "zz_rock_moss_set_02",
+    "zz_wooden_bowl_01"
+  ],
+  "sceneFiles": [
+    "projects/templates/empty_flat.scene.json",
+    "projects/templates/keep_courtyard.scene.json",
+    "projects/templates/village_ruins.scene.json"
+  ],
+  "textureProvenance": {
+    "aerial_grass_rock": {"source": "https://polyhaven.com/a/aerial_grass_rock", "licence": "CC0-1.0", "orderNumber": "N/A (CC0 public domain)"},
+    "brown_mud_03": {"source": "https://polyhaven.com/a/brown_mud_03", "licence": "CC0-1.0", "orderNumber": "N/A (CC0 public domain)"},
+    "cobblestone_floor_04": {"source": "https://polyhaven.com/a/cobblestone_floor_04", "licence": "CC0-1.0", "orderNumber": "N/A (CC0 public domain)"},
+    "forrest_ground_01": {"source": "https://polyhaven.com/a/forrest_ground_01", "licence": "CC0-1.0", "orderNumber": "N/A (CC0 public domain)"},
+    "rock_wall_06": {"source": "https://polyhaven.com/a/rock_wall_06", "licence": "CC0-1.0", "orderNumber": "N/A (CC0 public domain)"},
+    "stone_pathway": {"source": "https://polyhaven.com/a/stone_pathway", "licence": "CC0-1.0", "orderNumber": "N/A (CC0 public domain)"}
+  },
+  "sky": {
+    "source": "assets/sky.hdr",
+    "licence": "CC0-1.0",
+    "orderNumber": "N/A (CC0 public domain)",
+    "origin": "project CC0 HDRI sky asset"
+  }
+}

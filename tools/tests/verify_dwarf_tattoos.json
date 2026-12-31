@@ -1,0 +1,39 @@
+{
+  "name": "verify_dwarf_tattoos",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 184,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 2048,
+  "optics": {
+    "launcherEnabled": true,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "worldgenAutoPopulate": false,
+    "timeOfDay": 13.5
+  },
+  "extraArgs": [
+    "--launcher",
+    "on"
+  ],
+  "scriptHotkeys": "menupage character@8,charcreate dwarf@10,charcat tattoos@16,charcam 285 1.0 1.25@24,shot build/tests/verify_dwarf_tattoos_on.png@46,charoption none_tattoo@54,charstatus@58,shot build/tests/verify_dwarf_tattoos_off.png@76,charoption dwarf_tattoos@84,charstatus@88,shot build/tests/verify_dwarf_tattoos_again.png@108,charoption dwarf_warpaint@114,charstatus@118,charcam 180 0.78 1.46@122,shot build/tests/verify_dwarf_tattoos_warpaint.png@144,charstatus@148,charoption dwarf_tattoos@152,charcam 285 1.0 1.25@156,charstatus@164",
+  "screenshot": "build/tests/verify_dwarf_tattoos.png",
+  "expect": [
+    "[charcreate] character -> Dwarf (dwarf) model=dwarf",
+    "[charcreate] category -> tattoos",
+    "[charcreate] body tattoos -> on",
+    "[charcreate] paint -> none",
+    "[charcreate] body tattoos -> off",
+    "[charcreate] paint -> dwarf_tattoos (Body tattoos (arms & back))",
+    "[charcreate] paint -> dwarf_warpaint (Red war paint (eyes band))",
+    "wrote screenshot: build/tests/verify_dwarf_tattoos.png"
+  ],
+  "expectRegex": [
+    "\\[charcreate\\] status .*parts_on=dwarf_hair\\+dwarf_pants parts_total=9 armor=2/8"
+  ],
+  "timeoutSeconds": 480
+}

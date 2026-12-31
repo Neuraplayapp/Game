@@ -1,0 +1,34 @@
+{
+  "name": "phase2_beam_fracture",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 90,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 1
+  },
+  "eye": "2,1.0,5.5",
+  "look": "2,0.2,3",
+  "scriptHotkeys": "k@5",
+  "extraArgs": [
+    "--scene-file",
+    "tools/tests/beam_scene.json"
+  ],
+  "screenshot": "build/tests/phase2_beam_fracture.png",
+  "expect": [
+    "timber_beam -> 12 chunks",
+    "profile=timber_beam",
+    "[pickaxe] broke body"
+  ],
+  "reject": [
+    "failed:"
+  ],
+  "timeoutSeconds": 180
+}

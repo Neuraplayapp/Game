@@ -1,0 +1,36 @@
+{
+  "name": "hc_probe_nolog2",
+  "engine": "build/windows-x64-release-e12/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 960,
+  "height": 540,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "eye": "0,14,12",
+  "look": "0,17.5,-18",
+  "scriptHotkeys": "flyto 0 14 12 0 14@6,shot build/tests/hc28_nolog2.png@20",
+  "extraArgs": [
+    "--scene-file",
+    "build/tests/hc_nolog2.scene.json",
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[capture] wrote build/tests/hc28_nolog2.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 180
+}

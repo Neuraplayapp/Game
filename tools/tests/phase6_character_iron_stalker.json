@@ -1,0 +1,35 @@
+{
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 64,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 360,
+  "name": "phase6_character_iron_stalker",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "iron_stalker",
+    "timeOfDay": 10.0
+  },
+  "eye": "-0.2,1.9,8.2",
+  "look": "-3.0,1.2,4.0",
+  "screenshot": "build/tests/phase6_character_iron_stalker.png",
+  "expect": [
+    "[rig] model iron_stalker: joints=298 clips=9 procedural=0",
+    "[npc] rigged character 'iron_stalker' pre-spawned",
+    "[player] rigged avatar 'iron_stalker' spawned",
+    "wrote screenshot: build/tests/phase6_character_iron_stalker.png"
+  ]
+}

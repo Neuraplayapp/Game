@@ -1,0 +1,45 @@
+{
+  "name": "phase3_light_meter",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 48,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "rainIntensity": 0.0,
+    "windSpeed": 0.0,
+    "timeOfDay": 10.0
+  },
+  "eye": "1.5,3.2,7.0",
+  "look": "1.5,1.8,0.0",
+  "scriptHotkeys": "lmetercheck 0 0 0@20,lmetercheck 0 1 0@24,lmetercheck 30 0 0@28,lmeterroom 0 0 0 1.5@34",
+  "extraArgs": ["--scene-file", "tools/tests/phase3_light_meter.scene.json"],
+  "screenshot": "build/tests/phase3_light_meter.png",
+  "expect": [
+    "[light-meter] probe=(0.00 0.00 0.00) normal=up lamps=2 uncalibrated=0 lux=",
+    "[light-meter] probe=(0.00 1.00 0.00) normal=up lamps=2 uncalibrated=0 lux=",
+    "[light-meter] probe=(30.00 0.00 0.00) normal=up lamps=2 uncalibrated=0 lux=",
+    "[light-meter] room center=(0.00 0.00 0.00) half=1.50 grid=3 probes=9 lit=9",
+    "clauses=lit=1 range=1 uniform=1 calibrated=1 -> PASS",
+    "wrote screenshot: build/tests/phase3_light_meter.png"
+  ],
+  "numeric": [
+    {"label": "probe0_lux", "regex": "probe=\\(0\\.00 0\\.00 0\\.00\\) normal=up lamps=2 uncalibrated=0 lux=([0-9.]+)", "min": 5.75, "max": 5.9},
+    {"label": "probe0_ev100", "regex": "probe=\\(0\\.00 0\\.00 0\\.00\\) normal=up lamps=2 uncalibrated=0 lux=[0-9.]+ ev100=(-?[0-9.]+)", "min": 1.15, "max": 1.3},
+    {"label": "probe1m_lux", "regex": "probe=\\(0\\.00 1\\.00 0\\.00\\) normal=up lamps=2 uncalibrated=0 lux=([0-9.]+)", "min": 20.3, "max": 20.8},
+    {"label": "probe1m_ev100", "regex": "probe=\\(0\\.00 1\\.00 0\\.00\\) normal=up lamps=2 uncalibrated=0 lux=[0-9.]+ ev100=(-?[0-9.]+)", "min": 2.95, "max": 3.12},
+    {"label": "probe_far_lux", "regex": "probe=\\(30\\.00 0\\.00 0\\.00\\) normal=up lamps=2 uncalibrated=0 lux=([0-9.]+)", "min": 0.003, "max": 0.0045},
+    {"label": "room_center_lux", "regex": "room center=\\(0\\.00 0\\.00 0\\.00\\) half=1\\.50 .* center_lux=([0-9.]+)", "min": 5.75, "max": 5.9},
+    {"label": "room_avg_lux", "regex": "room center=\\(0\\.00 0\\.00 0\\.00\\) half=1\\.50 .* avg_lux=([0-9.]+)", "min": 3.2, "max": 3.6},
+    {"label": "room_min_lux", "regex": "room center=\\(0\\.00 0\\.00 0\\.00\\) half=1\\.50 .* min_lux=([0-9.]+)", "min": 1.8, "max": 2.0},
+    {"label": "room_uniformity", "regex": "room center=\\(0\\.00 0\\.00 0\\.00\\) half=1\\.50 .* uniformity=([0-9.]+)", "min": 0.3, "max": 0.36}
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-", "Validation Error"],
+  "timeoutSeconds": 300
+}

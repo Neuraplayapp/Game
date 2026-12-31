@@ -1,0 +1,36 @@
+{
+  "name": "phase4_courtyard_closed",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "-30,14,14",
+  "look": "-6,2,-2",
+  "scriptHotkeys": "firecannon@4",
+  "extraArgs": ["--scene-file", "tools/tests/phase4_courtyard_closed.scene.json"],
+  "screenshot": "build/tests/phase4_courtyard_closed.png",
+  "expect": [
+    "[model] Phase 4 building kit: 11 of 42 assets loaded",
+    "instances=17",
+    "[cannon] fire from",
+    "[projectile] hit body",
+    "modular_fort_01_wall_thin_straight_02 -> 56 chunks",
+    "[warm] first break kit cpu",
+    "budget 25 ms) -> PASS",
+    "[cannon] fire from (-8.70 0.74 -3.00) dir (-1.00 0.00 -0.00) hits=1 broken=1 stopped=0"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

@@ -1,0 +1,35 @@
+{
+  "name": "inspect_library",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 60,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0,
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene gothic_library@4,flyto -30 16 28 47 -12@10,shot build/tests/inspect_library_1_iso.png@16,flyto 0 26 30 0 -28@22,shot build/tests/inspect_library_2_front.png@30,flyto 24 12 -26 133 -10@36,shot build/tests/inspect_library_3_north.png@44,flyto 0 8 0 0 0@48,shot build/tests/inspect_library_4_centre.png@54",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[camera] flyto (-30.00 16.00 28.00) yaw=47.0 pitch=-12.0",
+    "[capture] wrote build/tests/inspect_library_1_iso.png",
+    "[capture] wrote build/tests/inspect_library_2_front.png",
+    "[capture] wrote build/tests/inspect_library_3_north.png",
+    "[capture] wrote build/tests/inspect_library_4_centre.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 360
+}

@@ -1,0 +1,7 @@
+# Project lint policy for the asset/validation scripts under tools/.
+# Those scripts are run directly (often inside Blender's bundled Python), so
+# only correctness checks (pyflakes F + syntax errors E9) are enforced here.
+target-version = "py310"
+
+[lint]
+select = ["F", "E9"]

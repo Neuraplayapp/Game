@@ -1,0 +1,22 @@
+{
+  "name": "phase6_pier_shore",
+  "scene": "sandbox",
+  "frames": 180,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": "dlssPreset=off,launcherEnabled=false,showViewmodel=false",
+  "screenshot": "build/tests/phase6_pier_shore.png",
+  "extraArgs": [
+    "--scene-file", "projects/templates/pier_shore.scene.json",
+    "--eye", "14,4.5,22",
+    "--look", "0,0.5,-8"
+  ],
+  "expect": [
+    "[scene] loaded manifest projects/templates/pier_shore.scene.json: ops=1 instances=1",
+    "[asset] model zzzz_modular_wooden_pier: assetId=4904 tris=84780",
+    "[scene] applied saved environment sky=assets/sky.hdr",
+    "[vk_triangle] rendered 180 frame(s), exiting"
+  ],
+  "reject": ["VUID", "failed to load", "missing; skipping", "tamper check failed"]
+}

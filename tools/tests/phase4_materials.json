@@ -1,0 +1,41 @@
+{
+  "name": "phase4_materials",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "-2,9,22",
+  "look": "-2,2,0",
+  "scriptHotkeys": "materialcheck@4",
+  "extraArgs": ["--scene-file", "tools/tests/phase4_materials.scene.json"],
+  "screenshot": "build/tests/phase4_materials.png",
+  "expect": [
+    "[model] Phase 4 building kit: 2 of 42 assets loaded",
+    "instances=10",
+    "[materials] modular_fort_01_wall_thick_straight_01 classify=ashlar_block expected=ashlar_block profile=ashlar_block chips=6 broken=1 -> PASS",
+    "[materials] brick_wall classify=brick expected=brick profile=brick chips=8 broken=1 -> PASS",
+    "[materials] cobble_slab classify=cobble_paving expected=cobble_paving profile=cobble_paving chips=5 broken=1 -> PASS",
+    "[materials] timber_beam classify=timber_beam expected=timber_beam profile=timber_beam chips=4 broken=1 -> PASS",
+    "[materials] wooden_door classify=plank_door expected=plank_door profile=plank_door chips=4 broken=1 -> PASS",
+    "[materials] plaster_wall classify=plaster_infill expected=plaster_infill profile=plaster_infill chips=5 broken=1 -> PASS",
+    "[materials] thatch_roof classify=thatch expected=thatch profile=thatch chips=4 broken=1 -> PASS",
+    "[materials] roof_slope classify=slate_tile expected=slate_tile profile=slate_tile chips=4 broken=1 -> PASS",
+    "[materials] large_iron_gate_left_door classify=iron expected=iron profile=iron chips=2 broken=1 -> PASS",
+    "[materials] glass_pane classify=glass expected=glass profile=glass chips=6 broken=1 -> PASS",
+    "[materials] ten profiles validated=10/10 broken=10/10 -> PASS"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

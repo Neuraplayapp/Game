@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "terrainSeed": 771,
+  "chunkGridSize": [4, 2, 4],
+  "chunkSize": 32,
+  "voxelSize": 0.5,
+  "terrainPreset": "flat",
+  "csgOps": [],
+  "customAssets": [
+    {
+      "assetId": 8401,
+      "sourcePath": "assets_src/packs/zzzz_castle_keep/castle_keep.glb",
+      "metaPath": "assets_src/packs/zzzz_castle_keep/zzzz_castle_keep.meta.json",
+      "unitScale": 1.0
+    },
+    {
+      "assetId": 8420,
+      "sourcePath": "assets_src/packs/zzzz_mh_door_l/mh_door_l.glb",
+      "metaPath": "assets_src/packs/zzzz_mh_door_l/zzzz_mh_door_l.meta.json",
+      "unitScale": 1.0
+    }
+  ],
+  "instances": [
+    {
+      "id": "9001",
+      "assetId": 8401,
+      "transform": [0.48, 0, 0, 0, 0, 0.48, 0, 0, 0, 0, 0.48, 0, 0, 23.0026, -80.5, 1],
+      "anchored": true,
+      "materialOverrideId": -1
+    },
+    {
+      "id": "9002",
+      "assetId": 8420,
+      "transform": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 22.695, -68.27, 1],
+      "anchored": true,
+      "materialOverrideId": -1
+    }
+  ]
+}

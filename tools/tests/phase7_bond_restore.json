@@ -1,0 +1,43 @@
+{
+  "name": "phase7_bond_restore",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 140,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "pickaxe",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "pickaxeHitsToBreak": 4,
+    "quickSavePath": "build/tests/phase7_bond_restore.scene.json"
+  },
+  "eye": "-13,3.2,4.5",
+  "look": "-4,2.0,0.0",
+  "scriptHotkeys": "k@8,k@14,k@20,k@26,k@32,f6@42,f7@56,k@74,k@80,destructiontest@96,ball@110",
+  "extraArgs": ["--scene-file", "projects/templates/gothic_cathedral.scene.json"],
+  "screenshot": "build/tests/phase7_bond_restore.png",
+  "expect": [
+    "[destruction] bond graphs:",
+    "[pickaxe] hit body",
+    "structured radius=",
+    "[impact] applyImpactDamage entity=",
+    "[hotkey] F6 saved manifest",
+    "[hotkey] F7 loading manifest",
+    "[destruction] restored bond state graphs=",
+    "[destruction-pure]",
+    "-> PASS",
+    "[destruction-test]",
+    "impulseMax=",
+    "radialMax=0.000 -> PASS",
+    "[ball] spawned",
+    "ccd=1",
+    "[ball] impact body=",
+    "-> applyImpactDamage"
+  ],
+  "reject": ["failed:", "VUID", "Validation Error", "-> FAIL"],
+  "timeoutSeconds": 240
+}

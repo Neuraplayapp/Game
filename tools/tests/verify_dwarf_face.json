@@ -1,0 +1,34 @@
+{
+  "name": "verify_dwarf_face",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 64,
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 360,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "dwarf",
+    "timeOfDay": 10.0
+  },
+  "eye": "-2.25,1.28,2.35",
+  "look": "-2.6,1.1,4.4",
+  "screenshot": "build/tests/verify_dwarf_face.png",
+  "expect": [
+    "[rig] model dwarf: joints=71",
+    "[player] rigged avatar 'dwarf' spawned",
+    "wrote screenshot: build/tests/verify_dwarf_face.png"
+  ]
+}

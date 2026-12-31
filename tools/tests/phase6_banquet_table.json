@@ -1,0 +1,23 @@
+{
+  "name": "phase6_banquet_table",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": "dlssPreset=off,launcherEnabled=false,showViewmodel=false",
+  "screenshot": "build/tests/phase6_banquet_table.png",
+  "extraArgs": [
+    "--scene-file", "projects/templates/banquet_table.scene.json",
+    "--eye", "-3.55,1.35,-0.41",
+    "--look", "-4.7,1.0,-2.0"
+  ],
+  "expect": [
+    "[scene] loaded manifest projects/templates/banquet_table.scene.json: ops=0 instances=60",
+    "[asset] model wine_barrel_01: assetId=8115 tris=10820",
+    "[asset] model zz_brass_candleholders: assetId=8101 tris=41936",
+    "[asset] model zzz_banquet_wjojcfp: assetId=8108 tris=5050",
+    "[vk_triangle] rendered 30 frame(s), exiting"
+  ],
+  "reject": ["VUID", "failed to load", "missing; skipping", "tamper check failed"]
+}

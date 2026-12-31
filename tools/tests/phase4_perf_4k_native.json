@@ -1,0 +1,31 @@
+{
+  "name": "phase4_perf_4k_native",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 180,
+  "width": 3840,
+  "height": 2160,
+  "maxTexSize": 1024,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json"
+  ],
+  "screenshot": "build/tests/phase4_perf_4k_native.png",
+  "expect": [
+    "[meshlet] GPU profile over 180 frames",
+    "wrote screenshot: build/tests/phase4_perf_4k_native.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 400
+}

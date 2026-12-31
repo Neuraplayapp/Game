@@ -1,0 +1,35 @@
+{
+  "name": "fps_fidelity_audit_debug",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 4,
+  "width": 320,
+  "height": 180,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "env": {
+    "VK_TRIANGLE_VALIDATION": "1"
+  },
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--quality", "high",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6"
+  ],
+  "screenshot": "build/tests/fps_fidelity_audit_debug.png",
+  "expect": [
+    "[vk_triangle] validation layers: ON",
+    "wrote screenshot: build/tests/fps_fidelity_audit_debug.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 600
+}

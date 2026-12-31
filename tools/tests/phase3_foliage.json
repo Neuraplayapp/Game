@@ -1,0 +1,49 @@
+{
+  "name": "phase3_foliage",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 106,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "rainIntensity": 0.0,
+    "windSpeed": 0.0,
+    "timeOfDay": 10.0
+  },
+  "eye": "18,16,-18",
+  "look": "18,1,8",
+  "scriptHotkeys": "fpalette forest_edge@4,fbrush paint@5,fradius 5@6,fpaint 4 4 5@8,fpaint 12 4 5@14,fpaint 20 4 5@20,fpaint 28 4 5@26,fcount 16 4 7.00@32,froad 0 4 32 4 2.5@36,fcount 16 4 3.00@42,fbrush single@46,fpaint 16 10 1@50,fcheck@54,froadmove 0 0 16 32 16 2.5@58,fcount 16 4 2.50@64,fcount 16 16 3.00@70,fcheck@74,fpalette rock_scatter@78,fbrush paint@79,fradius 6@80,fpaint 40 4 6@83,fcount 40 4 4.00@89,fcheck@98",
+  "extraArgs": ["--scene-file", "tools/tests/phase3_foliage.scene.json"],
+  "screenshot": "build/tests/phase3_foliage.png",
+  "expect": [
+    "[foliage] palette -> forest_edge",
+    "[foliage] brush mode -> paint",
+    "[foliage] stroke #1 mode=paint palette=forest_edge at (4.00 4.00) r=5.0 cells=",
+    "[foliage] Foliage stroke -> ",
+    "[foliage] road added a=(0.00 4.00) b=(32.00 4.00) halfWidth=2.50 cells=",
+    "[foliage] brush mode -> single",
+    "[foliage] road 0 moved a=(0.00 16.00) b=(32.00 16.00) halfWidth=2.50 cells=",
+    "[foliage] palette -> rock_scatter",
+    "[foliage] check cells=",
+    "-> PASS",
+    "wrote screenshot: build/tests/phase3_foliage.png"
+  ],
+  "numeric": [
+    {"label": "plants_before_road", "regex": "count at \\(16\\.00 4\\.00\\) r=7\\.00 plants=(\\d+)", "min": 10},
+    {"label": "plants_on_road", "regex": "count at \\(16\\.00 4\\.00\\) r=3\\.00 plants=(\\d+)", "max": 0},
+    {"label": "locks_present", "regex": "\\[foliage\\] check cells=\\d+ roads=\\d+ locks=(\\d+)", "min": 1},
+    {"label": "road_move_cells", "regex": "\\[foliage\\] road 0 moved a=\\(0\\.00 16\\.00\\) b=\\(32\\.00 16\\.00\\) halfWidth=2\\.50 cells=(\\d+)", "min": 1},
+    {"label": "regrown_at_old_road", "regex": "count at \\(16\\.00 4\\.00\\) r=2\\.50 plants=(\\d+)", "min": 1},
+    {"label": "cleared_on_moved_road", "regex": "count at \\(16\\.00 16\\.00\\) r=3\\.00 plants=(\\d+)", "max": 0},
+    {"label": "rocks_placed", "regex": "count at \\(40\\.00 4\\.00\\) r=4\\.00 plants=\\d+ locked=\\d+ rocks=(\\d+)", "min": 1},
+    {"label": "regrow_passes", "regex": "deterministic=1 regrows=(\\d+) -> PASS", "min": 1}
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-", "Validation Error"],
+  "timeoutSeconds": 600
+}

@@ -1,0 +1,33 @@
+{
+  "name": "phase4_inn_collapse",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 120,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "3,11,24",
+  "look": "11,3,5",
+  "scriptHotkeys": "cutposts@6",
+  "extraArgs": ["--scene-file", "tools/tests/phase4_inn_collapse.scene.json"],
+  "screenshot": "build/tests/phase4_inn_collapse.png",
+  "expect": [
+    "[model] Phase 4 building kit: 12 of 42 assets loaded",
+    "instances=24",
+    "[cutposts] cut 4 ground-floor post(s)",
+    "[collapse] BFS connectivity",
+    "failed under load"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

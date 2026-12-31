@@ -1,0 +1,38 @@
+{
+  "name": "phase4_reflection_breach",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "30.5,1.2,36.0",
+  "look": "30.5,0.9,27.5",
+  "scriptHotkeys": "firecannon@6",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflection_breach.scene.json",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6",
+    "--debug", "reflections"
+  ],
+  "screenshot": "build/tests/phase4_reflection_breach.png",
+  "expect": [
+    "instances=19",
+    "[cannon] fire from",
+    "stone_wall ->",
+    "fracture chunks",
+    "wrote screenshot: build/tests/phase4_reflection_breach.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

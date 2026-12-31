@@ -1,0 +1,32 @@
+{
+  "name": "phase1_unified_undo",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 52,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "walk",
+    "cameraMode": "third",
+    "toolMode": "terrain",
+    "terrainTool": "carve",
+    "showViewmodel": true,
+    "dlssPreset": "off"
+  },
+  "eye": "-2.6,1.62,9.0",
+  "look": "-2.6,0.6,4.4",
+  "scriptHotkeys": "b@10,u@34,y@40",
+  "screenshot": "build/tests/phase1_unified_undo.png",
+  "expect": [
+    "[terrain] csg op",
+    "[cmd] undo kind=0",
+    "[cmd] redo kind=0",
+    "[terrain] tool=carve raycast hit"
+  ],
+  "reject": [
+    "history empty"
+  ],
+  "timeoutSeconds": 180
+}

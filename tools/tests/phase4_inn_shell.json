@@ -1,0 +1,34 @@
+{
+  "name": "phase4_inn_shell",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 24,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "-20,9,20",
+  "look": "0,4,2",
+  "extraArgs": ["--scene-file", "tools/tests/phase4_inn_shell.scene.json"],
+  "screenshot": "build/tests/phase4_inn_shell.png",
+  "expect": [
+    "[model] Phase 4 building kit: 5 of 42 assets loaded",
+    "[asset] model inn_shell_foundation: assetId=4231",
+    "[asset] model inn_shell_stone: assetId=4232",
+    "[asset] model inn_shell_timber: assetId=4233",
+    "[asset] model inn_shell_roof: assetId=4234",
+    "[asset] model inn_shell_windows: assetId=4235",
+    "[scene] loaded manifest tools/tests/phase4_inn_shell.scene.json: ops=0 instances=13"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

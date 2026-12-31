@@ -1,0 +1,33 @@
+{
+  "name": "phase3_debug_bounce_debug",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 12,
+  "width": 320,
+  "height": 180,
+  "maxTexSize": 128,
+  "requireValidation": true,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "1.2,2.1,1.2",
+  "look": "-2.0,1.4,-2.0",
+  "extraArgs": [
+    "--scene-file", "tools/tests/sealed_room_window.scene.json",
+    "--weather", "clear",
+    "--debug", "bounce"
+  ],
+  "screenshot": "build/tests/phase3_debug_bounce_debug.png",
+  "expect": [
+    "validation layers: ON",
+    "loaded manifest tools/tests/sealed_room_window.scene.json",
+    "[debug] view=9 name=bounce",
+    "wrote screenshot: build/tests/phase3_debug_bounce_debug.png"
+  ],
+  "reject": ["failed:", "VUID"],
+  "timeoutSeconds": 300
+}

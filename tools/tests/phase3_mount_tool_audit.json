@@ -1,0 +1,33 @@
+{
+  "name": "phase3_mount_tool_audit",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 70,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "walk",
+    "cameraMode": "third",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "sandboxBodyCount": 6,
+    "toolMode": "pickaxe"
+  },
+  "scriptHotkeys": "mount@15,mountaudit@45",
+  "eye": "1.6,1.55,9.8",
+  "look": "1.6,1.1,5.2",
+  "extraArgs": ["--imgui", "off"],
+  "screenshot": "build/tests/phase3_mount_tool_audit.png",
+  "expect": [
+    "[horse] mounted at",
+    "[mount-audit]",
+    "tool=",
+    "tool_hand=0.",
+    "-> PASS",
+    "wrote screenshot: build/tests/phase3_mount_tool_audit.png"
+  ],
+  "reject": ["FAIL", "VUID", "failed to load"],
+  "timeoutSeconds": 300
+}

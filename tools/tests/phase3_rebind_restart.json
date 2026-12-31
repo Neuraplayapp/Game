@@ -1,0 +1,24 @@
+{
+  "name": "phase3_rebind_restart",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 8,
+  "width": 320,
+  "height": 180,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "scriptHotkeys": "bindcheck@4",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json", "--bindings", "build/tests/phase3_bindings.json"],
+  "expect": [
+    "[bindings] loaded 1 overrides from build/tests/phase3_bindings.json",
+    "[bindings] check F4 -> save -> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE"],
+  "timeoutSeconds": 120
+}

@@ -1,0 +1,24 @@
+{
+  "name": "phase3_launcher_view_editor",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "worldgenAutoPopulate": false
+  },
+  "screenshot": "build/tests/launcher_view_editor.png",
+  "expect": [
+    "[camera] sandbox preset: eye (0 7 28) look (0 3.5 0)"
+  ],
+  "reject": ["-> ISSUE", "unavailable="],
+  "timeoutSeconds": 240
+}

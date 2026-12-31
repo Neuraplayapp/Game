@@ -1,0 +1,70 @@
+{
+  "name": "phase6_play_great_hall",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 56,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0
+  },
+  "scriptHotkeys": "demoscene great_hall@4,playerstatus spawn@20,walksim 0.4@24,playerstatus walk@40",
+  "screenshot": "build/tests/phase6_play_great_hall.png",
+  "expect": [
+    "[game] spawn great_hall: source=projects/templates/great_hall.scene.json foot=",
+    "[player] status spawn foot=",
+    "[walk] sim seconds=0.40 from=",
+    "[player] status walk foot=",
+    "wrote screenshot: build/tests/phase6_play_great_hall.png"
+  ],
+  "numeric": [
+    {
+      "label": "spawn_y",
+      "regex": "\\[player\\] status spawn foot=\\(-?[\\d.]+ ([\\d.-]+) [\\d.-]+\\)",
+      "min": 0.0,
+      "max": 0.3
+    },
+    {
+      "label": "spawn_grounded",
+      "regex": "\\[player\\] status spawn .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "label": "spawn_support",
+      "regex": "\\[player\\] status spawn .*on_support=(\\d)",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "label": "spawn_headroom",
+      "regex": "\\[player\\] status spawn .*headroom=([\\d.]+)",
+      "min": 1.5,
+      "max": 20.0
+    },
+    {
+      "label": "moved",
+      "regex": "\\[walk\\] sim .*moved=([\\d.]+)",
+      "min": 0.6,
+      "max": 2.2
+    },
+    {
+      "label": "walk_grounded",
+      "regex": "\\[player\\] status walk .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "reject": [
+    "failed:",
+    "FAIL",
+    "ISSUE",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 420
+}

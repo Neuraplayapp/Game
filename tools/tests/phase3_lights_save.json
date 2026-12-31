@@ -1,0 +1,33 @@
+{
+  "name": "phase3_lights_save",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 52,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "selectedAsset": "editor_light_spot",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,2.5,8",
+  "look": "2,0,4",
+  "scriptHotkeys": "b@6,selectlastlight@10,lightfire@14,F6@18,F7@24,selectlastlight@36,lightcheck@42",
+  "extraArgs": ["--quick-save", "build/tests/phase3_lights.scene.json"],
+  "screenshot": "build/tests/phase3_lights_save.png",
+  "expect": [
+    "placed editor_light_spot at (2.00 0.21 4.00)",
+    "type=fire lumens=250 candela=19.89 kelvin=1900 radius=9.0 cone=45 flicker=0.35 shadow=1",
+    "[hotkey] F6 saved manifest build/tests/phase3_lights.scene.json",
+    "loaded manifest build/tests/phase3_lights.scene.json",
+    "[lights] selected body=",
+    "type=fire lumens=250 candela=19.89 kelvin=1900 radius=9.0 cone=45 flicker=0.35 shadow=1 active=",
+    "-> PASS"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 240
+}

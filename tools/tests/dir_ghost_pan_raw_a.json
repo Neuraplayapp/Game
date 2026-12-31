@@ -1,0 +1,30 @@
+{
+  "name": "dir_ghost_pan_raw_a",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--fixed-camera", "1",
+    "--stream-orbit", "30,1.2,30,7,1.6,260",
+    "--denoise", "off",
+    "--taa", "off"
+  ],
+  "scriptHotkeys": "orbitfreeze@24",
+  "screenshot": "build/tests/dir_ghost_pan_raw_a.png",
+  "expect": [
+    "[camera] orbit frozen at",
+    "wrote screenshot: build/tests/dir_ghost_pan_raw_a.png"
+  ],
+  "reject": ["failed:", "ISSUE", "FAIL", "VUID-", "Validation Error"],
+  "timeoutSeconds": 300
+}

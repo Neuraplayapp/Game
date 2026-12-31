@@ -1,0 +1,41 @@
+{
+  "name": "phase3_flora_lod",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 64,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "rainIntensity": 0.0,
+    "windSpeed": 0.0,
+    "timeOfDay": 10.0
+  },
+  "eye": "18,16,-18",
+  "look": "18,1,8",
+  "scriptHotkeys": "fpalette forest_edge@4,fbrush paint@5,fradius 8@6,fpaint 16 4 12@8,fpaint 12 4 12@12,lodcheck@20,flyto 16 30 120 0 -14@24",
+  "extraArgs": ["--scene-file", "tools/tests/phase3_foliage.scene.json"],
+  "screenshot": "build/tests/phase3_flora_lod.png",
+  "expect": [
+    "[foliage] palette -> forest_edge",
+    "[foliage] brush mode -> paint",
+    "[lod] check flora=",
+    "minCull=450.0",
+    "-> PASS",
+    "wrote screenshot: build/tests/phase3_flora_lod.png"
+  ],
+  "numeric": [
+    {"label": "flora_bodies", "regex": "\\[lod\\] check flora=(\\d+)", "min": 1},
+    {"label": "min_flora_cull", "regex": "\\[lod\\] check .*minCull=([0-9.]+)", "min": 300},
+    {"label": "min_flora_tlas", "regex": "\\[lod\\] check .*minTlas=([0-9.]+)", "min": 150},
+    {"label": "min_flora_d1", "regex": "\\[lod\\] check .*minD1=([0-9.]+)", "min": 140},
+    {"label": "min_flora_d2", "regex": "\\[lod\\] check .*minD2=([0-9.]+)", "min": 300}
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-", "Validation Error"],
+  "timeoutSeconds": 600
+}

@@ -1,0 +1,58 @@
+{
+  "name": "verify_player_door_anim",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 64,
+  "width": 800,
+  "height": 600,
+  "maxTexSize": 512,
+  "extraArgs": [
+    "--imgui",
+    "off",
+    "--scene-file",
+    "projects/templates/gothic_cathedral.scene.json"
+  ],
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "playerModel": "viking_warrior",
+    "timeOfDay": 13.5,
+    "playerMode": "walk"
+  },
+  "eye": "2.6,1.35,7.0",
+  "look": "-1.0,1.0,5.5",
+  "scriptHotkeys": "playerat -1 0.02 6.4 180 0@6,playerstatus atdoor@10,interact@14,shot build/tests/verify_player_door_anim_a.png@18,doorstep 1.0@22,shot build/tests/verify_player_door_anim_b.png@30,doorstatus open@36,playerstatus after@44",
+  "screenshot": "build/tests/verify_player_door_anim.png",
+  "expect": [
+    "[traversal] door body=",
+    "[door] body=",
+    "toggle -> opening angle=1.55",
+    "[player] anim -> openDoorOut (door open push=1 toward=0 handled=1)",
+    "[door] stepped",
+    "[door] status open",
+    "[capture] wrote build/tests/verify_player_door_anim_a.png",
+    "[capture] wrote build/tests/verify_player_door_anim_b.png",
+    "wrote screenshot: build/tests/verify_player_door_anim.png"
+  ],
+  "numeric": [
+    {
+      "label": "door_open",
+      "regex": "\\[door\\] status open body=\\d+ open=([\\d.]+)",
+      "min": 0.95,
+      "max": 1.0
+    },
+    {
+      "label": "player_grounded",
+      "regex": "\\[player\\] status atdoor .*grounded=(\\d)",
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 360
+}

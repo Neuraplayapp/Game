@@ -1,0 +1,35 @@
+{
+  "name": "phase4_courtyard_assets",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "-19,6,29",
+  "look": "0,4.5,9",
+  "extraArgs": ["--scene-file", "tools/tests/phase4_courtyard_assets.scene.json"],
+  "screenshot": "build/tests/phase4_courtyard_assets.png",
+  "expect": [
+    "[model] Phase 4 building kit: 8 of 42 assets loaded",
+    "[asset] model modular_fort_01_wall_thick_straight_01: assetId=4213",
+    "[asset] model modular_fort_01_wall_thick_straight_02: assetId=4214",
+    "[asset] model modular_fort_01_tower_round: assetId=4207",
+    "[asset] model modular_fort_01_wall_thin_gate_01: assetId=4219",
+    "[asset] model large_castle_door_frame: assetId=4200",
+    "[asset] model stone_fire_pit: assetId=4229",
+    "instances=8"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

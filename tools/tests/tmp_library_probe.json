@@ -1,0 +1,39 @@
+{
+  "name": "tmp_library_probe",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "sceneFile": "build/tests/tmp_library_probe.scene.json",
+  "frames": 110,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerCam": false
+  },
+  "scriptHotkeys": "flyto 0 18 66 0 -13@10,shot build/tests/tmp_library_a.png@18,flyto 26 32 40 -31 -28@22,shot build/tests/tmp_library_b.png@30,flyto 0 8 -60 180 -4@34,shot build/tests/tmp_library_c.png@42,flyto 46 10 0 270 -3@46,shot build/tests/tmp_library_d.png@54,flyto 0 4.15 13.5 0 2@58,shot build/tests/tmp_library_e.png@68,flyto -9 4.15 -11 180 0@72,shot build/tests/tmp_library_f.png@82",
+  "extraArgs": [
+    "--imgui",
+    "off",
+    "--scene-file",
+    "build/tests/tmp_library_probe.scene.json"
+  ],
+  "expect": [
+    "[capture] wrote build/tests/tmp_library_a.png",
+    "[capture] wrote build/tests/tmp_library_b.png",
+    "[capture] wrote build/tests/tmp_library_c.png",
+    "[capture] wrote build/tests/tmp_library_d.png",
+    "[capture] wrote build/tests/tmp_library_e.png",
+    "[capture] wrote build/tests/tmp_library_f.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 300
+}

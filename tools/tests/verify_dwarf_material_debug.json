@@ -1,0 +1,47 @@
+{
+  "name": "verify_dwarf_material_debug",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 10,
+  "width": 480,
+  "height": 270,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": true,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "worldgenAutoPopulate": false,
+    "timeOfDay": 10.0
+  },
+  "extraArgs": [
+    "--launcher",
+    "on"
+  ],
+  "env": {
+    "VK_TRIANGLE_VALIDATION": "1",
+    "SDL_AUDIODRIVER": "dummy"
+  },
+  "requireValidation": true,
+  "scriptHotkeys": "menupage character@2,charcreate dwarf@4,charcam 250 1.0 1.25@6",
+  "screenshot": "build/tests/verify_dwarf_material_debug.png",
+  "expect": [
+    "[charcreate] character -> Dwarf (dwarf) model=dwarf",
+    "[charcreate] body tattoos -> on",
+    "[charcreate] body tattoo map:",
+    "[vk_triangle] rendered 10 frame(s), exiting"
+  ],
+  "expectRegex": [
+    "\\[scene\\] material [0-9]+ 'lambert5':.*pom=0 contactAo=1",
+    "\\[scene\\] material [0-9]+ 'lambert4':.*pom=0 contactAo=1"
+  ],
+  "reject": [
+    "VUID",
+    "Validation Error",
+    "failed to load",
+    "FAIL"
+  ],
+  "timeoutSeconds": 300
+}

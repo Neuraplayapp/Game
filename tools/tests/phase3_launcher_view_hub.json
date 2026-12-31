@@ -1,0 +1,26 @@
+{
+  "name": "phase3_launcher_view_hub",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": true,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "worldgenAutoPopulate": false
+  },
+  "extraArgs": ["--launcher", "on"],
+  "screenshot": "build/tests/launcher_view_hub.png",
+  "expect": [
+    "[launcher] pre-launch hub open",
+    "editor_camera=(0.00 7.00 28.00) yaw=0.000 pitch=-0.124"
+  ],
+  "reject": ["-> ISSUE", "unavailable="],
+  "timeoutSeconds": 240
+}

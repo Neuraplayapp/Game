@@ -1,0 +1,41 @@
+{
+  "name": "phase4_streamline_fallback",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 16,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "quality"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "env": {
+    "VK_TRIANGLE_DISABLE_STREAMLINE": "1"
+  },
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6"
+  ],
+  "screenshot": "build/tests/phase4_streamline_fallback.png",
+  "expect": [
+    "[dlss] fault injection: Streamline disabled, native TAA fallback",
+    "[dlss] exit: Streamline disabled by fault injection (VK_TRIANGLE_DISABLE_STREAMLINE=1) - native TAA fallback",
+    "[dlss] exit: runtime=off feature=not-loaded",
+    "taa=1",
+    "[meshlet] GPU profile over 16 frames",
+    "wrote screenshot: build/tests/phase4_streamline_fallback.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID",
+    "Ray Reconstruction active, NRD and TAA bypassed"
+  ],
+  "timeoutSeconds": 300
+}

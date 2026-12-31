@@ -1,0 +1,35 @@
+{
+  "name": "hc_stream_debug",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 36,
+  "width": 960,
+  "height": 540,
+  "maxTexSize": 512,
+  "requireValidation": true,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 11.0,
+    "playerMode": "walk",
+    "playerCam": true
+  },
+  "scriptHotkeys": "demoscene hemlock_castle_town@4,flyto 4.0 2.0 16.0 130 -8@8,shot build/tests/hc_stream_debug.png@28",
+  "extraArgs": [
+    "--imgui",
+    "off"
+  ],
+  "expect": [
+    "[game] spawn hemlock_castle_town",
+    "validation layers: ON",
+    "[capture] wrote build/tests/hc_stream_debug.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "failed to load"
+  ],
+  "timeoutSeconds": 600
+}

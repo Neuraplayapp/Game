@@ -1,0 +1,36 @@
+{
+  "name": "phase4_rain_splashes",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 40,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "30.6,0.9,34.8",
+  "look": "30.6,0.15,30.8",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--weather", "rain"
+  ],
+  "screenshot": "build/tests/phase4_rain_splashes.png",
+  "expect": [
+    "sky=hdr haze=1",
+    "weather[clock->el=0.550 az=0.870 color=(0.82 0.86 0.93) turb=3.80 cloud=0.97/1.00 speed=0.50 wind=(0.90 0.40)@6.0",
+    "rain=1.00 wet=1.00 puddle=0.60",
+    "[weather] loaded: rain=1.00 wetness=1.00 puddles=0.60 wind=6.0 sky=hdr splashes=wet-surface-rings",
+    "[meshlet] GPU profile over 40 frames",
+    "wrote screenshot: build/tests/phase4_rain_splashes.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

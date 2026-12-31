@@ -1,0 +1,33 @@
+{
+  "name": "phase3_duplicate_undo",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 32,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,1.5,6",
+  "look": "2,1.5,3",
+  "scriptHotkeys": "s@5,F9@9,u@15,y@21",
+  "extraArgs": ["--scene-file", "tools/tests/wall_test.scene.json"],
+  "screenshot": "build/tests/phase3_duplicate_undo.png",
+  "expect": [
+    "[select] body index=0",
+    "[editor] duplicated body 0 (stone_wall)",
+    "[script] F9 duplicate",
+    "[cmd] undo kind=3",
+    "[cmd] redo kind=3"
+  ],
+  "reject": [
+    "duplicate rejected",
+    "failed:"
+  ],
+  "timeoutSeconds": 180
+}

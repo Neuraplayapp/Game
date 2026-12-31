@@ -1,0 +1,31 @@
+{
+  "name": "phase3_light_place",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 16,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "selectedAsset": "editor_light_warm",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "2,2.5,8",
+  "look": "2,0,4",
+  "scriptHotkeys": "b@6",
+  "screenshot": "build/tests/phase3_light_place.png",
+  "expect": [
+    "[editor] light assets: editor_light_warm=3101 editor_light_cool=3102",
+    "placed editor_light_warm at (2.00 0.21 4.00)",
+    "[slice5] point lights attached: 5"
+  ],
+  "reject": [
+    "failed:",
+    "placement rejected"
+  ],
+  "timeoutSeconds": 180
+}

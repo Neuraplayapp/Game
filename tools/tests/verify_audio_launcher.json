@@ -1,0 +1,35 @@
+{
+  "name": "verify_audio_launcher",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": true,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "selectedAsset": "stone_wall",
+    "worldgenAutoPopulate": false
+  },
+  "scriptHotkeys": "shot build/tests/verify_audio_launcher.png@14",
+  "extraArgs": [
+    "--launcher",
+    "on"
+  ],
+  "expect": [
+    "[launcher] pre-launch hub open",
+    "[capture] wrote build/tests/verify_audio_launcher.png"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 240
+}

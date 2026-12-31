@@ -1,0 +1,62 @@
+{
+  "name": "verify_inventory",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 84,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0,
+    "playerCam": false,
+    "pickaxeHitsToBreak": 1
+  },
+  "eye": "-3,1.35,1.2",
+  "look": "-3,1.1,-2.0",
+  "scriptHotkeys": "demoscene village_ruins@4,walksim 2.7@8,playerstatus near@10,k@14,invpickup@20,playerstatus picked@22,invtoggle@26,invequip steel_cuirass@30,invequip knight_gloves_1@34,invremove 3@38,shot build/tests/verify_inventory_ui.png@46,invstatus open@50,invtoggle@54,invstatus closed@58",
+  "expect": [
+    "[drop] 'wooden_door' broke loose at",
+    "[inventory] picked up 'wooden_door' from",
+    "[inventory] panel opened",
+    "[armor] placed 'steel_cuirass' into Chest slot (equipped 1/8)",
+    "[armor] placed 'knight_gloves_1' into Hands slot (equipped 2/8)",
+    "[armor] removed 'knight_gloves_1' from Hands slot (equipped 1/8)",
+    "[capture] wrote build/tests/verify_inventory_ui.png",
+    "[inventory] panel closed",
+    "wrote screenshot: build/tests/verify_inventory.png",
+    "[inventory] status open open=1"
+  ],
+  "screenshot": "build/tests/verify_inventory.png",
+  "numeric": [
+    {
+      "label": "stacks",
+      "regex": "\\[inventory\\] status open open=1 stacks=(\\d+) drops=(\\d+) armor=(\\d)/8 hands=bare",
+      "min": 14,
+      "max": 14
+    },
+    {
+      "label": "drops_left",
+      "regex": "\\[inventory\\] status open open=1 stacks=\\d+ drops=(\\d+)",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "label": "armor_count",
+      "regex": "\\[inventory\\] status open open=1 stacks=\\d+ drops=\\d+ armor=(\\d)/8 hands=bare",
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "reject": [
+    "failed:",
+    "ISSUE",
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 420
+}

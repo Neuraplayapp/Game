@@ -1,0 +1,36 @@
+{
+  "name": "verify_audio_menu",
+  "engine": "build/windows-x64-release-work/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 34,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": false,
+    "timeOfDay": 10.0,
+    "playerCam": true,
+    "menuOpen": true,
+    "menuTab": 6
+  },
+  "scriptHotkeys": "demoscene pier_shore@4,shot build/tests/verify_audio_menu.png@16",
+  "extraArgs": [
+    "--imgui",
+    "on",
+    "--menu-open",
+    "on"
+  ],
+  "expect": [
+    "[capture] wrote build/tests/verify_audio_menu.png",
+    "[game] spawn pier_shore"
+  ],
+  "reject": [
+    "FAIL",
+    "VUID-",
+    "Validation Error",
+    "unknown script token"
+  ],
+  "timeoutSeconds": 240
+}

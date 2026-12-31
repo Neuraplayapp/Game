@@ -1,0 +1,34 @@
+{
+  "name": "phase4_reflections_debug",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 36,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6",
+    "--debug", "reflections"
+  ],
+  "screenshot": "build/tests/phase4_reflections_debug.png",
+  "expect": [
+    "instances=24",
+    "wrote screenshot: build/tests/phase4_reflections_debug.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

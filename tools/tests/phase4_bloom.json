@@ -1,0 +1,38 @@
+{
+  "name": "phase4_bloom",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 36,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "30.6,1.15,36.2",
+  "look": "30.6,0.7,28",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json",
+    "--bloom", "on",
+    "--bloom-strength", "0.04",
+    "--wetness", "1.0",
+    "--puddle-amount", "0.6"
+  ],
+  "screenshot": "build/tests/phase4_bloom.png",
+  "expect": [
+    "[post] loaded: quality=high bloom=1 strength=0.040 grade=neutral",
+    "[post] bloom=on strength=0.040 grade=neutral gain=(1.00,1.00,1.00) sat=1.00 contrast=1.00 lift=0.00",
+    "[meshlet] GPU profile over 36 frames",
+    "tonemap ",
+    "wrote screenshot: build/tests/phase4_bloom.png"
+  ],
+  "reject": [
+    "failed to load",
+    "missing; skipping",
+    "VUID"
+  ],
+  "timeoutSeconds": 300
+}

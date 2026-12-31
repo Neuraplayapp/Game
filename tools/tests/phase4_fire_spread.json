@@ -1,0 +1,31 @@
+{
+  "name": "phase4_fire_spread",
+  "scene": "sandbox",
+  "frames": 210,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 512,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "eye": "31.4,1.9,31.6",
+  "look": "32.2,1.2,27.0",
+  "scriptHotkeys": "ignite@4",
+  "extraArgs": [
+    "--scene-file", "tools/tests/phase4_reflections.scene.json"
+  ],
+  "screenshot": "build/tests/phase4_fire_spread.png",
+  "expect": [
+    "[fire] ignited body",
+    "'wooden_door' at (31.00 1.10 27.00) fuel=1.00 burn=6.0s",
+    "[fire] spread from 'wooden_door' to 'window_shutters'",
+    "[fire] 'window_shutters' char=0.25 fuel=0.75 milestone=1",
+    "[slice5] point lights attached: 2",
+    "[vk_triangle] rendered 210 frame(s), exiting"
+  ],
+  "reject": ["failed to load", "missing; skipping", "failed:", "ISSUE"],
+  "timeoutSeconds": 300
+}

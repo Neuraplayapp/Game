@@ -1,0 +1,34 @@
+{
+  "name": "phase5_npc_reactions",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 80,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "extraArgs": ["--npc-reaction-test", "1"],
+  "screenshot": "build/tests/phase5_npc_reactions.png",
+  "expect": [
+    "[npc-react-pure] break_flee=1 guard_challenge=1 herd_panic=1 smoke_leave=1 noise_alert=1 yield_once=1 background=1 calm_recover=1 -> PASS",
+    "[npc-react] stimulus break",
+    "[npc-react] agent=1 mood=challenge move ->",
+    "[npc-react-test] challenge moved=",
+    "toward threat",
+    "[npc-react] line agent=1 mood=flee \"Smoke! Get out!\"",
+    "[npc-react] line agent=1 mood=cower \"I yield! Enough!\"",
+    "[npc-react] agent=1 yields and stops",
+    "[npc-react-test] yield at ",
+    "[npc-react] agent=1 mood=calm stop",
+    "[npc-react] agent=1 clip=idle",
+    "[npc-react-test] pure=1 challenge=1 moved=1 smoke=1 flee_dist=",
+    "yield=1 stopped=1 calm=1 -> PASS"
+  ],
+  "reject": ["FAIL"],
+  "timeoutSeconds": 300
+}

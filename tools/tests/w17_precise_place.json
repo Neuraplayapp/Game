@@ -1,0 +1,30 @@
+{
+  "name": "w17_precise_place",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 26,
+  "width": 1280,
+  "height": 720,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "build",
+    "showViewmodel": false,
+    "dlssPreset": "off",
+    "terrainPreset": "flat",
+    "imguiInventoryOpen": true
+  },
+  "extraArgs": ["--eye", "9,5,22", "--look", "9,1.2,7"],
+  "scriptHotkeys": "placeat zzzzzz_stairs_stone 4 0 6 90@4,placeat zzzzzz_stairs_classic 10 0 6 180@6,placeat zzzz_ue_sm_hemlock_forest_1a 2 0 2 30@8,placeat zzzz_floor_flagstone 8 0.02 12 0@10,assettab 1@12,assettabs@22",
+  "screenshot": "build/tests/w17_precise_place.png",
+  "expect": [
+    "[place] exact zzzzzz_stairs_stone at (4.000 0.000 6.000) yaw=90.00 pitch=0.00 roll=0.00 scale=1.000 -> ok source=script",
+    "[place] exact zzzzzz_stairs_classic at (10.000 0.000 6.000) yaw=180.00 pitch=0.00 roll=0.00 scale=1.000 -> ok source=script",
+    "[place] exact zzzz_ue_sm_hemlock_forest_1a at (2.000 0.000 2.000) yaw=30.00 pitch=0.00 roll=0.00 scale=1.000 -> ok source=script",
+    "[place] exact zzzz_floor_flagstone at (8.000 0.020 12.000) yaw=0.00 pitch=0.00 roll=0.00 scale=1.000 -> ok source=script",
+    "[assets] tab -> 1 Structures"
+  ],
+  "reject": ["failed:", "FAIL", "ISSUE", "VUID-"],
+  "timeoutSeconds": 300
+}

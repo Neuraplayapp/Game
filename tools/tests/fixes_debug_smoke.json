@@ -1,0 +1,42 @@
+{
+  "name": "fixes_debug_smoke",
+  "engine": "build/windows-x64-debug/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 10,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "dlssPreset": "off",
+    "showViewmodel": true,
+    "playerMode": "fly",
+    "playerCam": false,
+    "rainIntensity": 1.0,
+    "wetness": 0.8,
+    "windSpeed": 3.0,
+    "timeOfDay": 11.0
+  },
+  "eye": "4,16,20",
+  "look": "4,13,0",
+  "extraArgs": [
+    "--scene-file",
+    "build/tests/hc_min.scene.json",
+    "--imgui",
+    "off",
+    "--volumetric",
+    "on"
+  ],
+  "screenshot": "build/tests/fixes_debug_smoke.png",
+  "expect": [
+    "wrote screenshot: build/tests/fixes_debug_smoke.png"
+  ],
+  "reject": [
+    "failed:",
+    "ISSUE",
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 300
+}

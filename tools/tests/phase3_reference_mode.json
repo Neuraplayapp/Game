@@ -1,0 +1,35 @@
+{
+  "name": "phase3_reference_mode",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 16,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 256,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "toolMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "off"
+  },
+  "scriptHotkeys": "refoff@4,refon@6",
+  "extraArgs": [
+    "--scene-file", "tools/tests/wall_test.scene.json",
+    "--fixed-camera", "3",
+    "--reference-image", "build/tests/phase3_fixed_cameras.png",
+    "--reference-opacity", "0.85",
+    "--imgui", "on"
+  ],
+  "screenshot": "build/tests/phase3_reference_mode.png",
+  "expect": [
+    "[camera] fixed camera 3/12 'right'",
+    "[reference] loaded build/tests/phase3_fixed_cameras.png (640x360) mode=1",
+    "[reference] display texture 640x360 (source 640x360) ok=1",
+    "[reference] mode=0",
+    "[reference] mode=1",
+    "[reference] compare live=640x360 ref=640x360"
+  ],
+  "reject": ["failed:", "load failed"],
+  "timeoutSeconds": 180
+}

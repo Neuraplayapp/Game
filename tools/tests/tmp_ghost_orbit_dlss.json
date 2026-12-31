@@ -1,0 +1,33 @@
+{
+  "name": "tmp_ghost_orbit_dlss",
+  "engine": "build/windows-x64-release/vk_triangle.exe",
+  "scene": "sandbox",
+  "frames": 30,
+  "width": 640,
+  "height": 360,
+  "maxTexSize": 128,
+  "optics": {
+    "launcherEnabled": false,
+    "playerMode": "fly",
+    "showViewmodel": false,
+    "dlssPreset": "quality"
+  },
+  "extraArgs": [
+    "--fixed-camera",
+    "1",
+    "--stream-orbit",
+    "-2.6,1.0,4.4,5.0,0.8,240"
+  ],
+  "screenshot": "build/tests/tmp_ghost_orbit_dlss.png",
+  "expect": [
+    "wrote screenshot: build/tests/tmp_ghost_orbit_dlss.png"
+  ],
+  "reject": [
+    "failed:",
+    "ISSUE",
+    "FAIL",
+    "VUID-",
+    "Validation Error"
+  ],
+  "timeoutSeconds": 300
+}
