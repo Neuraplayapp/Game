@@ -1,0 +1,17 @@
+{
+  "colliderType": "box",
+  "mass": 0.0,
+  "friction": 0.7,
+  "restitution": 0.02,
+  "destructible": false,
+  "snapGridMeters": 1.0,
+  "supportTag": "foliage",
+  "breakStageAssetId": "",
+  "maxTriangles": 400000,
+  "material": {
+    "porosity": 0.3,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": true
+  },
+  "source": "D:/ASSETS/HemlockForest_5.3_zip.zip (Unreal 5.8 GLTF export, see tools/ue_export_hemlock.py)"
+}
