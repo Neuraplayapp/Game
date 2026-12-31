@@ -1,0 +1,17 @@
+{
+  "colliderType": "box",
+  "mass": 0.0,
+  "friction": 0.75,
+  "restitution": 0.02,
+  "destructible": false,
+  "snapGridMeters": 1.0,
+  "supportTag": "floor",
+  "breakStageAssetId": "",
+  "maxTriangles": 400000,
+  "material": {
+    "porosity": 0.12,
+    "pomScaleOverride": 0.018,
+    "isFoliageOrFabric": false
+  },
+  "source": "D:/ASSETS/marble_01_4k.gltf.zip (Poly Haven)"
+}

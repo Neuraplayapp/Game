@@ -1,0 +1,20 @@
+{
+  "colliderType": "box",
+  "mass": 35.0,
+  "friction": 0.6,
+  "restitution": 0.05,
+  "destructible": true,
+  "snapGridMeters": 1.0,
+  "supportTag": "prop",
+  "breakStageAssetId": "",
+  "material": {
+    "porosity": 0.15,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  },
+  "licence": "user-supplied (CGTrader; verify distribution rights)",
+  "source": "D:/ASSETS/stone_fire_pit_4k.gltf.zip",
+  "phase": 4,
+  "importKind": "prop",
+  "assetId": 0
+}

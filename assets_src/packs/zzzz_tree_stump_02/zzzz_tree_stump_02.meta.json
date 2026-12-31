@@ -1,0 +1,17 @@
+{
+  "colliderType": "convex",
+  "mass": 0.0,
+  "friction": 0.7,
+  "restitution": 0.02,
+  "destructible": false,
+  "snapGridMeters": 1.0,
+  "supportTag": "prop",
+  "breakStageAssetId": "",
+  "maxTriangles": 60000,
+  "material": {
+    "porosity": 0.2,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  },
+  "source": "D:/ASSETS/tree_stump_02_4k.gltf.zip (Poly Haven, CC0)"
+}

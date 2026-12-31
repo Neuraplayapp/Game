@@ -1,0 +1,17 @@
+{
+  "colliderType": "convex",
+  "mass": 0.0,
+  "friction": 0.75,
+  "restitution": 0.02,
+  "destructible": false,
+  "snapGridMeters": 1.0,
+  "supportTag": "prop",
+  "breakStageAssetId": "",
+  "maxTriangles": 400000,
+  "material": {
+    "porosity": 0.3,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  },
+  "source": "tools/build_log_assets.py (bark texture from SM_Log_LOD4, lifted)"
+}
