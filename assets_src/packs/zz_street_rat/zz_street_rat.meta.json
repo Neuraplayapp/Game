@@ -1,0 +1,16 @@
+{
+  "colliderType": "box",
+  "mass": 1.5,
+  "friction": 0.7,
+  "restitution": 0.02,
+  "destructible": true,
+  "snapGridMeters": 0.25,
+  "supportTag": "fauna",
+  "breakStageAssetId": "",
+  "material": {
+    "porosity": 0.1,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": false
+  },
+  "breakImpulseThreshold": 4.0
+}

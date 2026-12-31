@@ -1,0 +1,17 @@
+{
+  "colliderType": "box",
+  "mass": 4.0,
+  "friction": 0.6,
+  "restitution": 0.05,
+  "destructible": true,
+  "snapGridMeters": 0.25,
+  "supportTag": "flora",
+  "breakStageAssetId": "",
+  "material": {
+    "porosity": 0.1,
+    "pomScaleOverride": -1.0,
+    "isFoliageOrFabric": true
+  },
+  "breakImpulseThreshold": 4.0,
+  "maxTriangles": 15000
+}
